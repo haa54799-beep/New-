@@ -1,0 +1,32 @@
+{
+  "record_id": "P08-Q027",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper08_questions_021-030",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with English PDF176/178/180/182, all ten complete parents/all ORbranches and both entire case passages; all data/ioniccharges/printedmarks preserved. No diagram/table present.",
+  "notes": "Complete direct visual comparison. Source Cd reduction potential is positive0.40V with no minus, deliberately retained. Celluses slashes and doubleverticalseparator. KC subC andΔsubr checked. No computed result supplied.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "cd2a62e41c32b05782015046623b551decf7d44276c05dc61e35a224deb93864",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P08_021-030.json",
+      "sha256": "cd3ebf53f555fa2b0dbb0693c6bd6b38b7edd58290c03872e12c335e7e6b2250"
+    },
+    {
+      "path": "assets/source_evidence/page_178.png",
+      "sha256": "846e5fcedaaf0dcd35afc738f156ef6d415852637c18fb9ad50abf24e78fc2c6"
+    }
+  ],
+  "batch_source": "extraction/batch_P08_021-030.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

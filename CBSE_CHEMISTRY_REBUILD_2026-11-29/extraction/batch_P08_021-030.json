@@ -1,0 +1,233 @@
+{
+  "checkpoint": "checkpoint_paper08_questions_021-030",
+  "review_basis": "Complete direct visual comparison with English PDF176/178/180/182, all ten complete parents/all ORbranches and both entire case passages; all data/ioniccharges/printedmarks preserved. No diagram/table present.",
+  "extraction_method": "manual source-image transcription",
+  "section_headers": [
+    {
+      "before_record": "P08-Q022",
+      "heading": "SECTION – C",
+      "source_page": 176
+    },
+    {
+      "before_record": "P08-Q029",
+      "heading": "SECTION – D",
+      "source_page": 180
+    }
+  ],
+  "shared_instructions": [
+    {
+      "id": "P08-CASE29-30",
+      "before_record": "P08-Q029",
+      "applies_to": [
+        "P08-Q029",
+        "P08-Q030"
+      ],
+      "source_page": 180,
+      "text": "The following questions are case based questions. Each question has an internal choice and carries 4 (2 + 1 + 1) marks each. Read the passage carefully and answer the questions that follow :",
+      "emphasis_spans": [
+        {
+          "text": "4 (2 + 1 + 1)",
+          "style": "bold"
+        }
+      ]
+    }
+  ],
+  "notation_policy": "E_a,Δ_rG°,K_C source subscripts. Δ_0Q30sourcezero noto. Sourcepositive0.40VCd retained. S_Nnumeral baseline numeral. Decimalperiods.",
+  "records": [
+    {
+      "record_id": "P08-Q021",
+      "source_pages": [
+        176
+      ],
+      "stem": "What is the effect of denaturation on the structures of protein ? Give one example each of fibrous protein and globular protein.",
+      "marks_source": "PDF176: 2",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "2"
+        }
+      ],
+      "review_notes": "Complete direct visual comparison with original English image: full prompt/passage/allparts/OR alternatives, every formula/charge/value/unit/sign and printedmark preserved. Source anomalies not corrected; no supplied answer."
+    },
+    {
+      "record_id": "P08-Q022",
+      "source_pages": [
+        176
+      ],
+      "stem": "What happens when",
+      "marks_source": "PDF176: 3 × 1 = 3",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "3 × 1 = 3"
+        }
+      ],
+      "review_notes": "Complete direct visual comparison with original English image: full prompt/passage/allparts/OR alternatives, every formula/charge/value/unit/sign and printedmark preserved. Source anomalies not corrected; no supplied answer.",
+      "body_text": "(a) Ethanal is treated with CH₃MgBr followed by hydrolysis ?\n(b) Phenol is treated with Zinc dust ?\n(c) Anisole is treated with HI ?",
+      "subquestion_labels": "(a);(b);(c)"
+    },
+    {
+      "record_id": "P08-Q023",
+      "source_pages": [
+        176
+      ],
+      "stem": "The rate constant of a first order reaction increases from 0.04 s⁻¹ to 0.08 s⁻¹ when the temperature increases from 27°C to 37°C. Calculate the energy of activation (E_a).",
+      "marks_source": "PDF176: 3",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "3"
+        }
+      ],
+      "review_notes": "Complete direct visual comparison with original English image: full prompt/passage/allparts/OR alternatives, every formula/charge/value/unit/sign and printedmark preserved. Source anomalies not corrected; no supplied answer.",
+      "body_text": "[Given : 2.303R = 19.15 JK⁻¹mol⁻¹]\n[log 2 = 0.3010, log 3 = 0.4771, log 4 = 0.6021]"
+    },
+    {
+      "record_id": "P08-Q024",
+      "source_pages": [
+        176
+      ],
+      "stem": "Give reactions for the following :",
+      "marks_source": "PDF176: 3 × 1 = 3",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "3 × 1 = 3"
+        }
+      ],
+      "review_notes": "Complete direct visual comparison confirms source literally Give reactions, not Give reasons; retained exactly. All three statements/formulas/marks checked without repairs.",
+      "body_text": "(i) Aniline does not undergo Friedel – Crafts reaction.\n(ii) (CH₃)₂NH is more basic than (CH₃)₃N in an aqueous solution.\n(iii) Ethyl amine is soluble in water whereas aniline is insoluble.",
+      "subquestion_labels": "(i–iii)"
+    },
+    {
+      "record_id": "P08-Q025",
+      "source_pages": [
+        178
+      ],
+      "stem": "(a) When a co-ordination compound CoCl₃·6NH₃ is mixed with excess of AgNO₃ solution, 3 moles of AgCl are precipitated per mole of the compound. Write",
+      "marks_source": "PDF178: a3×1=3;OR b3×1=3",
+      "marks_placements": [
+        {
+          "part": "a",
+          "value": "3 × 1 = 3"
+        },
+        {
+          "part": "b",
+          "value": "3 × 1 = 3"
+        }
+      ],
+      "review_notes": "Complete direct visual comparison with original English image: full prompt/passage/allparts/OR alternatives, every formula/charge/value/unit/sign and printedmark preserved. Source anomalies not corrected; no supplied answer.",
+      "body_text": "(i) Structural formula of the complex\n(ii) IUPAC name of the complex\n(iii) Hybridization of the complex using valence bond theory [Atomic number: Co = 27]\nOR\n(b) (i) Write IUPAC name of [Pt(NH₃)₂ Cl(ONO)].\n(ii) Why [Co(en)₃]³⁺ is more stable complex than [Co(NH₃)₆]³⁺ ?\n(iii) Predict the hybridization of [Ni(CO)₄] on the basis of valence bond theory. [Atomic number : Ni = 28]",
+      "subquestion_labels": "(a)(i–iii); OR (b)(i–iii)"
+    },
+    {
+      "record_id": "P08-Q026",
+      "source_pages": [
+        178
+      ],
+      "stem": "Explain the following reactions :",
+      "marks_source": "PDF178: 3 × 1 = 3",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "3 × 1 = 3"
+        }
+      ],
+      "review_notes": "Complete direct visual comparison with original English image: full prompt/passage/allparts/OR alternatives, every formula/charge/value/unit/sign and printedmark preserved. Source anomalies not corrected; no supplied answer.",
+      "body_text": "(a) Rosenmund’s Reduction\n(b) Cannizzaro’s reaction\n(c) Hell-Volhard Zelinsky reaction",
+      "subquestion_labels": "(a);(b);(c)"
+    },
+    {
+      "record_id": "P08-Q027",
+      "source_pages": [
+        178
+      ],
+      "stem": "Calculate Δ_rG° and log K_C for the following cell at 25°C :",
+      "marks_source": "PDF178: 3",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "3"
+        }
+      ],
+      "review_notes": "Complete direct visual comparison. Source Cd reduction potential is positive0.40V with no minus, deliberately retained. Celluses slashes and doubleverticalseparator. KC subC andΔsubr checked. No computed result supplied.",
+      "body_text": "Zn/Zn²⁺ || Cd²⁺/Cd\nGiven that : E⁰_{Zn²⁺/Zn} = –0.76 V, E⁰_{Cd²⁺/Cd} = 0.40 V\n1 F = 96500 C mol⁻¹."
+    },
+    {
+      "record_id": "P08-Q028",
+      "source_pages": [
+        178
+      ],
+      "stem": "Define Racemization. Out of S_N1 and S_N2 reactions, which is accompanied by racemization ?",
+      "marks_source": "PDF178: 3",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "3"
+        }
+      ],
+      "review_notes": "Complete direct visual comparison with original English image: full prompt/passage/allparts/OR alternatives, every formula/charge/value/unit/sign and printedmark preserved. Source anomalies not corrected; no supplied answer.",
+      "body_text": "Give reason in support of your answer."
+    },
+    {
+      "record_id": "P08-Q029",
+      "source_pages": [
+        180
+      ],
+      "stem": "Carbohydrates are optically active polyhydroxy aldehydes or ketones or molecules which provide such units on hydrolysis. They are broadly classified into three groups – monosaccharides, oligosaccharides and polysaccharides. Monosaccharides are held together by glycosidic linkage to form disaccharides like sucrose, maltose.\nAnother biomolecule : proteins are polymers of α-amino acids which are linked by peptide bonds. On the basis of number of amino group and carboxyl group, amino acids are classified as acidic, basic or neutral amino acids. Amino acids are amphoteric in nature.",
+      "marks_source": "PDF180: a2;b1;OR b1;c1",
+      "marks_placements": [
+        {
+          "part": "a",
+          "value": "2"
+        },
+        {
+          "part": "b-main",
+          "value": "1"
+        },
+        {
+          "part": "b-OR",
+          "value": "1"
+        },
+        {
+          "part": "c",
+          "value": "1"
+        }
+      ],
+      "review_notes": "Both full case paragraphs/every part and OR/code repeated b checked. Source pentacetate (not pentaacetate), Hydroxyl amine and plural group grammar retained. No semantic correction, supplied answer or omitted context.",
+      "body_text": "(a) What is difference between glycosidic linkage and peptide linkage ? The pentacetate of glucose does not react with Hydroxyl amine. What does it indicate ?\n(b) Define Oligosaccharides with an example.\nOR\n(b) Why amino acids are amphoteric in nature ?\n(c) Define Acidic amino acids.",
+      "subquestion_labels": "(a);(b);OR (b);(c)",
+      "shared_instruction_id": "P08-CASE29-30"
+    },
+    {
+      "record_id": "P08-Q030",
+      "source_pages": [
+        182
+      ],
+      "stem": "Werner proposed the concept of a primary valence and a secondary valence for a metal ion. The primary valences are normally ionisable and are satisfied by negative ions. The secondary valences are non-ionisable. These are satisfied by neutral molecules or negative ions. The secondary valency is equal to the co-ordination number and is normally fixed for a metal. The Valence Bond Theory (VBT) explains the formation, magnetic behaviour and geometrical shapes of co-ordination compounds whereas the Crystal Field Theory (CFT) is based on the effect of different crystal fields on the degeneracy of d-orbitals energies of the central metal atom / ion.",
+      "marks_source": "PDF182: a2;b1;c1;OR c1",
+      "marks_placements": [
+        {
+          "part": "a",
+          "value": "2"
+        },
+        {
+          "part": "b",
+          "value": "1"
+        },
+        {
+          "part": "c-main",
+          "value": "1"
+        },
+        {
+          "part": "c-OR",
+          "value": "1"
+        }
+      ],
+      "review_notes": "Complete direct visual comparison with original English image: full prompt/passage/allparts/OR alternatives, every formula/charge/value/unit/sign and printedmark preserved. Source anomalies not corrected; no supplied answer.",
+      "body_text": "(a) [Cr(NH₃)₆]³⁺ is paramagnetic while [Ni(CN)₄]²⁻ is diamagnetic. Explain why ? [Atomic number : Cr = 24, Ni = 28]\n(b) Write one difference between a primary valence and a secondary valence.\n(c) What is crystal field splitting energy ?\nOR\n(c) On the basis of CFT, write the electronic configuration of d⁴ orbitals when Δ_0 > P.",
+      "subquestion_labels": "(a);(b);(c);OR (c)",
+      "shared_instruction_id": "P08-CASE29-30"
+    }
+  ]
+}
