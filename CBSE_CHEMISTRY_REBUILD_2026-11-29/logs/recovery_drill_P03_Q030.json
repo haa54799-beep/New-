@@ -1,0 +1,11 @@
+{
+  "source_archive": "CBSE_CHEMISTRY_RECOVERY_BACKUPS/checkpoint_paper03_questions_021-030.zip",
+  "restoration_destination": "working/recovery_drill_P03_Q030 (ignored scratch; active project not overwritten)",
+  "logical_members_restored_and_reread": 567,
+  "bytes_reread": 8698941,
+  "ledger_rows_reopened": 264,
+  "extracted": 96,
+  "verified": 95,
+  "unresolved": 1,
+  "all_restored_hashes_verified_by_recovery_archive": true
+}

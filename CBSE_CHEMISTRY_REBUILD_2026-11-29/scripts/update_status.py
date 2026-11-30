@@ -4,6 +4,7 @@ from pathlib import Path
 import csv,json
 D=Path(__file__).resolve().parents[1]
 rows=list(csv.DictReader((D/'question_ledger.csv').open()));assets=list(csv.DictReader((D/'diagram_and_asset_inventory.csv').open()));m=json.loads((D/'progress_manifest.json').read_text())
+(D/'question_ledger.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n')
 v=sum(r['reviewer_status']=='verified' for r in rows);pending=[r['record_id'] for r in rows if r['reviewer_status']=='needs_review'];unres=[r['record_id'] for r in rows if r['reviewer_status']=='unresolved'];n=sum(bool(r['extracted_text']) for r in rows);checked=sum(r['source_comparison_status']=='source_checked' for r in rows)
 m.update(questions_extracted=n,questions_source_checked=checked,questions_fully_verified=v,questions_needing_review=len(pending),unresolved_questions=len(unres),scientific_figure_groups_handled=sum(r['kind']!='table' for r in assets),tables_handled=sum(r['kind']=='table' for r in assets),next_record=next((r['record_id'] for r in rows if r['reviewer_status']!='verified'),None),completion_claim=False)
 m['next_unextracted_record']=next((r['record_id'] for r in rows if not r['extracted_text']),None)

@@ -1,65 +1,69 @@
-# Reconstruction execution checkpoint — NOT a final collection
+# Reconstruction execution checkpoint — interim, NOT a final collection
 
 ## Saved progress
 
 | Metric | Current value |
 |---|---:|
 | PDF pages inventoried | 187 |
-| Source papers identified | 8 |
-| Parent-question occurrences identified by source numbering | 264 |
-| Questions fully extracted and source-checked | 43 |
-| Questions verified against source images | 42 |
+| Source papers independently identified | 8 |
+| Parent-question labels in fresh source inventory | 264 |
+| Questions extracted and source-checked | 96 |
+| Questions verified against source images | 95 |
 | Specific unresolved extracted questions | 1 |
-| Inventory-only questions awaiting extraction/review | 221 |
-| Scientific figure groups handled | 4 |
-| Tables handled in reviewed questions | 0 |
+| Inventory-only questions awaiting extraction/review | 168 |
+| Scientific figure groups/panels handled | 13 |
+| Editable tables handled | 1 |
 
-The numbering inventory and all verification are fresh work. No earlier verification claims were imported. Eight source papers: 56/1/1 (PDF 1–24), 56/2/1 (25–48), 56/4/1 (49–71), 56/5/1 (72–94), 56/6/1 (95–117), 56/7/1 (118–140), 56/S/1 (141–163), 56(B) (164–187).
+Saved occurrences: **P01 Q1–33; P02 Q1–33; P03 Q1–30.** Every occurrence was freshly compared with source images. P01 Q33 remains unresolved; the other 95 have initial source-content verification, not final-output audit approval. Eight source papers are 56/1/1, 56/2/1, 56/4/1, 56/5/1, 56/6/1, 56/7/1, 56/S/1 and 56(B). Inventory-only rows are not extracted or verified content.
 
-The 43 transcribed occurrences are P01 Q1–33 and P02 Q1–10. Of those, P01 Q33 remains unresolved; the other 42 are verified for source content. Every verified occurrence has a persistent review record, exact ledger-text hash and hashed source evidence. Verification does not mean that final DOCX/PDF pages have passed audit: no final files exist yet.
+This execution resumed the validated checkpoint after P02 Q10 and saved six sequential batches: P02 Q11–20, Q21–30, Q31–33; P03 Q1–10, Q11–20, Q21–30. **53 additional occurrences**, each batch no larger than ten parents. All alternatives remain part of their source parent, not extra counted questions. Each batch has its own source review, logs, content commit, verified dual recovery copies and GitHub publication evidence.
 
-## One recorded source uncertainty
+## Source uncertainty preserved, not guessed
 
-P01-Q033, PDF p23, OR B: the glyph after “But-” in the scanned word provisionally transcribed as “But-l-ene” resembles lowercase l. Full-page OCR and alternate 3.5-scale crop OCR both return l. This is not justification to silently substitute a numeral 1 based on chemical intent. Source crop and alternate OCR results are saved; the record is explicitly `unresolved`.
+**P01-Q033**, PDF p23 OR B: glyph after “But-” provisionally stored as “But-l-ene” resembles lowercase l; full-page and enlarged alternate OCR both returned l. No silent substitution to numeral1 was made. The complete ledger row and review JSON hash were compared with the pre-P02-Q11 baseline after every batch and again before this handoff: **unchanged and unresolved**. This issue remains queued while subsequent papers can proceed.
 
-The complete rest of Q33 and both alternatives are saved and source-checked. No request for user re-verification is required to continue: retain the issue and work on other questions, then adjudicate using stronger glyph evidence/another recognizer. Do not promote it automatically.
+Other clear but scientifically/grammatically unusual source content was retained, not repaired: P02 Q30’s third aromatic structure is NO₂/CH₃; P02 Q32’s printed unbalanced equations retain their coefficients; P03 Q27 retains “precipitate. of” and “Tollen’s”; P03 Q30 retains “5 position” and “3·5”. These are transcription decisions based on the visible source, not supplied answers.
 
-## Scientific assets
+## Scientific assets and editable content
 
-Four verified figure groups have SVG redraws, inspected PNG renders and retained source crops:
-1. P01 Q6: three labelled chemical structures.
-2. P01 Q20: two reagent/condition-labelled reaction sequences.
-3. P01 Q26: three ring/reaction schemes, including all bond/substituent positions and unsolved product question marks.
-4. P02 Q7: one methyl/chloro-substituted benzene structure.
+Thirteen figure groups/panels have SVG redraws, inspected PNG previews and original source fallbacks. Groups may contain several structures or reaction sequences; Q31’s five diagrams in P02 form two page-based panels. This is not a source-wide total of individual diagrams. Inline scientific formulas remain editable text/mathematical markup and are not counted as standalone figures.
 
-That is four groups with nine constituent structures/pathways, not a source-wide figure total. No table occurs in the reviewed 43 questions. Other papers' table/figure totals are still unknown. Formula/electrode/cell notation embedded as editable text is not included in this figure-group count.
+P03 Q17’s two-column table is saved as **editable JSON**, with both headers/eight body cells, middle-dot decimals and trailing zeros compared individually against its source crop. It is counted separately from figures. The CSV and JSON ledgers contain the same 264 rows; validation checks exact mirror equality and table-to-ledger data agreement.
 
-## Persistence and integrity
+Shared assertion/reason codes, source-specific section descriptors, case instructions, full passages, printed marks and asset positions are saved in the batch JSONs. **Compiled text alone is not an export specification.** Respect `content_blocks`, asset placements, structured equations, subscript markup and emphasis metadata. Do not render ledger TSV and the table asset twice; do not replace structural options with invented chemical names.
+
+Several initial SVG previews revealed placement defects. These were corrected and the new previews reopened before verification: notably P03 Q4’s path closure, Q20’s carbonyl/branch alignment, and P02 Q31(b)’s source plain condition line. No uninspected redraw is treated as verified merely because it renders.
+
+## Persistence and reopenability
 
 Project: `CBSE_CHEMISTRY_REBUILD_2026-11-29/`.
 
-Local recovery locations:
-- Project `backups/`.
-- Separate repository-level `CBSE_CHEMISTRY_RECOVERY_BACKUPS/`.
+- `question_ledger.csv` and `.json`: complete occurrence ledger, including unprocessed rows.
+- `extraction/compiled_questions.json`: 96 saved structured questions; all batch JSONs are required too.
+- `reviews/`: per-question source evidence hashes and review notes.
+- `diagram_and_asset_inventory.csv`: thirteen figure groups/panels and one table.
+- `logs/`: pre/post-batch validations, review logs, recovery drills and remote publication receipts.
+- `backups/` plus repository-level `CBSE_CHEMISTRY_RECOVERY_BACKUPS/`: paired recovery archives.
 
-Every saved question batch has a content commit, archive verification and persistence-receipt commit. Both recovery-copy locations are on this filesystem; they are not alone independent remote storage. Current-branch pushes to GitHub have succeeded and remote refs were explicitly compared. Repeatable `scripts/publish_checkpoint.py` records successful publication evidence on disk rather than relying only on conversation output.
+All fourteen content/recovery checkpoints existing before the handoff checkpoint were mechanically reopened and both chains compared. A further resume-ready checkpoint incorporates this report, the ledger JSON mirror, recovery-drill log and transport hardening; its exact receipt/commit/archive hashes are in the manifest and checkpoint receipt rather than being guessed here.
 
-The seven early archive pairs are full snapshots. Subsequent checkpoints use incremental ZIPs to avoid repeatedly storing every unchanged source crop. **Retain all parent archives named in `_recovery_manifest.json`.** Parent archive SHA-256 and all complete logical-snapshot file hashes are checked. Both local chains are reopened and compared. Existing archives are not overwritten or deleted. Original source files are not duplicated inside each ZIP: their identity manifests are included and originals remain tracked in the repository.
+The latest question checkpoint is `checkpoint_paper03_questions_021-030`, content commit `2fd82482dc6e1b792c2d2174374a3356b28f0350`, persistence receipt commit `7fb895363dfa77a08cf4fa3dff869297d5b95fc0`. Its dual ZIPs have SHA-256 `d64e67a161ad4d4d4782cc2a24034ef368e13e7cb356d4103e3bdbeae5ae92c4`, 567 logical snapshot members, and parent `checkpoint_paper03_questions_011-020.zip`. GitHub publication receipt `2844ab24069d494366ba877426af4602fa67df0f` was pushed and ref-compared.
 
-A full archive was actually restored into a new ignored `working/recovery_drill/` directory and all 407 members reread. This was a scratch restoration, not an overwrite or replacement of the active project. `scripts/check_resume.py` verifies ledger/compiled-text agreement, evidence hashes, SVG XML, source identities, all checkpoint archive pairs/chains, and counts. These are mechanical consistency checks, not independent source/final-page fidelity certification.
+An actual exclusive restoration of that full logical snapshot into ignored `working/recovery_drill_P03_Q030/` succeeded: all **567 files restored, reread and hash-checked**, then its 264-row ledger reopened with 96 extracted/95 verified/one unresolved. The active project was not overwritten. Evidence: `logs/recovery_drill_P03_Q030.json`.
 
-The original PDF and JPG still match their recorded SHA-256 values. Earlier forensic packages also match their original checksum manifests and have now been committed unchanged for preservation.
+Recovery archives are incremental: **retain every named parent in both locations**. Source identities are inside the archives; original PDF/JPG bytes remain tracked in Git, not redundantly copied into every ZIP. Caches/environments/working proofs are excluded. Both local copies share this filesystem and alone are not independent remote storage; successful GitHub publication is separately checked.
 
-## How to resume exactly
+One remote push stalled after local recovery verification. The orphaned transport processes were explicitly stopped, the remote ref checked, and publication retried using HTTP/1.1 with a buffered request; it succeeded. Publication now uses bounded transport commands to avoid leaving another indefinitely blocked push. No authentication failure occurred; no credentials were requested or altered.
 
-1. Read `progress_manifest.json`, this report, `uncertainty_report.md`, and the latest `checkpoints/*/persistence_receipt.json`. The latest checkpoint pointer is in the manifest.
-2. Run `python CBSE_CHEMISTRY_REBUILD_2026-11-29/scripts/check_resume.py` from the repository root. Capture its JSON output in memory or outside the project before writing a log; redirecting into a new in-project JSON before validation creates an empty file that the validator correctly rejects.
-3. If needed, recreate dependencies with `sh CBSE_CHEMISTRY_REBUILD_2026-11-29/scripts/bootstrap.sh`. Source render caches/environments are intentionally omitted from recovery copies and can be regenerated without repeating verified transcription.
-4. Continue **P02 Q11–20**, English source PDF **31, 33, 35**, while retaining P01-Q033 in the unresolved queue. Include the exact shared assertion/reason paragraph for P02 Q13–16 and every Q17 onward alternative, figure, mark and subpart. Inspect the source images; raw OCR must not be auto-certified.
-5. Save one structured batch of at most 10 and its review evidence. Do not rerun `index_occurrences.py` over existing text; it intentionally refuses overwrite. `apply_reviewed_batch.py` records an actual completed manual comparison; it is not an automated visual reviewer.
-6. Run `scripts/update_status.py`, then `scripts/persist.py checkpoint_paper02_questions_011-020` from the project directory, then `scripts/publish_checkpoint.py`. Each checkpoint name must be new. Reopen and validate the saved state before continuing.
-7. After all 264 occurrences and scientific assets have been verified, produce two-column editable DOCX and actual PDF, inspect every exported page, and perform the separate independent-auditor-role pass. Do not publish an incomplete proof as final.
+## Exact resume instructions
 
-## Completion boundary
+1. Read `progress_manifest.json`, latest checkpoint `persistence_receipt.json`, this report and `uncertainty_report.md`. Use the manifest’s latest pointer, not an older report’s checkpoint.
+2. Run `python CBSE_CHEMISTRY_REBUILD_2026-11-29/scripts/check_resume.py`. Capture JSON in memory before saving it; do not redirect into an empty new in-project JSON that the validator will attempt to parse.
+3. If the excluded environment is absent, run `sh CBSE_CHEMISTRY_REBUILD_2026-11-29/scripts/bootstrap.sh`. Source render caches can be regenerated; do not repeat verified transcription or rerun the occurrence initializer.
+4. **Next new extraction: P03 Q31–33**, source English PDF **67, 69 and 71**. Page67 has already been viewed for the Q30 boundary and its durable image exists, but Q31–33 have **not** been transcribed/applied. View complete source continuations, preserve lowercase a/b OR labels, all reaction diagrams, marks and data. Keep P01 Q33 unresolved.
+5. Save at most ten parents per batch. Only apply a reviewed batch after actual complete source-image comparison. Save review records/assets/logs, regenerate reports, persist under a unique checkpoint name, reopen both backups, then publish only the active branch `arena/c2c6fc2d-new` and compare the remote ref.
+6. Continue P04 onward in source order after P03. Audit all source content and every eventual exported page in the later separate auditor-role pass.
 
-**This execution is a saved intermediate checkpoint, not completion of the reconstruction.** Mandatory `final_question_collection.docx` and `.pdf` are intentionally absent. Formatting/export, complete source audit, source-wide table/figure inventory, and final visual comparison to the reference remain outstanding. No further authorization is required to resume the authorized reconstruction. Do not represent raw OCR, successful backups, or a readable file as a final fidelity certificate.
+## Work not completed
+
+**No `final_question_collection.docx` or `.pdf` exists.** Remaining: 168 unprocessed occurrences, the preserved P01 Q33 ambiguity, source-wide final asset/table reconciliation, editable two-column reference-layout implementation, export-tooling validation, full DOCX/PDF page inspection and independent-auditor-role reconciliation. No completion/100% claim is made. This execution stops at a validated, recoverable checkpoint, not at final collection completion.

@@ -8,6 +8,7 @@ D=Path(__file__).resolve().parents[1];ROOT=D.parent
 m,rows=persist.validate();saved=json.loads((D/'progress_manifest.json').read_text())
 for k in ['questions_extracted','questions_source_checked','questions_fully_verified','questions_needing_review','unresolved_questions']:assert m[k]==saved[k],k
 assert len(rows)==saved['total_question_occurrences_identified']==264
+assert json.loads((D/'question_ledger.json').read_text())==rows, 'CSV/JSON ledger mirror differs'
 assert len({r['paper_id'] for r in rows})==saved['total_papers_identified']==8
 compiled=json.loads((D/'extraction/compiled_questions.json').read_text());lookup={r['record_id']:r for r in rows};assert len(compiled)==m['questions_extracted']
 assert len({q['record_id'] for q in compiled})==len(compiled)
