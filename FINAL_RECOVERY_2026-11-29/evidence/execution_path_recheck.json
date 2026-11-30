@@ -1,0 +1,48 @@
+{
+  "/tmp/arena-workspace": {
+    "exists": true,
+    "entries": []
+  },
+  "/mnt": {
+    "exists": true,
+    "entries": []
+  },
+  "/media": {
+    "exists": true,
+    "entries": []
+  },
+  "/code": {
+    "exists": true,
+    "entries": []
+  },
+  "/srv": {
+    "exists": true,
+    "entries": []
+  },
+  "/home/user": {
+    "exists": true,
+    "entries": [
+      ".bash_logout",
+      ".bashrc",
+      ".profile",
+      "New-"
+    ]
+  },
+  "/home/node": {
+    "exists": true,
+    "entries": [
+      ".bash_logout",
+      ".bashrc",
+      ".profile"
+    ]
+  },
+  "conventional_paths": {
+    "/workspace": false,
+    "/workspaces": false,
+    "/data": false,
+    "/artifacts": false,
+    "/outputs": false,
+    "/downloads": false,
+    "/app": false
+  }
+}

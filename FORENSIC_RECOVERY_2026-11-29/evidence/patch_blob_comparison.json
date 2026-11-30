@@ -1,0 +1,24 @@
+{
+  "patch_and_diff_equal": true,
+  "reconstructed_patch_body_equals_existing_report": true,
+  "unreachable_blob_equals_existing_report": true,
+  "existing_report_bytes": 4365,
+  "existing_report_sha256": "8c640eef4943000c21f36733a07a93c19146cddb4f8bfb11d4ecafc0fcfd7940",
+  "files": [
+    {
+      "path": "/tmp/arena-workspace/coding.patch",
+      "bytes": 4759,
+      "sha256": "e51a7d4c06579e5e55fa1cd49353121d19c3fd5bf40522e0f9c5f9cecba003ac"
+    },
+    {
+      "path": "/tmp/arena-workspace/coding.diff",
+      "bytes": 4759,
+      "sha256": "e51a7d4c06579e5e55fa1cd49353121d19c3fd5bf40522e0f9c5f9cecba003ac"
+    },
+    {
+      "path": "/tmp/arena-workspace/coding-numstat.txt",
+      "bytes": 83,
+      "sha256": "b207aa8682d4338bdacde8ffb7600a28648730f30d008bc09ee19a5100634003"
+    }
+  ]
+}

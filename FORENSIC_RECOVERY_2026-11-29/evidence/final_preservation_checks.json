@@ -1,0 +1,69 @@
+{
+  "original_file_hashes_unchanged": {
+    "25_Chemistry (1).pdf": true,
+    "1GUYd-CYM1vPQN71SUa4X2sPvKN9GpCkd4uGqpoqLl4.jpg": true,
+    "CBSE_CHEMISTRY_RECONSTRUCTION/06_PROJECT_LOGS/continuation_recovery_report.md": true
+  },
+  "branch": "arena/c2c6fc2d-new",
+  "head": "1e1edf13eb43f6399ba5b2f1eaac302551333da6",
+  "tracked_diff_empty": true,
+  "staged_diff_empty": true,
+  "project_files_unchanged_inventory": [
+    "CBSE_CHEMISTRY_RECONSTRUCTION/06_PROJECT_LOGS/continuation_recovery_report.md"
+  ],
+  "markdown_report_count": 10,
+  "internal_links": [
+    {
+      "report": "recovery_investigation_report.md",
+      "target": "recovery_status_matrix.md",
+      "exists": true
+    },
+    {
+      "report": "recovery_investigation_report.md",
+      "target": "workspace_recovery_findings.md",
+      "exists": true
+    },
+    {
+      "report": "recovery_investigation_report.md",
+      "target": "git_recovery_findings.md",
+      "exists": true
+    },
+    {
+      "report": "recovery_investigation_report.md",
+      "target": "workspace_environment_findings.md",
+      "exists": true
+    },
+    {
+      "report": "recovery_investigation_report.md",
+      "target": "artifact_recovery_findings.md",
+      "exists": true
+    },
+    {
+      "report": "recovery_investigation_report.md",
+      "target": "remote_recovery_findings.md",
+      "exists": true
+    },
+    {
+      "report": "recovery_investigation_report.md",
+      "target": "source_integrity_report.md",
+      "exists": true
+    },
+    {
+      "report": "recovery_investigation_report.md",
+      "target": "recovered_project_validation.md",
+      "exists": true
+    },
+    {
+      "report": "recovery_investigation_report.md",
+      "target": "recovery_status_matrix.md",
+      "exists": true
+    },
+    {
+      "report": "recovery_investigation_report.md",
+      "target": "recovery_recommendation.md",
+      "exists": true
+    }
+  ],
+  "status": "?? CBSE_CHEMISTRY_RECONSTRUCTION/\n?? FORENSIC_RECOVERY_2026-11-29/\n",
+  "no_extraction_or_verification_advance": true
+}

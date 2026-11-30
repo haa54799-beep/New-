@@ -1,0 +1,135 @@
+$ git status --short --untracked-files=all
+?? CBSE_CHEMISTRY_RECONSTRUCTION/06_PROJECT_LOGS/continuation_recovery_report.md
+?? FORENSIC_RECOVERY_2026-11-29/evidence/git_local.txt
+
+[exit 0]
+
+$ git rev-parse HEAD
+1e1edf13eb43f6399ba5b2f1eaac302551333da6
+
+[exit 0]
+
+$ git branch -avv
+* arena/c2c6fc2d-new  1e1edf1 Add files via upload
+  main                1e1edf1 [origin/main] Add files via upload
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/main 1e1edf1 Add files via upload
+
+[exit 0]
+
+$ git show-ref
+1e1edf13eb43f6399ba5b2f1eaac302551333da6 refs/heads/arena/c2c6fc2d-new
+1e1edf13eb43f6399ba5b2f1eaac302551333da6 refs/heads/main
+1e1edf13eb43f6399ba5b2f1eaac302551333da6 refs/remotes/origin/HEAD
+1e1edf13eb43f6399ba5b2f1eaac302551333da6 refs/remotes/origin/main
+
+[exit 0]
+
+$ git log --all --format=fuller --stat
+commit 1e1edf13eb43f6399ba5b2f1eaac302551333da6
+Author:     haa54799-beep <haa54799@gmail.com>
+AuthorDate: Sun Nov 29 21:38:57 2026 +0530
+Commit:     GitHub <noreply@github.com>
+CommitDate: Sun Nov 29 21:38:57 2026 +0530
+
+    Add files via upload
+
+ 1GUYd-CYM1vPQN71SUa4X2sPvKN9GpCkd4uGqpoqLl4.jpg | Bin 0 -> 4174982 bytes
+ 25_Chemistry (1).pdf                            | Bin 0 -> 9856765 bytes
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+[exit 0]
+
+$ git rev-parse --is-shallow-repository
+true
+
+[exit 0]
+
+$ git tag -n
+
+[exit 0]
+
+$ git stash list
+
+[exit 0]
+
+$ git reflog show --all --date=iso
+1e1edf1 refs/heads/arena/c2c6fc2d-new@{2026-11-30 02:18:46 +0000}: branch: Created from 1e1edf13eb43f6399ba5b2f1eaac302551333da6
+1e1edf1 HEAD@{2026-11-30 02:18:46 +0000}: checkout: moving from main to arena/c2c6fc2d-new
+1e1edf1 refs/heads/main@{2026-11-30 02:18:45 +0000}: clone: from https://github.com/haa54799-beep/New-.git
+1e1edf1 refs/remotes/origin/HEAD@{2026-11-30 02:18:45 +0000}: clone: from https://github.com/haa54799-beep/New-.git
+1e1edf1 HEAD@{2026-11-30 02:18:45 +0000}: clone: from https://github.com/haa54799-beep/New-.git
+
+[exit 0]
+
+$ git ls-files --stage
+100644 65c5b690b09a6adae10e34200bccc4721264b573 0	1GUYd-CYM1vPQN71SUa4X2sPvKN9GpCkd4uGqpoqLl4.jpg
+100644 ced672e4dd04578651ac1a6f253a4477680ea0d4 0	25_Chemistry (1).pdf
+
+[exit 0]
+
+$ git ls-files --deleted
+
+[exit 0]
+
+$ git ls-files --others --exclude-standard
+CBSE_CHEMISTRY_RECONSTRUCTION/06_PROJECT_LOGS/continuation_recovery_report.md
+FORENSIC_RECOVERY_2026-11-29/evidence/git_local.txt
+
+[exit 0]
+
+$ git ls-files --others --ignored --exclude-standard
+
+[exit 0]
+
+$ git diff --stat
+
+[exit 0]
+
+$ git diff --cached --stat
+
+[exit 0]
+
+$ git worktree list --porcelain
+worktree /home/user/New-
+HEAD 1e1edf13eb43f6399ba5b2f1eaac302551333da6
+branch refs/heads/arena/c2c6fc2d-new
+
+
+[exit 0]
+
+$ git submodule status
+
+[exit 0]
+
+$ git count-objects -v
+count: 1
+size: 4
+in-pack: 4
+packs: 1
+size-pack: 12951
+prune-packable: 0
+garbage: 0
+size-garbage: 0
+
+[exit 0]
+
+$ git fsck --full --no-reflogs --unreachable
+unreachable blob c2c7a8600390dd649e51a0dd81eb86422318f3c4
+
+[exit 0]
+
+$ git ls-tree -r HEAD
+100644 blob 65c5b690b09a6adae10e34200bccc4721264b573	1GUYd-CYM1vPQN71SUa4X2sPvKN9GpCkd4uGqpoqLl4.jpg
+100644 blob ced672e4dd04578651ac1a6f253a4477680ea0d4	25_Chemistry (1).pdf
+
+[exit 0]
+
+$ git rev-list --all --objects
+1e1edf13eb43f6399ba5b2f1eaac302551333da6
+61e977dfb3fb9c8cc1c5fff251c7e1a6fde8cf7a 
+65c5b690b09a6adae10e34200bccc4721264b573 1GUYd-CYM1vPQN71SUa4X2sPvKN9GpCkd4uGqpoqLl4.jpg
+ced672e4dd04578651ac1a6f253a4477680ea0d4 25_Chemistry (1).pdf
+
+[exit 0]
+

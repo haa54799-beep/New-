@@ -1,0 +1,8 @@
+{
+  "google_docs": "enabled; tools list has no document discovery/list/search-by-filename; requires known document ID",
+  "google_drive": "disabled; user must turn it on before cloud search",
+  "cloud_files_searched": false,
+  "platform_snapshot_api_exposed": false,
+  "prior_environments_accessible": false,
+  "note": "Not accessible does not establish nonexistence; no cloud or prior-platform-backup absence claim."
+}

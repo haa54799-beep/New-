@@ -1,0 +1,9 @@
+$ git ls-remote --heads --tags origin
+1e1edf13eb43f6399ba5b2f1eaac302551333da6	refs/heads/main
+
+[exit 0]
+
+$ git ls-remote origin refs/pull/*
+
+[exit 0]
+

@@ -1,0 +1,89 @@
+{
+  "roots": [
+    "/home/user",
+    "/home/node",
+    "/tmp",
+    "/var/tmp",
+    "/mnt",
+    "/media",
+    "/code",
+    "/srv"
+  ],
+  "exclusions": [
+    "New forensic report directory to avoid self-matches; credentials not read; symlinks not followed"
+  ],
+  "file_entries_examined": {
+    "/home/user": 38,
+    "/home/node": 3,
+    "/tmp": 3,
+    "/var/tmp": 0,
+    "/mnt": 0,
+    "/media": 0,
+    "/code": 0,
+    "/srv": 0
+  },
+  "matching_names_or_artifact_extensions": [
+    {
+      "path": "/home/user/New-/25_Chemistry (1).pdf",
+      "bytes": 9856765
+    },
+    {
+      "path": "/home/user/New-/1GUYd-CYM1vPQN71SUa4X2sPvKN9GpCkd4uGqpoqLl4.jpg",
+      "bytes": 4174982
+    },
+    {
+      "path": "/home/user/New-/CBSE_CHEMISTRY_RECONSTRUCTION/06_PROJECT_LOGS/continuation_recovery_report.md",
+      "bytes": 4365
+    },
+    {
+      "path": "/tmp/arena-workspace/coding.patch",
+      "bytes": 4759
+    },
+    {
+      "path": "/tmp/arena-workspace/coding.diff",
+      "bytes": 4759
+    }
+  ],
+  "archives": [],
+  "repository_regular_files_before_reports_excluding_git": [
+    {
+      "path": "/home/user/New-/25_Chemistry (1).pdf",
+      "bytes": 9856765
+    },
+    {
+      "path": "/home/user/New-/1GUYd-CYM1vPQN71SUa4X2sPvKN9GpCkd4uGqpoqLl4.jpg",
+      "bytes": 4174982
+    },
+    {
+      "path": "/home/user/New-/CBSE_CHEMISTRY_RECONSTRUCTION/06_PROJECT_LOGS/continuation_recovery_report.md",
+      "bytes": 4365
+    }
+  ],
+  "permission_errors": [
+    {
+      "path": "/tmp/systemd-private-7b0855bcf0a84d24b70a1151226e8045-chrony-wait.service-qhGtgg",
+      "error": "PermissionError"
+    },
+    {
+      "path": "/tmp/systemd-private-7b0855bcf0a84d24b70a1151226e8045-chrony.service-X4DlrN",
+      "error": "PermissionError"
+    },
+    {
+      "path": "/var/tmp/systemd-private-7b0855bcf0a84d24b70a1151226e8045-chrony-wait.service-u2JJi6",
+      "error": "PermissionError"
+    },
+    {
+      "path": "/var/tmp/systemd-private-7b0855bcf0a84d24b70a1151226e8045-chrony.service-8WCPyp",
+      "error": "PermissionError"
+    }
+  ],
+  "additional_path_existence": {
+    "/workspace": false,
+    "/workspaces": false,
+    "/data": false,
+    "/artifacts": false,
+    "/outputs": false,
+    "/downloads": false,
+    "/app": false
+  }
+}

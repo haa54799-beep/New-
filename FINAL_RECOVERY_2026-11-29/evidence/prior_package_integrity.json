@@ -1,0 +1,171 @@
+{
+  "manifest": "FORENSIC_RECOVERY_2026-11-29/evidence/package_sha256.txt",
+  "manifest_sha256": "e44ddf5515617ccd195f7bc72595e9274b778061686e59c58db103b611cca52d",
+  "checks": [
+    {
+      "path": "artifact_recovery_findings.md",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/actions_artifacts.json",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/actions_runs.json",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/branches.json",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/coding-numstat.txt",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/coding.diff",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/coding.patch",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/commits.json",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/connector_scope.json",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/environment.txt",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/final_preservation_checks.json",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/git_local.txt",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/git_remote.txt",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/head_tree.json",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/issues.json",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/mounts_relevant.txt",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/patch_blob_comparison.json",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/pulls.json",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/releases.json",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/repository.json",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/root_tree.json",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/source_hashes.json",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/tags.json",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/workspace_scan.json",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "git_recovery_findings.md",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "recovered_project_validation.md",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "recovery_investigation_report.md",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "recovery_recommendation.md",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "recovery_status_matrix.md",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "remote_recovery_findings.md",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "source_integrity_report.md",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "workspace_environment_findings.md",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "workspace_recovery_findings.md",
+      "exists": true,
+      "sha256_matches": true
+    }
+  ]
+}

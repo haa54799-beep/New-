@@ -1,0 +1,97 @@
+{
+  "provenance": "Normalized transcription of actual connector calls/results in this conversation; not a raw connector export. Request IDs identify tool responses.",
+  "authorization": "User enabled google_drive after explicit read-only authorization request. Connector subsequently returned enabled.",
+  "tool": "google_drive.search_files",
+  "common_arguments": {
+    "include_all_drives": true,
+    "order_by": null,
+    "page_size": 100,
+    "page_token": null
+  },
+  "searches": [
+    {
+      "label": "requested_names",
+      "query": "(name contains 'CBSE_CHEMISTRY_RECONSTRUCTION' or name contains 'MASTER_CHEMISTRY_QUESTION_BANK' or name contains 'extracted_questions.json' or name contains 'question_verification_ledger.csv' or name contains 'quality_audit.md') and trashed = false",
+      "request_id": "25400e42-b54d-476e-848d-e1114c9379aa",
+      "status": "success",
+      "success": true,
+      "files": [],
+      "total_count": 0,
+      "next_page_token": null,
+      "incomplete_search": false,
+      "error": null
+    },
+    {
+      "label": "relevant_trash",
+      "query": "trashed = true and (name contains 'CBSE' or name contains 'CHEMISTRY' or name contains 'extracted_questions' or name contains 'question_verification' or name contains 'quality_audit')",
+      "request_id": "273bea89-c4b7-4c07-ac1a-15c5a45e5704",
+      "status": "success",
+      "success": true,
+      "files": [],
+      "total_count": 0,
+      "next_page_token": null,
+      "incomplete_search": false,
+      "error": null
+    },
+    {
+      "label": "alternate_names",
+      "query": "(name contains 'chemistry' or name contains 'CBSE' or name contains 'question_bank' or name contains 'question bank' or name contains 'extracted_questions' or name contains 'verification_ledger' or name contains 'quality_audit' or name contains 'checkpoint_log' or name contains 'deliverable_checksums')",
+      "request_id": "ddb353b0-ba89-4f55-b3eb-28eeb1655dca",
+      "status": "success",
+      "success": true,
+      "files": [],
+      "total_count": 0,
+      "next_page_token": null,
+      "incomplete_search": false,
+      "error": null
+    },
+    {
+      "label": "archives",
+      "query": "mimeType = 'application/zip' or mimeType = 'application/x-zip-compressed' or mimeType = 'application/x-7z-compressed' or mimeType = 'application/x-tar' or mimeType = 'application/gzip' or name contains '.zip' or name contains '.7z' or name contains '.tar' or name contains '.tgz'",
+      "request_id": "0fff3e6d-091a-4bcc-b8a1-dc7a5f4532e6",
+      "status": "success",
+      "success": true,
+      "files": [],
+      "total_count": 0,
+      "next_page_token": null,
+      "incomplete_search": false,
+      "error": null
+    },
+    {
+      "label": "indexed_text",
+      "query": "fullText contains 'CBSE_CHEMISTRY_RECONSTRUCTION' or fullText contains 'MASTER_CHEMISTRY_QUESTION_BANK' or fullText contains 'extracted_questions.json' or fullText contains 'question_verification_ledger.csv' or fullText contains 'quality_audit.md'",
+      "request_id": "9ab9d1a8-ed92-47f8-84fa-4caf478ba8ca",
+      "status": "success",
+      "success": true,
+      "files": [],
+      "total_count": 0,
+      "next_page_token": null,
+      "incomplete_search": false,
+      "error": null
+    }
+  ],
+  "shared_drives": {
+    "tool": "google_drive.list_drives",
+    "arguments": {
+      "page_size": 100,
+      "page_token": null,
+      "q": null,
+      "use_domain_admin_access": false,
+      "fields": "nextPageToken,drives(id,name)"
+    },
+    "request_id": "b0765560-8d58-4ec7-8b50-a9f568f8f853",
+    "success": true,
+    "drives": [],
+    "total_count": 0,
+    "next_page_token": null,
+    "error": null
+  },
+  "limitations": [
+    "Only integration-visible Drive files searched; other accounts or app-inaccessible files not established absent.",
+    "No historical revision-list/get/download tool exposed.",
+    "No candidate IDs returned; no content downloads or version reads possible.",
+    "Trashed files searchable; permanently purged files and Google internal retention not exposed."
+  ],
+  "cloud_mutation_calls": 0,
+  "candidate_downloads": 0
+}

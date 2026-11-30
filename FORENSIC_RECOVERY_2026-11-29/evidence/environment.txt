@@ -1,0 +1,93 @@
+$ ls -la /
+total 37
+drwxr-xr-x  19 root root  4096 Jun 15 17:00 .
+drwxr-xr-x  19 root root  4096 Jun 15 17:00 ..
+-rw-r--r--   1 root root   107 Jun 15 17:00 .e2b
+lrwxrwxrwx   1 root root     7 Jun 10 00:00 bin -> usr/bin
+drwxr-xr-x   2 root root    60 May  8  2026 boot
+drwxrwxrwx   2 root root    60 Jun 15 17:00 code
+drwxr-xr-x   8 root root  2600 Jun 15 17:00 dev
+drwxr-xr-x  58 root root  4096 Jun 15 17:00 etc
+drwxr-xr-x   4 root root    60 Jun 15 16:59 home
+lrwxrwxrwx   1 root root     7 Jun 10 00:00 lib -> usr/lib
+lrwxrwxrwx   1 root root     9 Jun 10 00:00 lib64 -> usr/lib64
+drwx------   2 root root 12288 Jun 15 16:59 lost+found
+drwxr-xr-x   2 root root    60 Jun 10 00:00 media
+drwxr-xr-x   2 root root    60 Jun 10 00:00 mnt
+drwxr-xr-x   3 root root    60 Jun 11 00:47 opt
+dr-xr-xr-x 128 root root     0 Jun 15 17:00 proc
+drwx------   3 root root    60 Jun 15 16:59 root
+drwxr-xr-x  15 root root   480 Jun 15 17:00 run
+lrwxrwxrwx   1 root root     8 Jun 10 00:00 sbin -> usr/sbin
+drwxr-xr-x   2 root root    60 Jun 10 00:00 srv
+dr-xr-xr-x  12 root root     0 Jun 15 17:00 sys
+drwxrwxrwt   9 root root  4096 Nov 30 02:18 tmp
+drwxr-xr-x  12 root root  4096 Jun 15 16:59 usr
+drwxr-xr-x  11 root root  4096 Jun 15 16:59 var
+
+[exit 0]
+
+$ ls -la /home/user /home/node /mnt /media /tmp /var/tmp /opt
+/home/node:
+total 12
+drwxr-xr-x 2 node node   60 Jun 11 00:46 .
+drwxr-xr-x 4 root root   60 Jun 15 16:59 ..
+-rw-r--r-- 1 node node  220 May  7  2026 .bash_logout
+-rw-r--r-- 1 node node 3526 May  7  2026 .bashrc
+-rw-r--r-- 1 node node  807 May  7  2026 .profile
+
+/home/user:
+total 16
+drwx------ 3 user user  128 Nov 30 02:18 .
+drwxr-xr-x 4 root root   60 Jun 15 16:59 ..
+-rw-r--r-- 1 user user  220 Jun 15 16:59 .bash_logout
+-rw-r--r-- 1 user user 3526 Jun 15 16:59 .bashrc
+-rw-r--r-- 1 user user  807 Jun 15 16:59 .profile
+drwxr-xr-x 5 user user 4096 Nov 30 02:27 New-
+
+/media:
+total 4
+drwxr-xr-x  2 root root   60 Jun 10 00:00 .
+drwxr-xr-x 19 root root 4096 Jun 15 17:00 ..
+
+/mnt:
+total 4
+drwxr-xr-x  2 root root   60 Jun 10 00:00 .
+drwxr-xr-x 19 root root 4096 Jun 15 17:00 ..
+
+/opt:
+total 4
+drwxr-xr-x  3 root root   60 Jun 11 00:47 .
+drwxr-xr-x 19 root root 4096 Jun 15 17:00 ..
+drwxr-xr-x  4 root root  128 Jun 15 16:59 yarn-v1.22.22
+
+/tmp:
+total 12
+drwxrwxrwt  9 root root 4096 Nov 30 02:18 .
+drwxr-xr-x 19 root root 4096 Jun 15 17:00 ..
+drwxrwxrwt  2 root root   60 Jun 15 17:00 .ICE-unix
+drwxrwxrwt  2 root root   60 Jun 15 17:00 .X11-unix
+drwxrwxrwt  2 root root   60 Jun 15 17:00 .XIM-unix
+drwxrwxrwt  2 root root   60 Jun 15 17:00 .font-unix
+drwxr-xr-x  2 user user 4096 Nov 30 02:27 arena-workspace
+drwx------  3 root root   60 Jun 15 17:00 systemd-private-7b0855bcf0a84d24b70a1151226e8045-chrony-wait.service-qhGtgg
+drwx------  3 root root   60 Jun 15 17:00 systemd-private-7b0855bcf0a84d24b70a1151226e8045-chrony.service-X4DlrN
+
+/var/tmp:
+total 8
+drwxrwxrwt  4 root root 4096 Jun 15 17:00 .
+drwxr-xr-x 11 root root 4096 Jun 15 16:59 ..
+drwx------  3 root root   60 Jun 15 17:00 systemd-private-7b0855bcf0a84d24b70a1151226e8045-chrony-wait.service-u2JJi6
+drwx------  3 root root   60 Jun 15 17:00 systemd-private-7b0855bcf0a84d24b70a1151226e8045-chrony.service-8WCPyp
+
+[exit 0]
+
+$ find /home/user/New- -type l -print
+
+[exit 0]
+
+$ date --iso-8601=seconds
+2026-11-30T02:27:50+00:00
+
+[exit 0]
+

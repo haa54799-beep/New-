@@ -1,0 +1,20 @@
+[
+  {
+    "path": "25_Chemistry (1).pdf",
+    "bytes": 9856765,
+    "working_sha256": "74fcbac655b4f6d6d259f9a215d2e02d5235e4738c52d7664091b7165d00f400",
+    "head_blob_sha256": "74fcbac655b4f6d6d259f9a215d2e02d5235e4738c52d7664091b7165d00f400",
+    "working_equals_HEAD": true,
+    "git_blob": "ced672e4dd04578651ac1a6f253a4477680ea0d4",
+    "header_hex": "255044462d312e370a25e2e3cfd30a31"
+  },
+  {
+    "path": "1GUYd-CYM1vPQN71SUa4X2sPvKN9GpCkd4uGqpoqLl4.jpg",
+    "bytes": 4174982,
+    "working_sha256": "d4651877e098335bcf40def54946b85f6b0fbca37d1a90a4778b86aa9a2a2e5e",
+    "head_blob_sha256": "d4651877e098335bcf40def54946b85f6b0fbca37d1a90a4778b86aa9a2a2e5e",
+    "working_equals_HEAD": true,
+    "git_blob": "65c5b690b09a6adae10e34200bccc4721264b573",
+    "header_hex": "ffd8ffe12f524578696600004d4d002a"
+  }
+]

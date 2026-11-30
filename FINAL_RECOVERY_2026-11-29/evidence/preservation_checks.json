@@ -1,0 +1,15 @@
+{
+  "source_and_existing_incident_report_unchanged": {
+    "25_Chemistry (1).pdf": true,
+    "1GUYd-CYM1vPQN71SUa4X2sPvKN9GpCkd4uGqpoqLl4.jpg": true,
+    "CBSE_CHEMISTRY_RECONSTRUCTION/06_PROJECT_LOGS/continuation_recovery_report.md": true
+  },
+  "branch": "arena/c2c6fc2d-new",
+  "head": "1e1edf13eb43f6399ba5b2f1eaac302551333da6",
+  "tracked_diff_empty": true,
+  "staged_diff_empty": true,
+  "project_files": [
+    "CBSE_CHEMISTRY_RECONSTRUCTION/06_PROJECT_LOGS/continuation_recovery_report.md"
+  ],
+  "status": "?? CBSE_CHEMISTRY_RECONSTRUCTION/\n?? FINAL_RECOVERY_2026-11-29/\n?? FORENSIC_RECOVERY_2026-11-29/\n"
+}
