@@ -1,0 +1,2123 @@
+{
+  "docx_sha256": "4d1390c9ebc1ae241c42f43bce3acf7be8b49a1228cf6d6300cee20f05084350",
+  "pdf_sha256": "47f2b8afdc133f751e4a15d6a71d7e90ab260a74fc17d6e1dcd89c95a3a37122",
+  "occurrences_reconciled": 264,
+  "native_sequence_equal_count": 261,
+  "method": "NFKC, whitespace/dash/arrow normalization; bookmark-delimited DOCX text against same-order PDF occurrence ranges, including tables and marks. Upper/lower arrow annotations extract in differing order in two records; radicals generated from OMML in one. All three reviewed visually. Figures excluded from native text; original/reviewed assets separately inventoried. This is not a substitute for source-image review.",
+  "results": [
+    {
+      "record_id": "P01-Q001",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q002",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q003",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q004",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q005",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q006",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q007",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q008",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q009",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q010",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q011",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q012",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q013",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q014",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q015",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q016",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q017",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q018",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q019",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q020",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q021",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q022",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q023",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q024",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q025",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q026",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q027",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q028",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q029",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q030",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q031",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q032",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P01-Q033",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q001",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q002",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q003",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q004",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q005",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q006",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q007",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q008",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q009",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q010",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q011",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q012",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q013",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q014",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q015",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q016",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q017",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q018",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q019",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q020",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q021",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q022",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q023",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q024",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": false,
+      "expected_math_extraction_difference": true,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q025",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q026",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q027",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q028",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q029",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q030",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q031",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q032",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P02-Q033",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q001",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q002",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q003",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q004",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q005",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q006",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q007",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q008",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q009",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q010",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q011",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q012",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q013",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q014",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q015",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q016",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q017",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q018",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q019",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q020",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q021",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q022",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q023",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q024",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q025",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q026",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q027",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q028",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q029",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q030",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q031",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q032",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P03-Q033",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q001",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q002",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q003",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q004",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q005",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q006",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q007",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q008",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q009",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q010",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q011",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q012",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q013",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q014",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q015",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q016",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q017",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q018",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q019",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q020",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q021",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q022",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q023",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q024",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q025",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q026",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q027",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q028",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q029",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q030",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q031",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q032",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P04-Q033",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q001",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q002",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q003",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q004",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q005",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q006",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q007",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q008",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q009",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q010",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q011",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q012",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q013",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q014",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q015",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q016",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q017",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q018",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q019",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q020",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q021",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q022",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q023",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q024",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q025",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q026",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q027",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q028",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q029",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q030",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q031",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q032",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P05-Q033",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q001",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q002",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q003",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q004",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q005",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q006",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q007",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q008",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q009",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q010",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q011",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q012",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q013",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q014",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q015",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q016",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q017",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q018",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q019",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q020",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q021",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q022",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q023",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q024",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q025",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q026",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q027",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q028",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q029",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q030",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": false,
+      "expected_math_extraction_difference": true,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q031",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q032",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P06-Q033",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q001",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q002",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q003",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q004",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q005",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q006",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q007",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q008",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q009",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q010",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q011",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q012",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q013",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q014",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q015",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q016",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q017",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q018",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q019",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q020",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q021",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q022",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q023",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q024",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q025",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q026",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q027",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q028",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q029",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q030",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q031",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q032",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P07-Q033",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q001",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q002",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q003",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q004",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q005",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q006",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q007",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": false,
+      "expected_math_extraction_difference": true,
+      "missing_characters": {},
+      "additional_characters": {
+        "√": 2
+      }
+    },
+    {
+      "record_id": "P08-Q008",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q009",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q010",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q011",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q012",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q013",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q014",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q015",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q016",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q017",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q018",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q019",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q020",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q021",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q022",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q023",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q024",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q025",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q026",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q027",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q028",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q029",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q030",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q031",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q032",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    },
+    {
+      "record_id": "P08-Q033",
+      "native_characters_reconciled": true,
+      "native_sequence_equal": true,
+      "expected_math_extraction_difference": false,
+      "missing_characters": {},
+      "additional_characters": {}
+    }
+  ]
+}

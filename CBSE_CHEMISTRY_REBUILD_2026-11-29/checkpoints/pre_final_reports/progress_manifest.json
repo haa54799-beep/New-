@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "project": "source-based rebuild; no prior extraction restored",
+  "session_date": "2026-11-29",
+  "phase": "4_question_source_verification_in_progress",
+  "total_papers_identified": 8,
+  "total_question_occurrences_identified": 264,
+  "questions_extracted": 264,
+  "questions_source_checked": 264,
+  "questions_fully_verified": 263,
+  "questions_needing_review": 0,
+  "unresolved_questions": 1,
+  "last_successfully_saved_checkpoint": "checkpoint_paper08_questions_031-033",
+  "last_successful_backup": {
+    "external_backup": "CBSE_CHEMISTRY_RECOVERY_BACKUPS/checkpoint_paper08_questions_031-033.zip",
+    "project_backup": "CBSE_CHEMISTRY_REBUILD_2026-11-29/backups/checkpoint_paper08_questions_031-033.zip",
+    "sha256": "28f5a395ce084e70c0ffa9433d1201e4a726b64767d974d31650b1d1332ab7d3"
+  },
+  "last_successful_git_commit": "6184ad11fe11598d4658099c7580653788e4e878",
+  "final_docx": null,
+  "final_pdf": null,
+  "completion_claim": false,
+  "source_files": [
+    {
+      "filename": "25_Chemistry (1).pdf",
+      "size_bytes": 9856765,
+      "sha256": "74fcbac655b4f6d6d259f9a215d2e02d5235e4738c52d7664091b7165d00f400",
+      "role": "content_authority",
+      "modified": false
+    },
+    {
+      "filename": "1GUYd-CYM1vPQN71SUa4X2sPvKN9GpCkd4uGqpoqLl4.jpg",
+      "size_bytes": 4174982,
+      "sha256": "d4651877e098335bcf40def54946b85f6b0fbca37d1a90a4778b86aa9a2a2e5e",
+      "role": "layout_authority",
+      "modified": false
+    }
+  ],
+  "batch_limit": 10,
+  "count_semantics": "null = not established; 0 verified means no fresh source comparison yet",
+  "source_page_count": 187,
+  "occurrence_count_basis": "Fresh 1–33 label inventory in each of eight source papers, with three OCR label omissions visually resolved; not a fidelity/completeness claim for extracted text.",
+  "next_record": "P01-Q033",
+  "scientific_figure_groups_handled": 30,
+  "tables_handled": 8,
+  "next_unextracted_record": null,
+  "unresolved_record_ids": [
+    "P01-Q033"
+  ],
+  "last_successful_remote_checkpoint": {
+    "commit": "2cdb8e591cd65fc55ca116af7ae254bd68ae4e00",
+    "remote_ref": "refs/heads/arena/c2c6fc2d-new",
+    "remote_sha_verified": true,
+    "evidence_log": "logs/remote_publication_2cdb8e591cd6.json"
+  }
+}

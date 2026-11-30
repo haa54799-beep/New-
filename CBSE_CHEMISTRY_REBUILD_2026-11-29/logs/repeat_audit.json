@@ -1,0 +1,12 @@
+{
+  "method": "Whitespace-insensitive equality of full stem, body_text and choices; scientific assets not used to infer identity; near repeats not numerically classified. No deduplication.",
+  "exact_text_repeat_groups": [
+    [
+      "P02-Q013",
+      "P08-Q014"
+    ]
+  ],
+  "exact_text_repeated_occurrences": 2,
+  "exact_text_repeats_beyond_first": 1,
+  "all_parent_occurrences_retained": 264
+}

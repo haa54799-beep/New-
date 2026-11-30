@@ -20,3 +20,8 @@ The reference depicts a textbook page: two justified columns, bold centered sect
 
 ## Remaining work
 Extract and visually compare every question in batches of at most 10, including parts/ORs/case text/data/marks. Build and verify scientific assets. Complete alternate extraction checks for unreliable selectable text. Then publish and visually audit mandatory final DOCX/PDF. No final files exist now.
+
+## Final phase closure (supersedes the earlier remaining-work paragraph)
+All 264 parents across eight papers were freshly extracted/source-compared in sequential batches of at most ten; 263 Verified, one unresolved P01-Q033. Batch reviews include complete alternatives, instructions, marks, visuals/data and source spans; raw OCR was not auto-certified. The text layer was an extraction aid, not a source-fidelity certificate. There is no invented aggregate OCR accuracy percentage. All 8 tables and 30 source graphic occurrences are in the inventory. English questions only; general exam administration, Hindi companion copies and unrelated page furniture excluded.
+
+The final exporter creates native DOCX prose/sub/sup/math/tables/marks plus reviewed scientific figures. Native LibreOffice kit 0.2.4 renders the same DOCX into the 32-page PDF. Full-page export inspection and 264-record reconciliation completed; see final quality/audit logs for exact checks and limitations. The reference two-column design is approximated, not claimed pixel-identical. Final source glyph uncertainty and layout/editability exceptions remain disclosed.

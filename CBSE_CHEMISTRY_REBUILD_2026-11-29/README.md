@@ -1,28 +1,26 @@
-# CBSE Class 12 Chemistry — fresh reconstruction
+# CBSE Class 12 Chemistry — source-based question collection
 
-## Current status (interim; not final)
-Eight source papers; 264 parent occurrences in a fresh source-label inventory. Extracted: 264. Source-checked: 264. Verified: 263. Needs review: 0. Specific unresolved records: 1. Next record: **P01-Q033**.
+**COMPLETE WITH DISCLOSED EXCEPTIONS** — 264 occurrences / 8 papers; 263 verified, P01-Q033 unresolved. This is a fresh rebuild; no missing historical extraction was recovered or inherited.
 
-No final DOCX or PDF has been published. Final export and independent audit phases are pending; an incomplete proof must never be named final_question_collection.docx/pdf. The historical reconstruction was not recovered; none of its claims were imported as verification evidence.
+## Open the collection
+- **[final_question_collection.docx](final_question_collection.docx)** — editable prose, marks, 8 tables and 135 OMML objects; 264 bookmarks. Scientific figures are embedded images with source/editable SVG assets alongside.
+- **[final_question_collection.pdf](final_question_collection.pdf)** — 32 audited pages, converted directly from the same DOCX. DOCX also renders to 32 pages in the recorded native renderer; other applications may repaginate.
+- [quality_audit_report.md](quality_audit_report.md) and [uncertainty_report.md](uncertainty_report.md) — required reading for limitations, especially the retained `But-l-ene` glyph in P01-Q033 and non-identical reference pagination.
 
-## Source authorities and organization
-- Original repository PDF is content authority, original repository JPG is visual-layout authority. `source_inventory.csv` records names, sizes and SHA-256; originals are unchanged.
-- `extraction/paper_inventory.json` and `paper_boundary_report.md`: source boundaries/English page mapping.
-- `extraction/occurrence_index.json`: 264 occurrence IDs and detected label locations, not complete extraction page spans.
-- `question_ledger.csv`: every occurrence, persistent text/status/provenance; inventory-only rows have empty extracted text and need review.
-- `extraction/compiled_questions.json`: structured extracted records, scientific asset positions and printed marks. `batch_*.json` also holds shared instruction paragraphs and section headings; these are required content, not disposable metadata.
-- `reviews/`: individual source-comparison statements and hashed evidence. Verified refers to source-content review, NOT final exported-page approval.
-- `assets/`: scientific redraws, source fallbacks and source evidence; `diagram_and_asset_inventory.csv` gives counts/provenance.
-- `logs/requirements.lock.txt`: installed package versions. Environments/render caches are excluded from Git and backups.
+Original authorities: repository-root `25_Chemistry (1).pdf` (187 pages, content) and `1GUYd-CYM1vPQN71SUa4X2sPvKN9GpCkd4uGqpoqLl4.jpg` (two-column design). Names, sizes and unchanged SHA-256 values: `source_inventory.csv`. No answers or external question text added.
 
-## Resume without repeating reviewed work
-1. Read `progress_manifest.json` and the latest checkpoint receipt. If the omitted environment is absent, run `sh scripts/bootstrap.sh` from this directory (installs the locked dependencies and enforces headless OpenCV). Validate source hashes and reopen the ledger. Do not rerun the occurrence-index initializer: it refuses to overwrite extracted content.
-2. Earliest nonverified record: **P01-Q033**. Keep unresolved items explicitly queued; next new extraction is **None**. Process at most 10 parent occurrences per batch. Render source pages using PyMuPDF; compare complete wording and all parts/ORs/marks/notation/assets directly. Raw OCR is only a draft.
-3. Save structured batch JSON with source-comparison notes; use `scripts/apply_reviewed_batch.py extraction/BATCH.json` only AFTER actual image review. It does not perform review and must never be used to auto-certify OCR. Preserve shared instructions in batch JSON.
-4. Run `scripts/update_status.py`, then `scripts/persist.py UNIQUE_CHECKPOINT_NAME`. The latter validates sources/review evidence, commits, writes two ZIP copies, reopens and compares every archive member, then commits receipts.
-5. Run `scripts/publish_checkpoint.py` to push ONLY current branch `arena/c2c6fc2d-new`, confirm the remote ref, save publication evidence, and push its receipt. It fails rather than claiming success on a rejected push. Run `scripts/check_resume.py` for mechanical recovery checks; capture its JSON output outside the project or in memory before writing logs (an empty redirected in-project JSON is correctly rejected). The ledger commit_id is review-base context; checkpoint receipts record the later content commit.
+## Evidence and navigation
+`question_ledger.csv/json` hold all 264 text/status/provenance rows; `source_to_question_mapping.csv` links source spans to final bookmarks and conservative PDF page ranges. `extraction/compiled_questions.json` plus batch-level headings/shared instructions are required to rebuild complete content. `reviews/` holds fresh source-image comparison receipts. `paper_boundary_report.md`, `extraction_and_ocr_report.md`, `diagram_and_asset_inventory.csv` and `logs/final_*audit.json` document scope and audits. Repeats remain separate; exact-text repeat audit is in `logs/repeat_audit.json`.
 
-## Recovery copies
-Project backups: `backups/`; separate local copies: repository-level `CBSE_CHEMISTRY_RECOVERY_BACKUPS/`. Both copies have been byte-compared and archives reopened at saved checkpoints. Early ZIPs are full snapshots; subsequent ZIPs are incremental to avoid quadratic storage growth. **Retain every referenced parent archive in each backup location.** `scripts/recovery_archive.py ARCHIVE.zip` validates a complete logical snapshot, and adding a NEW_DESTINATION argument restores exclusively there (never overwrite the active project). Every parent hash and logical file hash is checked, and both copy chains are reopened and compared. Archives omit recursive backups, environments, source render caches, and working proof caches. Source identity is included; original source bytes are already tracked in the repository. These local copies alone are NOT off-machine backups. Successful GitHub pushes are independently verified by remote ref and recorded separately; never infer a push succeeded from a local commit.
+## Rebuild (repository root)
+Use the project virtual environment with dependencies in `logs/final_export_requirements.lock.txt` (the earlier OCR lock remains separately preserved). Install the native renderer with `npm install --prefix .cache/office-tools @deepseek-ai/libreoffice-kit@0.2.4 --no-audit --no-fund`.
 
-One agent performs all roles sequentially. No parallel agents or background autonomous verification. No final completion claim until every record and all exported pages pass audit.
+1. `.venv/bin/python scripts/build_collection.py` from this project directory creates `working/question_collection_candidate.docx` and its ordered IR.
+2. From repository root: `node CBSE_CHEMISTRY_REBUILD_2026-11-29/scripts/render_docx.mjs INPUT.docx NEW_OUTPUT.pdf`. Existing PDF outputs are deliberately not overwritten.
+3. Run `scripts/audit_exports.py ABSOLUTE_PDF_PATH` with the project Python; review every changed output page. Audit output alone does not perform visual review. Run `scripts/audit_native_content.py` to validate final-path text agreement.
+4. Do not rerun the interim `update_status.py` or initializer on this final state: they intentionally generate interim reports. Do not run `finalize_reports.py` on an unreviewed or changed candidate; its v7-specific assertions are for this reviewed publication.
+
+## Recovery / persistence
+All batches were saved in groups of at most 10 parents. `progress_manifest.json` names the latest checkpoint, paired backup archives and independently verified remote publication evidence. Local archives reside in `backups/` and repository-level `CBSE_CHEMISTRY_RECOVERY_BACKUPS/`. **Both locations share a filesystem**; only a verified GitHub push supplies a separately hosted copy. ZIPs are incremental: retain every referenced parent. `scripts/recovery_archive.py ARCHIVE.zip [NEW_DESTINATION]` checks every parent/hash and only restores into a new destination. Final exports, reports, reviews and assets are included; environments, working proofs and recursive backups are excluded. Originals are already tracked in Git and source identity is included in archives.
+
+The pre-final report state is preserved in `checkpoints/pre_final_reports/`; previous checkpoints/receipts and historical recovery artifacts remain untouched. One agent used sequential specialist roles; no delegated agents or cloud writes.

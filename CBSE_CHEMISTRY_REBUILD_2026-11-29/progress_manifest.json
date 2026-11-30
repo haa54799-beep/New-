@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "source-based rebuild; no prior extraction restored",
   "session_date": "2026-11-29",
-  "phase": "4_question_source_verification_in_progress",
+  "phase": "final_export_audited_with_disclosed_exceptions",
   "total_papers_identified": 8,
   "total_question_occurrences_identified": 264,
   "questions_extracted": 264,
@@ -10,16 +10,12 @@
   "questions_fully_verified": 263,
   "questions_needing_review": 0,
   "unresolved_questions": 1,
-  "last_successfully_saved_checkpoint": "checkpoint_paper08_questions_031-033",
-  "last_successful_backup": {
-    "external_backup": "CBSE_CHEMISTRY_RECOVERY_BACKUPS/checkpoint_paper08_questions_031-033.zip",
-    "project_backup": "CBSE_CHEMISTRY_REBUILD_2026-11-29/backups/checkpoint_paper08_questions_031-033.zip",
-    "sha256": "28f5a395ce084e70c0ffa9433d1201e4a726b64767d974d31650b1d1332ab7d3"
-  },
+  "last_successfully_saved_checkpoint": "checkpoint_final_collection_disclosed_exceptions",
+  "last_successful_backup": null,
   "last_successful_git_commit": "6184ad11fe11598d4658099c7580653788e4e878",
-  "final_docx": null,
-  "final_pdf": null,
-  "completion_claim": false,
+  "final_docx": "CBSE_CHEMISTRY_REBUILD_2026-11-29/final_question_collection.docx",
+  "final_pdf": "CBSE_CHEMISTRY_REBUILD_2026-11-29/final_question_collection.pdf",
+  "completion_claim": true,
   "source_files": [
     {
       "filename": "25_Chemistry (1).pdf",
@@ -52,5 +48,19 @@
     "remote_ref": "refs/heads/arena/c2c6fc2d-new",
     "remote_sha_verified": true,
     "evidence_log": "logs/remote_publication_2cdb8e591cd6.json"
-  }
+  },
+  "final_pdf_page_count": 32,
+  "final_docx_rendered_page_count": 32,
+  "final_pages_visually_reviewed": 32,
+  "all_acceptance_criteria_passed": false,
+  "completion_status": "COMPLETE WITH DISCLOSED EXCEPTIONS",
+  "final_export_audit": "logs/final_export_structural_audit.json",
+  "final_native_content_audit": "logs/final_native_content_audit.json",
+  "source_to_question_mapping": "source_to_question_mapping.csv",
+  "disclosed_exceptions": [
+    "P01-Q033 But-l-ene glyph unresolved; no chemistry-driven correction",
+    "Reference-inspired rather than pixel-identical: ragged-right prose, some long questions split across columns/pages, varying figure scales and paper-ending whitespace",
+    "Scientific figures are embedded high-resolution images; editable source SVGs/fallbacks accompany them; document prose, tables, marks and 135 math objects editable",
+    "Dual ZIP locations share the sandbox filesystem; independently hosted GitHub copy requires verified publication"
+  ]
 }
