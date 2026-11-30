@@ -78,16 +78,57 @@ P01-Q018,P01,11,B,18,(a);(b),"Complete and balance the following chemical equati
 (b) Cr₂O₇²⁻(aq) + 6Fe²⁺(aq) + 14H⁺(aq) ⟶",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper01_questions_011-020,450dfb2e2b40e843a6e1625baa0a409a52886ac8,2,PDF p11: printed 2
 P01-Q019,P01,11,B,19,,Would you expect benzaldehyde to be more reactive or less reactive in nucleophilic addition reactions than propanal ? Justify your answer.,raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper01_questions_011-020,450dfb2e2b40e843a6e1625baa0a409a52886ac8,2,PDF p11: printed 2
 P01-Q020,P01,11,B,20,(a);(b),Identify A and B in each of the following reaction sequence :,raw OCR draft + manual source-image transcription and complete visual comparison,assets/P01-Q020_sequences.svg,source_checked,verified,,,checkpoint_paper01_questions_011-020,450dfb2e2b40e843a6e1625baa0a409a52886ac8,2,PDF p11: printed (1 + 1 = 2)
-P01-Q021,P01,11,B,21,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
-P01-Q022,P01,13,C,22,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P01-Q023,P01,13,C,23,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P01-Q024,P01,13,C,24,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P01-Q025,P01,13,C,25,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P01-Q026,P01,15,C,26,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P01-Q027,P01,15,C,27,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P01-Q028,P01,15,C,28,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P01-Q029,P01,17,D,29,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,4,paper section declaration; confirm during question review
-P01-Q030,P01,19,D,30,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,4,paper section declaration; confirm during question review
+P01-Q021,P01,11,B,21,(a);(b),"Write the reactions involved when D-glucose is treated with the following reagents :
+(a) HCN
+(b) Br₂ water",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper01_questions_021-030,710a9bce4add28376106e86dbd1d385aa8fc6e2a,2,PDF p11: printed (1 + 1 = 2)
+P01-Q022,P01,13,C,22,,A solution of glucose (molar mass = 180 g mol⁻¹) in water has a boiling point of 100.20 °C. Calculate the freezing point of the same solution. Molal constants for water K_{f} and K_{b} are 1.86 K kg mol⁻¹ and 0.512 K kg mol⁻¹ respectively.,raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper01_questions_021-030,710a9bce4add28376106e86dbd1d385aa8fc6e2a,3,PDF p13: printed 3
+P01-Q023,P01,13,C,23,(a)/(i)/(ii);(b),"(a) State the following :
+(i) Kohlrausch law of independent migration of ions and
+(ii) Faraday’s first law of electrolysis.
+(b) Using E°_{values} of X and Y given below, predict which is better for coating the surface of iron to prevent corrosion and why ?
+Given E°_{X²⁺/X} = –2.36 V,
+E°_{Y²⁺/Y} = –0.14 V,
+E°_{Fe²⁺/Fe} = –0.44 V",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper01_questions_021-030,710a9bce4add28376106e86dbd1d385aa8fc6e2a,3,PDF p13: printed 3
+P01-Q024,P01,13,C,24,,"A certain reaction is 50% complete in 20 minutes at 300 K and the same reaction is 50% complete in 5 minutes at 350 K. Calculate the activation energy if it is a first order reaction.
+[R = 8.314 J K⁻¹ mol⁻¹; log 4 = 0.602]",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper01_questions_021-030,710a9bce4add28376106e86dbd1d385aa8fc6e2a,3,PDF p13: printed 3
+P01-Q025,P01,13,C,25,(a);(b);(c),"The elements of 3d transition series are given as :
+Sc, Ti, V, Cr, Mn, Fe, Co, Ni, Cu, Zn
+Answer the following :
+(a) Copper has exceptionally positive E°_{M²⁺/M} value, why ?
+(b) Which element is a strong reducing agent in +2 oxidation state and why ?
+(c) Zn²⁺ salts are colourless. Why ?",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper01_questions_021-030,710a9bce4add28376106e86dbd1d385aa8fc6e2a,3,PDF p13: printed (1 + 1 + 1 = 3)
+P01-Q026,P01,15,C,26,(A)/(a)/(b)/(c); OR (B)/(a)/(b)/(c),"(A) Draw the structure of the major monohalo product for each of the following reaction :
+OR
+(B) How do you convert :
+(a) Chlorobenzene to biphenyl
+(b) Propene to 1-Iodopropane
+(c) 2-bromobutane to but-2-ene.",raw OCR draft + manual source-image transcription and complete visual comparison,assets/P01-Q026_reactions.svg,source_checked,verified,,,checkpoint_paper01_questions_021-030,710a9bce4add28376106e86dbd1d385aa8fc6e2a,3,PDF p15: A printed (1 + 1 + 1 = 3); B printed (3 × 1 = 3)
+P01-Q027,P01,15,C,27,(a);(b)/(i)/(ii),"(a) Arrange the following compounds in increasing order of their boiling point :
+(CH₃)₂NH, CH₃CH₂NH₂, CH₃CH₂OH.
+(b) Give plausible explanation for each of the following :
+(i) Aromatic primary amines cannot be prepared by Gabriel Phthalimide synthesis.
+(ii) Amides are less basic than amines.",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper01_questions_021-030,710a9bce4add28376106e86dbd1d385aa8fc6e2a,3,PDF p15: printed (1 + 2 = 3)
+P01-Q028,P01,15,C,28,(a);(b);(c),"(a) What is the difference between native protein and denatured protein ?
+(b) Which one of the following is a disaccharide ?
+Glucose, Lactose, Amylose, Fructose
+(c) Which vitamin is responsible for the coagulation of blood ?",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper01_questions_021-030,710a9bce4add28376106e86dbd1d385aa8fc6e2a,3,PDF p15: printed (1 + 1 + 1 = 3)
+P01-Q029,P01,17,D,29,(a)/(i)/(ii);(b); OR (b);(c),"The rate of a chemical reaction is expressed either in terms of decrease in the concentration of reactants or increase in the concentration of a product per unit time. Rate of the reaction depends upon the nature of reactants, concentration of reactants, temperature, presence of catalyst, surface area of the reactants and presence of light. Rate of reaction is directly related to the concentration of reactant. Rate law states that the rate of reaction depends upon the concentration terms on which the rate of reaction actually depends, as observed experimentally. The sum of powers of the concentration of the reactants in the Rate law expression is called order of reaction while the number of reacting species taking part in an elementary reaction which must collide simultaneously in order to bring about a chemical reaction is called molecularity of the reaction.
+Answer the following questions :
+(a) (i) What is a rate determining step ?
+(ii) Define complex reaction.
+(b) What is the effect of temperature on the rate constant of a reaction ?
+OR
+(b) Why is molecularity applicable only for elementary reactions whereas order is applicable for elementary as well as complex reactions ?
+(c) The conversion of molecule X to Y follows second order kinetics. If concentration of X is increased 3 times, how will it affect the rate of formation of Y ?",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper01_questions_021-030,710a9bce4add28376106e86dbd1d385aa8fc6e2a,4,PDF p17: a (1 + 1 = 2); b 1; OR b 1; c 1
+P01-Q030,P01,19,D,30,(a)/(i)/(ii);(b);(c); OR (c),"Phenols undergo electrophilic substitution reactions readily due to the strong activating effect of OH group attached to the benzene ring. Since, the OH group increases the electron density more to o– and p– positions therefore OH group is ortho, para-directing. Reimer-Tiemann reaction is one of the examples of aldehyde group being introduced on the aromatic ring of phenol, ortho to the hydroxyl group. This is a general method used for the ortho-formylation of phenols.
+Answer the following questions :
+(a) What happens when phenol reacts with
+(i) Br₂/CS₂
+(ii) Conc. HNO₃
+(b) Why phenol does not undergo protonation readily ?
+(c) Which is a stronger acid – phenol or cresol ? Give reason.
+OR
+(c) Write the IUPAC name of the product formed in the Reimer-Tiemann reaction.",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper01_questions_021-030,710a9bce4add28376106e86dbd1d385aa8fc6e2a,4,PDF p19: a 2; b 1; c 1; OR c 1
 P01-Q031,P01,19;21,E,31,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review
 P01-Q032,P01,21;23,E,32,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review
 P01-Q033,P01,23,E,33,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review

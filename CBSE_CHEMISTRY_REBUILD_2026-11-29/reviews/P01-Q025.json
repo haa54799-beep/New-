@@ -1,0 +1,32 @@
+{
+  "record_id": "P01-Q025",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper01_questions_021-030",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with source PDF pages 11, 13, 15, 17 and 19 in this execution, including every line of both case passages and all subparts/ORs. Q26 SVG rendered and compared; detached label/renderer-anchor problem fixed, rerendered, and inspected before acceptance.",
+  "notes": "All ten elements preserved in source order. Complete (a,b,c), plus sign in +2, Zn2+ and E degree subscript M2+/M checked. No element/answer added.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "2423dc7908e746512bf74ff06f599444393b3b6ec2c32bbff92470ac7b0c7b0f",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P01_021-030.json",
+      "sha256": "b379fb110f98ae8100ce192079b218ba6fa940745824629f361ce7a6aa9257aa"
+    },
+    {
+      "path": "assets/source_evidence/page_013.png",
+      "sha256": "d69e86b368c2b0e9680146ece279c10fae557fed5877861fdd45b4c0c0f99f0a"
+    }
+  ],
+  "batch_source": "extraction/batch_P01_021-030.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

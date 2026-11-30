@@ -1,0 +1,32 @@
+{
+  "record_id": "P01-Q029",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper01_questions_021-030",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with source PDF pages 11, 13, 15, 17 and 19 in this execution, including every line of both case passages and all subparts/ORs. Q26 SVG rendered and compared; detached label/renderer-anchor problem fixed, rerendered, and inspected before acceptance.",
+  "notes": "Every line of full case paragraph compared, including singular reactant, capitalization Rate law and all listed rate factors. Complete a(i,ii), both alternatives labelled b, and c included; OR applies only to b. Shared Section D instruction retained separately. No case text shortened.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "4e5a3561ebe007d3a1ec506e728d315e10b863e56e9fd582c1bdca36ead902f2",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P01_021-030.json",
+      "sha256": "b379fb110f98ae8100ce192079b218ba6fa940745824629f361ce7a6aa9257aa"
+    },
+    {
+      "path": "assets/source_evidence/page_017.png",
+      "sha256": "c0f9641d55db7caee5aaa34abce8232ed09ab5ebdd66b17e1f7bffe400f46138"
+    }
+  ],
+  "batch_source": "extraction/batch_P01_021-030.json",
+  "final_export_visual_check": "pending; no final export yet"
+}
