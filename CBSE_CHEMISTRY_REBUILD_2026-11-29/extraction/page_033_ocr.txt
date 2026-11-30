@@ -1,0 +1,28 @@
+For question number 13 to 16, two statements are given - one labelled as
+Assertion (A) and the other labelled as Reason (R).Select the correct
+answer to these questions from the codes (A),(B),(C) and (D) as given
+below :
+(A)Both Assertion (A) and Reason (R) are true and Reason (R) is the
+correct explanation of the Assertion (A).
+(B)
+Both Assertion (A) and Reason (R) are true,but Reason (R) is not the
+correct explanation of the Assertion (A).
+(C)
+Assertion (A) is true, but Reason (R) is false.
+(D)Assertion (A) is false,but Reason (R) is true.
+13.Assertion (A) : In a first order reaction, if the concentration of the
+reactant is doubled,its half-life is also doubled.
+Reason (R) : The half-life of a reaction does not depend upon the initial
+concentration of the reactant in a first order reaction.
+14. Assertion (A) : Cu cannot liberate H, on reaction with dilute mineral
+acids.
+Reason (R) : Cu has positive electrode potential.
+15. Assertion (A) : Aromatic primary amines cannot be prepared by Gabriel
+Phthalimide synthesis.
+Reason(R）:Aryl halides do not undergo nucleophilic substitution
+reaction with the anion formed by phthalimide.
+16. Assertion (A) : Vitamin D cannot be stored in our body.
+Reason (R) : Vitamin D is fat soluble vitamin and is not excreted from
+the body in urine.
+56/2/1
+P.T.O.

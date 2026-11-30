@@ -1,0 +1,626 @@
+{
+  "source_page": 33,
+  "render_scale": 2,
+  "render_sha256": "c02c8eca9990f9b56bc5bd56b21997d1272d75e9528e859e6632b87dc7a3ec17",
+  "engine": "RapidOCR_onnxruntime; package-bundled detector/classifier/recognizer",
+  "seconds": 2.672664165496826,
+  "status": "unverified_raw_ocr",
+  "lines": [
+    {
+      "box": [
+        [
+          182.0,
+          268.0
+        ],
+        [
+          1014.0,
+          269.0
+        ],
+        [
+          1014.0,
+          298.0
+        ],
+        [
+          182.0,
+          297.0
+        ]
+      ],
+      "text": "For question number 13 to 16, two statements are given - one labelled as",
+      "confidence": 0.9902091779642634
+    },
+    {
+      "box": [
+        [
+          184.0,
+          308.0
+        ],
+        [
+          1013.0,
+          308.0
+        ],
+        [
+          1013.0,
+          334.0
+        ],
+        [
+          184.0,
+          334.0
+        ]
+      ],
+      "text": "Assertion (A) and the other labelled as Reason (R).Select the correct",
+      "confidence": 0.9754987333131873
+    },
+    {
+      "box": [
+        [
+          183.0,
+          344.0
+        ],
+        [
+          1012.0,
+          346.0
+        ],
+        [
+          1012.0,
+          371.0
+        ],
+        [
+          183.0,
+          369.0
+        ]
+      ],
+      "text": "answer to these questions from the codes (A),(B),(C) and (D) as given",
+      "confidence": 0.970680876918461
+    },
+    {
+      "box": [
+        [
+          182.0,
+          380.0
+        ],
+        [
+          268.0,
+          380.0
+        ],
+        [
+          268.0,
+          408.0
+        ],
+        [
+          182.0,
+          408.0
+        ]
+      ],
+      "text": "below :",
+      "confidence": 0.9938974806240627
+    },
+    {
+      "box": [
+        [
+          184.0,
+          427.0
+        ],
+        [
+          1010.0,
+          427.0
+        ],
+        [
+          1010.0,
+          453.0
+        ],
+        [
+          184.0,
+          453.0
+        ]
+      ],
+      "text": "(A)Both Assertion (A) and Reason (R) are true and Reason (R) is the",
+      "confidence": 0.9774902018148508
+    },
+    {
+      "box": [
+        [
+          240.0,
+          464.0
+        ],
+        [
+          682.0,
+          464.0
+        ],
+        [
+          682.0,
+          490.0
+        ],
+        [
+          240.0,
+          490.0
+        ]
+      ],
+      "text": "correct explanation of the Assertion (A).",
+      "confidence": 0.99238943326764
+    },
+    {
+      "box": [
+        [
+          185.0,
+          509.0
+        ],
+        [
+          220.0,
+          509.0
+        ],
+        [
+          220.0,
+          532.0
+        ],
+        [
+          185.0,
+          532.0
+        ]
+      ],
+      "text": "(B)",
+      "confidence": 0.9948823650677999
+    },
+    {
+      "box": [
+        [
+          238.0,
+          508.0
+        ],
+        [
+          1011.0,
+          508.0
+        ],
+        [
+          1011.0,
+          534.0
+        ],
+        [
+          238.0,
+          534.0
+        ]
+      ],
+      "text": "Both Assertion (A) and Reason (R) are true,but Reason (R) is not the",
+      "confidence": 0.9726751113639158
+    },
+    {
+      "box": [
+        [
+          241.0,
+          545.0
+        ],
+        [
+          684.0,
+          545.0
+        ],
+        [
+          684.0,
+          571.0
+        ],
+        [
+          241.0,
+          571.0
+        ]
+      ],
+      "text": "correct explanation of the Assertion (A).",
+      "confidence": 0.989094713839089
+    },
+    {
+      "box": [
+        [
+          186.0,
+          593.0
+        ],
+        [
+          221.0,
+          593.0
+        ],
+        [
+          221.0,
+          616.0
+        ],
+        [
+          186.0,
+          616.0
+        ]
+      ],
+      "text": "(C)",
+      "confidence": 0.9870651165644327
+    },
+    {
+      "box": [
+        [
+          231.0,
+          590.0
+        ],
+        [
+          731.0,
+          589.0
+        ],
+        [
+          731.0,
+          616.0
+        ],
+        [
+          231.0,
+          617.0
+        ]
+      ],
+      "text": "Assertion (A) is true, but Reason (R) is false.",
+      "confidence": 0.9767315311634794
+    },
+    {
+      "box": [
+        [
+          183.0,
+          632.0
+        ],
+        [
+          730.0,
+          632.0
+        ],
+        [
+          730.0,
+          661.0
+        ],
+        [
+          183.0,
+          661.0
+        ]
+      ],
+      "text": "(D)Assertion (A) is false,but Reason (R) is true.",
+      "confidence": 0.9801834639237852
+    },
+    {
+      "box": [
+        [
+          126.0,
+          722.0
+        ],
+        [
+          1013.0,
+          723.0
+        ],
+        [
+          1013.0,
+          752.0
+        ],
+        [
+          126.0,
+          751.0
+        ]
+      ],
+      "text": "13.Assertion (A) : In a first order reaction, if the concentration of the",
+      "confidence": 0.9791932285648502
+    },
+    {
+      "box": [
+        [
+          238.0,
+          762.0
+        ],
+        [
+          763.0,
+          761.0
+        ],
+        [
+          764.0,
+          786.0
+        ],
+        [
+          238.0,
+          787.0
+        ]
+      ],
+      "text": "reactant is doubled,its half-life is also doubled.",
+      "confidence": 0.968258055448532
+    },
+    {
+      "box": [
+        [
+          184.0,
+          807.0
+        ],
+        [
+          1011.0,
+          807.0
+        ],
+        [
+          1011.0,
+          833.0
+        ],
+        [
+          184.0,
+          833.0
+        ]
+      ],
+      "text": "Reason (R) : The half-life of a reaction does not depend upon the initial",
+      "confidence": 0.9850990282346125
+    },
+    {
+      "box": [
+        [
+          240.0,
+          844.0
+        ],
+        [
+          832.0,
+          844.0
+        ],
+        [
+          832.0,
+          870.0
+        ],
+        [
+          240.0,
+          870.0
+        ]
+      ],
+      "text": "concentration of the reactant in a first order reaction.",
+      "confidence": 0.9835615126149995
+    },
+    {
+      "box": [
+        [
+          127.0,
+          932.0
+        ],
+        [
+          1014.0,
+          932.0
+        ],
+        [
+          1014.0,
+          961.0
+        ],
+        [
+          127.0,
+          961.0
+        ]
+      ],
+      "text": "14. Assertion (A) : Cu cannot liberate H, on reaction with dilute mineral",
+      "confidence": 0.9889682996762942
+    },
+    {
+      "box": [
+        [
+          239.0,
+          976.0
+        ],
+        [
+          309.0,
+          976.0
+        ],
+        [
+          309.0,
+          1004.0
+        ],
+        [
+          239.0,
+          1004.0
+        ]
+      ],
+      "text": "acids.",
+      "confidence": 0.9999241928259531
+    },
+    {
+      "box": [
+        [
+          182.0,
+          1020.0
+        ],
+        [
+          730.0,
+          1021.0
+        ],
+        [
+          730.0,
+          1051.0
+        ],
+        [
+          182.0,
+          1050.0
+        ]
+      ],
+      "text": "Reason (R) : Cu has positive electrode potential.",
+      "confidence": 0.9964975678190893
+    },
+    {
+      "box": [
+        [
+          127.0,
+          1110.0
+        ],
+        [
+          1013.0,
+          1110.0
+        ],
+        [
+          1013.0,
+          1140.0
+        ],
+        [
+          127.0,
+          1140.0
+        ]
+      ],
+      "text": "15. Assertion (A) : Aromatic primary amines cannot be prepared by Gabriel",
+      "confidence": 0.9853674557111035
+    },
+    {
+      "box": [
+        [
+          240.0,
+          1147.0
+        ],
+        [
+          497.0,
+          1149.0
+        ],
+        [
+          497.0,
+          1176.0
+        ],
+        [
+          239.0,
+          1174.0
+        ]
+      ],
+      "text": "Phthalimide synthesis.",
+      "confidence": 0.9965860057960857
+    },
+    {
+      "box": [
+        [
+          183.0,
+          1192.0
+        ],
+        [
+          1011.0,
+          1195.0
+        ],
+        [
+          1011.0,
+          1220.0
+        ],
+        [
+          183.0,
+          1218.0
+        ]
+      ],
+      "text": "Reason(R）:Aryl halides do not undergo nucleophilic substitution",
+      "confidence": 0.9502563098120311
+    },
+    {
+      "box": [
+        [
+          239.0,
+          1229.0
+        ],
+        [
+          766.0,
+          1230.0
+        ],
+        [
+          765.0,
+          1257.0
+        ],
+        [
+          239.0,
+          1256.0
+        ]
+      ],
+      "text": "reaction with the anion formed by phthalimide.",
+      "confidence": 0.9561331220295118
+    },
+    {
+      "box": [
+        [
+          126.0,
+          1318.0
+        ],
+        [
+          812.0,
+          1320.0
+        ],
+        [
+          812.0,
+          1348.0
+        ],
+        [
+          126.0,
+          1346.0
+        ]
+      ],
+      "text": "16. Assertion (A) : Vitamin D cannot be stored in our body.",
+      "confidence": 0.9835837119716709
+    },
+    {
+      "box": [
+        [
+          181.0,
+          1363.0
+        ],
+        [
+          1012.0,
+          1362.0
+        ],
+        [
+          1012.0,
+          1391.0
+        ],
+        [
+          181.0,
+          1392.0
+        ]
+      ],
+      "text": "Reason (R) : Vitamin D is fat soluble vitamin and is not excreted from",
+      "confidence": 0.9822099430220468
+    },
+    {
+      "box": [
+        [
+          241.0,
+          1402.0
+        ],
+        [
+          439.0,
+          1402.0
+        ],
+        [
+          439.0,
+          1429.0
+        ],
+        [
+          241.0,
+          1429.0
+        ]
+      ],
+      "text": "the body in urine.",
+      "confidence": 0.9857264227337308
+    },
+    {
+      "box": [
+        [
+          125.0,
+          1465.0
+        ],
+        [
+          199.0,
+          1465.0
+        ],
+        [
+          199.0,
+          1492.0
+        ],
+        [
+          125.0,
+          1492.0
+        ]
+      ],
+      "text": "56/2/1",
+      "confidence": 0.9997894863287607
+    },
+    {
+      "box": [
+        [
+          998.0,
+          1465.0
+        ],
+        [
+          1080.0,
+          1465.0
+        ],
+        [
+          1080.0,
+          1492.0
+        ],
+        [
+          998.0,
+          1492.0
+        ]
+      ],
+      "text": "P.T.O.",
+      "confidence": 0.9943579534689585
+    }
+  ]
+}

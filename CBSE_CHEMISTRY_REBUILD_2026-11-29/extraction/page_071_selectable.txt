@@ -1,0 +1,74 @@
+ 
+ 
+ 
+56/4/1 
+ # 23 # 
+P.T.O. 
+(ii) 
+Account for the following : 
+ 
+ 
+ 
+(I) 
+We cannot determine the order of a reaction by taking 
+into consideration the balanced chemical equation.  
+1 
+ 
+ 
+ 
+(II) 
+A bimolecular reaction may become kinetically of first 
+order under a specified condition.  
+1 
+                                           OR 
+ 
+(b) 
+(i) 
+The rate of the chemical reaction doubles for an increase of 
+10 K in absolute temperature from 298 K. Calculate 
+activation energy (Ea).  
+3 
+ 
+ 
+ 
+ 
+[2·303 R = 19·15 JK–1 mol–1,  log 2 = 0·3]  
+(ii) 
+For a reaction :  
+ 
+ 
+ 
+ 
+ 
+2H2O2 
+–
+I
+⎯⎯⎯→ 2H2O + O2   
+ 
+ 
+ 
+the proposed mechanism is as given below : 
+ 
+ 
+ 
+(I) 
+H2O2 + I – ⎯⎯→ H2O + IO–  (slow) 
+ 
+ 
+ 
+(II) 
+H2O2 + IO– ⎯⎯→ H2O + I – + O2  (fast)   
+ 
+ 
+ 
+ 
+(1) 
+Write rate law for the reaction. 
+ 
+ 
+ 
+ 
+(2) 
+Write the overall order and molecularity of the 
+reaction. 
+2 

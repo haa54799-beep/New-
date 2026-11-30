@@ -1,0 +1,35 @@
+For questions number 13 to 16, two statements are given - one labelled as
+Assertion (A) and the other labelled as Reason (R).Select the correct
+answer to these questions from the codes (A),(B),(C) and (D) as given
+below :
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the
+correct explanation of the Assertion (A).
+(B)
+Both Assertion (A) and Reason (R) are true, but Reason (R) is not the
+correct explanation of the Assertion (A).
+(C)
+Assertion (A) is true, but Reason (R) is false.
+(D)
+）Assertion (A)is false,but Reason (R)is true.
+13. Assertion (A) : [Cr(H2O)]Cl, and  [Fe(H2O)]Cl, are examples of
+homoleptic complexes.
+Reason (R) : All the ligands attached to the metal are the same.
+14. Assertion (A) : The boiling points of alkyl halides decrease in the order :
+RI>RBr > RCl > RF.
+Reason (R)  : The boiling points of alkyl chlorides, bromides and
+iodides are considerably higher than that of the
+hydrocarbon of comparable molecular mass.
+15.Assertion (A): The boiling point of ethanol is higher than that of
+methoxymethane.
+Reason (R) : There is intramolecular hydrogen bonding in ethanol.
+16. Assertion (A) : All naturally occurring α-amino acids except glycine are
+optically active.
+Reason (R):Most
+ naturally
+occurring
+amino
+acids
+have
+L-configuration.
+56/1/1
+P.T.O.

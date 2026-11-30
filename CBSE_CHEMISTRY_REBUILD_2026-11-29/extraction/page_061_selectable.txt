@@ -1,0 +1,100 @@
+ 
+ 
+ 
+56/4/1 
+ # 13 # 
+P.T.O. 
+SECTION C 
+22. 
+(a) 
+Account for the following : 
+3 
+(i) 
+Allyl 
+chloride 
+is 
+hydrolysed 
+more 
+readily 
+than  
+n-propyl chloride. 
+(ii) 
+Isocyanides are formed when alkyl halides are treated with 
+silver cyanide.  
+(iii) 
+Methyl chloride reacts faster with –OH ion in SN2 reaction 
+than t-butyl chloride.  
+ 
+ 
+OR 
+(b) 
+Complete the following reactions by writing the structural 
+formulae of ‘A’ and ‘B’ : 
+3 
+(i) 
+CH3CH = CH2 
+HBr
+Peroxide
+⎯⎯⎯⎯⎯⎯
+→ ‘A’ 
+aq. KOH
+⎯⎯⎯⎯⎯⎯
+→ ‘B’ 
+(ii) 
+CH3CH2CHCH3 
+alc. KOH
+⎯⎯⎯⎯⎯⎯
+→
+
+ ‘A’ 
+HBr
+⎯⎯⎯⎯
+→ ‘B’ 
+ 
+               | 
+ 
+               Cl 
+(iii) 
+‘A’ 
+Mg
+⎯⎯⎯→ CH3CH2MgCl 
+2
+H O
+H+
+⎯⎯⎯⎯→ ‘B’ 
+ 
+                                                            (Main product) 
+23. 
+Calculate the cell voltage of the voltaic cell which is set up by joining 
+following half-cells at 25C : 
+3 
+ 
+Al/Al3+ (0·001 M) and Ni/Ni2+ (0·1 M) 
+ 
+Given : 
+2
+o
+Ni
+/Ni
+E
++
+ = – 0·25 V,   
+3
+o
+Al
+/Al
+E
++
+ = – 1·66 V 
+24. 
+Give explanation for each of the following observations : 
+3 
+(a) 
+With the same d-orbital configuration (d4), Mn3+ ion is an oxidising 
+agent whereas Cr2+ ion is a reducing agent. 
+(b) 
+Actinoid contraction is greater from element to element than that 
+among lanthanoids. 
+(c) 
+Transition metals form large number of interstitial compounds 
+with H, B, C and N.  

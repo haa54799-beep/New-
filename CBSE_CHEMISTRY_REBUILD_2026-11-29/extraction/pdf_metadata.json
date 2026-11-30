@@ -1,0 +1,85 @@
+{
+  "page_count": 187,
+  "metadata": {
+    "format": "PDF 1.7",
+    "title": "",
+    "author": "",
+    "subject": "",
+    "keywords": "",
+    "creator": "",
+    "producer": "pypdf",
+    "creationDate": "",
+    "modDate": "",
+    "trapped": "",
+    "encryption": null
+  },
+  "dimensions": [
+    [
+      523.4400024414062,
+      693.3599853515625
+    ],
+    [
+      552.7559814453125,
+      765.35400390625
+    ],
+    [
+      595.2755737304688,
+      841.8897705078125
+    ],
+    [
+      595.3200073242188,
+      841.9200439453125
+    ]
+  ],
+  "text_empty_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+  ],
+  "warning": "Selectable text may contain custom-font glyphs. Character script counts alone cannot determine visually printed language."
+}

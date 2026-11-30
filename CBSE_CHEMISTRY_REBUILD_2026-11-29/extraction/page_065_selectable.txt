@@ -1,0 +1,87 @@
+ 
+ 
+ 
+56/4/1 
+ # 17 # 
+P.T.O. 
+SECTION D 
+The following questions are case-based questions. Read the case carefully and 
+answer the questions that follow. 
+29. 
+According to the generally accepted definition of the ideal solution there 
+are equal interaction forces acting between molecules belonging to the 
+same or different species. (This is equivalent to the statement that the 
+activity of the components equals the concentration.) Strictly speaking, 
+this condition is fulfilled only in exceptional cases for mixtures (optical 
+isomers, isotopic mixtures of an element, hydrocarbon mixtures). It is 
+still usual to talk about ideal solutions as limiting cases in reality since 
+very dilute solutions behave ideally with respect to the solvent. This view 
+is further supported by the fact that Raoult’s law empirically found for 
+describing the behaviour of the solvent in dilute solutions can be deduced 
+thermodynamically via the assumption of ideal behaviour of the solvent.  
+ 
+Answer the following questions :     
+ 
+ 
+(a) 
+Give one example of miscible liquid pair which shows negative 
+deviation from Raoult’s law. What is the reason for such deviation ? 
+2 
+ 
+(b) 
+(i) 
+State 
+Raoult’s law 
+for 
+a 
+solution containing volatile 
+components.  
+1 
+ 
+ 
+ 
+OR 
+ 
+(b) 
+(ii) Raoult’s law is a special case of Henry’s law. Comment.  
+1 
+ 
+(c) 
+Write two characteristics of an ideal solution.  
+1 
+ 
+ 
+30. 
+Ribose and 2-deoxyribose have an important role in biology. Among the 
+most important derivatives are those with phosphate groups attached at 
+the 5 position. Mono-, di- and tri-phosphate forms are important, as well 
+as 3-5 cyclic monophosphates. Purines and pyrimidines form an 
+important class of compounds with ribose and deoxyribose. When these 
+purine and pyrimidine derivatives are coupled to a ribose sugar, they are 
+called nucleosides.  
+ 
+Answer the following questions :     
+ 
+ 
+(a) 
+What products would be formed when DNA is hydrolysed ? How is 
+DNA different from RNA with reference to a structure ?  
+2 
+ 
+(b) 
+Differentiate between nucleotide and nucleoside.  
+1 
+ 
+(c) 
+(i) 
+Mention two important functions of nucleic acid.  
+1 
+ 
+ 
+ 
+OR 
+ 
+(c) 
+(ii) Name the linkage which joins two nucleotides. Name the base 
+that is found in nucleotide of RNA but not in DNA. 
+1 

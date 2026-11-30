@@ -1,0 +1,103 @@
+ 
+ 
+ 
+56/7/1 
+ # 23 # 
+P.T.O. 
+(iv) 
+Complete the following equation : 
+ 
+ 
+ 
+              
+ 
+ 
+ 
+(v) 
+Write the final product formed when phthalic acid is treated 
+with NH3 followed by strong heating.  
+ 
+33. 
+(a) 
+(i) 
+Calculate the emf of the following cell at 25C :  
+3 
+ 
+ 
+ 
+Zn(s)|Zn2+ (01 M) || H+ (001 M)|H2(g) (1 bar), Pt(s) 
+ 
+ 
+ 
+ 
+[ Given : 
+2+
+Zn
+/Zn
+E
+ = – 076 V, 
+2
++
+2H /H
+E
+= 000 V, log 10 = 1 ] 
+ 
+(ii) 
+State Faraday’s second law of electrolysis. How much 
+electricity is required in terms of Faraday for the reduction 
+of 1 mol of Cr2O7
+2– to Cr3+ ? 
+2 
+                                           OR 
+ 
+(b) 
+Answer the following questions : 
+(i) 
+The 
+conductivity 
+of 
+020 M 
+solution 
+of 
+KCl 
+is  
+248  10–2 S cm–1. Calculate its molar conductivity and 
+degree of dissociation ().  
+ 
+[Given : 
++
+(K ) = 735 S cm2 mol–1 
+ 
+              
+–
+(Cl ) = 765 S cm2 mol–1] 
+(ii) 
+Calculate rG of the following cell : 
+ 
+Mg(s) + Cu2+(aq) 
+      
+⎯⎯→ Mg2+(aq) + Cu(s) 
+ 
+[Given : 
+2+
+Mg
+/Mg
+E
+= – 237 V,  
+2+
+Cu
+/Cu
+E
+= + 034 V 
+ 
+ 
+1 F = 96500 C mol–1] 
+(iii) 
+What type of cell is mercury cell ? Why is it more 
+advantageous than dry cell ? 
+2+2+1=5 
+⎯⎯⎯⎯→
+3
+CrO
+    ?
+OH

@@ -1,0 +1,37 @@
+30.Phenols undergo electrophilic substitution reactions readily due to the
+strong activating effect of OH group attached to the benzene ring. Since,
+the OH group increases the electron density more to o- and p- positions
+therefore OH group is ortho, para-directing. Reimer-Tiemann reaction is
+one of the examples of aldehyde group being introduced on the aromatic
+ring of phenol, ortho to the hydroxyl group. This is a general method used
+for the ortho-formylation of phenols.
+Answer the following questions :
+(a)
+What happens when phenol reacts with
+2
+(i)
+Br2/CS2
+(ii)
+Conc. HNO3
+(b)
+Why phenol does not undergo protonation readily ?
+1
+(c)
+Which is a stronger acid - phenol or cresol ? Give reason.
+1
+OR
+(C)
+Write the IUPAC name of the product formed in the Reimer-
+Tiemann reaction.
+1
+SECTION-E
+31. (A) (a)Write the cell reaction and calculate the e.m.f. of the following
+cell at 298 K :
+(3+2=5)
+Sn(s)|Sn2+ (0.004 M) I| H+ (0.02 M)|H2(g) (1 Bar) | Pt (s)
+(Given : E
+= -0.14 V, E°H +IH(g), Pt = 0.00V)
+'Sn2+/Sn
+56/1/1
+19
+P.T.O.

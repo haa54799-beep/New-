@@ -1,0 +1,57 @@
+ 
+ 
+ 
+56/7/1 
+ # 5 # 
+P.T.O. 
+3. 
+During electrolysis of dilute H2SO4, using platinum electrodes, the gas 
+evolved at the anode is :  
+(A) 
+H2 gas  
+(B) 
+O2 gas 
+(C) 
+SO2 gas 
+(D) 
+SO3 gas 
+4. 
+The activation energy (Ea) of a reaction can be determined from the slope 
+of which of the following plots ? 
+(A) 
+ln k vs. T  
+(B) 
+k
+T
+ln
+ vs. T 
+(C) 
+ln k vs. 1
+T 
+(D) 
+T
+k
+ln
+vs. 1
+T 
+5. 
+Which of the following represents the fraction of molecules with energies 
+equal to or greater than Ea ?  
+(A) 
+a
+–E
+RT 
+(B) 
+T
+– Ea/R
+e
+ 
+(C) 
+T
++ Ea/R
+e
+ 
+(D) 
+a
++ E
+RT 

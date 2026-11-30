@@ -1,0 +1,68 @@
+ 
+ 
+ 
+56/5/1 
+ # 11 # 
+P.T.O. 
+SECTION B 
+17. 
+(a) 
+Calculate the elevation of boiling point of a solution when 3 g of 
+CaCl2 (Molar mass = 111 g mol–1) was dissolved in 260 g of water, 
+assuming that CaCl2 undergoes complete dissociation. (Kb for 
+water = 0·52 K kg mol–1) 
+2 
+ 
+ 
+OR 
+(b) 
+Liquids ‘X’ and ‘Y’ form an ideal solution. The vapour pressure of 
+pure ‘X’ and pure ‘Y’ are 120 mm Hg and 160 mm Hg respectively. 
+Calculate the vapour pressure of the solution containing equal 
+moles of ‘X’ and ‘Y’. 
+2 
+ 
+ 
+18. 
+Concentration of KCl 
+solution in mol/L 
+Conductivity at 
+298·15 K in S cm–1  
+Molar Conductivity at 
+298·15 K in S cm2 mol–1 
+ 
+1·000 
+0·1113 
+111·3 
+ 
+0·100 
+0·0129 
+129·0 
+ 
+0·010 
+0·00141 
+141·0 
+ 
+Based on the data given above, give plausible reason for the variation of 
+conductivity and molar conductivity with concentration.  
+2 
+19. 
+(a) 
+Write the rate law expression for the reaction 2HI → H2 + I2, if the 
+order of the reaction is zero.  
+1 
+(b) 
+What is the effect of temperature on the rate of reaction ? Write a 
+mathematical expression for the same.  
+1 
+20. 
+Explain the mechanism of acid catalysed hydration of ethene. 
+2 
+21. 
+(a) 
+How can acetaldehyde be prepared from acetyl chloride ? 
+1 
+(b) 
+Propanal is more reactive than propanone towards nucleophilic 
+addition reaction. Give reason. 
+1 

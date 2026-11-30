@@ -1,0 +1,109 @@
+ 
+ 
+ 
+56/6/1 
+ # 19 # 
+P.T.O. 
+30. 
+The -amino acids are the building blocks of proteins. All -amino acids 
+exist as zwitter ion due to which they show amphoteric behaviour. All 
+amino acids are joined through peptide bond. Proteins are broadly 
+classified as globular proteins and fibrous proteins. Globular proteins are 
+water soluble, whereas fibrous proteins are not. The complete structure of 
+protein is discussed at four different levels i.e. primary, secondary, 
+tertiary and quaternary structures. Protein loses its biological activity in 
+denatured form. 
+(a) 
+Define the following :     
+2 
+ 
+ 
+(i) 
+Peptide linkage 
+(ii) Denatured protein 
+(b) 
+Why do amino acids show amphoteric behaviour ?  
+1 
+(c) 
+(i) 
+How can you differentiate between Fibrous protein and 
+Globular protein ?  
+1 
+ 
+ 
+OR 
+(c) 
+(ii) 
+Write the names of two different secondary structures of 
+proteins. 
+1 
+SECTION E 
+31. 
+(a)  
+(i)  
+Calculate Ecell of a galvanic cell in which the following 
+reaction takes place at 25C : 
+ 
+Zn(s) + Pb2+(0·02 M) 
+⎯→
+⎯
+ Zn2+(0·1 M) + Pb(s) 
+[Given : 
+2+
+Zn
+/Zn
+E
+= – 0·76 V,  
+2+
+Pb
+/Pb
+E
+= – 0·13 V; 
+ 
+    
+ 
+log 2 = 0·3010,  log 4 = 0·6021,  log 5 = 0·6990]. 
+ 
+ 
+ (ii) 
+State Faraday’s first law of electrolysis. How much 
+electricity, in terms of Faraday, is required to reduce one mol 
+of 
+–
+4
+MnO
+ to Mn2+ ion ? 
+3+2=5 
+                                           OR 
+ 
+(b) 
+(i) 
+The resistance of a conductivity cell containing 0·001 M KCl 
+solution at 298 K is 1000 ohm. What is the cell constant  
+if conductivity of 0·001 M KCl solution at 298 K is  
+0·125  10–3 S cm–1 ?  
+ 
+ 
+ 
+(ii) 
+Calculate the 
+2+
+Mg
+/Mg
+E
+potential for the following half cell 
+at 25C : 
+ 
+Mg/Mg2+ (1  10– 4 M);  
+2+
+Mg
+/Mg
+E
+ = + 2·36 V 
+ 
+[Given : log 10 = 1] 
+ 
+(iii) 
+What is the effect of temperature on the electrical 
+conductance of metallic conductor ?  
+2+2+1=5 

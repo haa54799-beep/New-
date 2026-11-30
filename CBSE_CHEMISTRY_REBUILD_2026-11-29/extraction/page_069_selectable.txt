@@ -1,0 +1,104 @@
+ 
+ 
+ 
+56/4/1 
+ # 21 # 
+P.T.O. 
+32. 
+(a) 
+(i) 
+Give reasons :  
+ 
+ 
+ 
+(I) 
+[Ni(CO)4] 
+is 
+diamagnetic 
+whereas 
+[NiCl4]2– 
+is 
+paramagnetic. [Atomic number : Ni = 28]  
+1 
+ 
+ 
+ 
+(II) 
+CO is a stronger complexing agent than NH3. 
+1 
+ 
+ 
+ 
+(III) The trans isomer of complex [Co(en)2Cl2]+ is optically 
+inactive. 
+1 
+(ii) 
+Using Crystal Field theory, write the number of unpaired 
+electrons in octahedral complexes of Fe3+ in the presence of : 
+2 
+ 
+ 
+ 
+(I) 
+Strong field ligand 
+ 
+ 
+ 
+(II) 
+Weak field ligand 
+ 
+ 
+ 
+ 
+[Atomic number : Fe = 26] 
+                                           OR 
+ 
+(b) 
+(i) 
+Name the type of isomerism exhibited by the following 
+compounds. Also draw their corresponding isomers.  
+ 
+ 
+ 
+(I) 
+[Co(NH3)6] [Cr(CN)6] 
+1 
+ 
+ 
+ 
+(II) 
+[Co(en)3]3+ 
+1 
+ 
+ 
+ 
+(III) [Co(NH3)3(NO2)3]  
+1 
+(ii) 
+Differentiate between weak field and strong field ligands. 
+How does the strength of the ligand influence the spin of the 
+complex ? 
+2 
+ 
+33. 
+(a) 
+(i) 
+The initial concentration of N2O5 in the first order reaction : 
+ 
+ 
+ 
+ 
+N2O5 (g) → 2NO2 (g) + 1
+2 O2 (g)  
+ 
+ 
+ 
+was 1·2  10–2 mol L–1. The concentration of N2O5 after  
+60 minutes was 0·2  10–2 mol L–1. Calculate the rate 
+constant of the reaction at 318 K.  
+3 
+ 
+ 
+ 
+ 
+[log 6 = 0·778] 

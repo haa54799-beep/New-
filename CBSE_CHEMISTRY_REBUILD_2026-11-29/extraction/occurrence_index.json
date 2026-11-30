@@ -1,0 +1,3172 @@
+[
+  {
+    "record_id": "P01-Q001",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 1,
+    "label_pages": [
+      5
+    ],
+    "section": "A",
+    "method": "OCR + source-image label confirmation",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q002",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 2,
+    "label_pages": [
+      5
+    ],
+    "section": "A",
+    "method": "OCR + source-image label confirmation",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q003",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 3,
+    "label_pages": [
+      5
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q004",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 4,
+    "label_pages": [
+      5
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q005",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 5,
+    "label_pages": [
+      5
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q006",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 6,
+    "label_pages": [
+      5
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q007",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 7,
+    "label_pages": [
+      7
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q008",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 8,
+    "label_pages": [
+      7
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q009",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 9,
+    "label_pages": [
+      7
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q010",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 10,
+    "label_pages": [
+      7
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q011",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 11,
+    "label_pages": [
+      7
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q012",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 12,
+    "label_pages": [
+      7
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q013",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 13,
+    "label_pages": [
+      9
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q014",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 14,
+    "label_pages": [
+      9
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q015",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 15,
+    "label_pages": [
+      9
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q016",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 16,
+    "label_pages": [
+      9
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q017",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 17,
+    "label_pages": [
+      11
+    ],
+    "section": "B",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q018",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 18,
+    "label_pages": [
+      11
+    ],
+    "section": "B",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q019",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 19,
+    "label_pages": [
+      11
+    ],
+    "section": "B",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q020",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 20,
+    "label_pages": [
+      11
+    ],
+    "section": "B",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q021",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 21,
+    "label_pages": [
+      11
+    ],
+    "section": "B",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q022",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 22,
+    "label_pages": [
+      13
+    ],
+    "section": "C",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q023",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 23,
+    "label_pages": [
+      13
+    ],
+    "section": "C",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q024",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 24,
+    "label_pages": [
+      13
+    ],
+    "section": "C",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q025",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 25,
+    "label_pages": [
+      13
+    ],
+    "section": "C",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q026",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 26,
+    "label_pages": [
+      15
+    ],
+    "section": "C",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q027",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 27,
+    "label_pages": [
+      15
+    ],
+    "section": "C",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q028",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 28,
+    "label_pages": [
+      15
+    ],
+    "section": "C",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q029",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 29,
+    "label_pages": [
+      17
+    ],
+    "section": "D",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q030",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 30,
+    "label_pages": [
+      19
+    ],
+    "section": "D",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q031",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 31,
+    "label_pages": [
+      19,
+      21
+    ],
+    "section": "E",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q032",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 32,
+    "label_pages": [
+      21,
+      23
+    ],
+    "section": "E",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P01-Q033",
+    "paper_id": "P01",
+    "qp_code": "56/1/1",
+    "question_number": 33,
+    "label_pages": [
+      23
+    ],
+    "section": "E",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q001",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 1,
+    "label_pages": [
+      29
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q002",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 2,
+    "label_pages": [
+      29
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q003",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 3,
+    "label_pages": [
+      29
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q004",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 4,
+    "label_pages": [
+      29
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q005",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 5,
+    "label_pages": [
+      29
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q006",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 6,
+    "label_pages": [
+      29
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q007",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 7,
+    "label_pages": [
+      31
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q008",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 8,
+    "label_pages": [
+      31
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q009",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 9,
+    "label_pages": [
+      31
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q010",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 10,
+    "label_pages": [
+      31
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q011",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 11,
+    "label_pages": [
+      31
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q012",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 12,
+    "label_pages": [
+      31
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q013",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 13,
+    "label_pages": [
+      33
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q014",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 14,
+    "label_pages": [
+      33
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q015",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 15,
+    "label_pages": [
+      33
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q016",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 16,
+    "label_pages": [
+      33
+    ],
+    "section": "A",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q017",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 17,
+    "label_pages": [
+      35
+    ],
+    "section": "B",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q018",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 18,
+    "label_pages": [
+      35
+    ],
+    "section": "B",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q019",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 19,
+    "label_pages": [
+      35
+    ],
+    "section": "B",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q020",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 20,
+    "label_pages": [
+      35
+    ],
+    "section": "B",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q021",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 21,
+    "label_pages": [
+      35
+    ],
+    "section": "B",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q022",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 22,
+    "label_pages": [
+      37
+    ],
+    "section": "C",
+    "method": "OCR + source-image label confirmation",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q023",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 23,
+    "label_pages": [
+      37
+    ],
+    "section": "C",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q024",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 24,
+    "label_pages": [
+      37
+    ],
+    "section": "C",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q025",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 25,
+    "label_pages": [
+      37
+    ],
+    "section": "C",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q026",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 26,
+    "label_pages": [
+      37
+    ],
+    "section": "C",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q027",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 27,
+    "label_pages": [
+      39
+    ],
+    "section": "C",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q028",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 28,
+    "label_pages": [
+      39
+    ],
+    "section": "C",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q029",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 29,
+    "label_pages": [
+      39
+    ],
+    "section": "D",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q030",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 30,
+    "label_pages": [
+      41
+    ],
+    "section": "D",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q031",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 31,
+    "label_pages": [
+      43
+    ],
+    "section": "E",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q032",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 32,
+    "label_pages": [
+      45
+    ],
+    "section": "E",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P02-Q033",
+    "paper_id": "P02",
+    "qp_code": "56/2/1",
+    "question_number": 33,
+    "label_pages": [
+      47
+    ],
+    "section": "E",
+    "method": "raw OCR label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q001",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 1,
+    "label_pages": [
+      51
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q002",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 2,
+    "label_pages": [
+      51
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q003",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 3,
+    "label_pages": [
+      53
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q004",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 4,
+    "label_pages": [
+      53
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q005",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 5,
+    "label_pages": [
+      53
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q006",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 6,
+    "label_pages": [
+      53
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q007",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 7,
+    "label_pages": [
+      55
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q008",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 8,
+    "label_pages": [
+      55
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q009",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 9,
+    "label_pages": [
+      55
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q010",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 10,
+    "label_pages": [
+      55
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q011",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 11,
+    "label_pages": [
+      57
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q012",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 12,
+    "label_pages": [
+      57
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q013",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 13,
+    "label_pages": [
+      57
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q014",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 14,
+    "label_pages": [
+      57
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q015",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 15,
+    "label_pages": [
+      57
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q016",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 16,
+    "label_pages": [
+      57
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q017",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 17,
+    "label_pages": [
+      59
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q018",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 18,
+    "label_pages": [
+      59
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q019",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 19,
+    "label_pages": [
+      59
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q020",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 20,
+    "label_pages": [
+      59
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q021",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 21,
+    "label_pages": [
+      59
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q022",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 22,
+    "label_pages": [
+      61
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q023",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 23,
+    "label_pages": [
+      61
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q024",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 24,
+    "label_pages": [
+      61
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q025",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 25,
+    "label_pages": [
+      63
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q026",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 26,
+    "label_pages": [
+      63
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q027",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 27,
+    "label_pages": [
+      63
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q028",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 28,
+    "label_pages": [
+      63
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q029",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 29,
+    "label_pages": [
+      65
+    ],
+    "section": "D",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q030",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 30,
+    "label_pages": [
+      65
+    ],
+    "section": "D",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q031",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 31,
+    "label_pages": [
+      67
+    ],
+    "section": "E",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q032",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 32,
+    "label_pages": [
+      69
+    ],
+    "section": "E",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P03-Q033",
+    "paper_id": "P03",
+    "qp_code": "56/4/1",
+    "question_number": 33,
+    "label_pages": [
+      69
+    ],
+    "section": "E",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q001",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 1,
+    "label_pages": [
+      74
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q002",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 2,
+    "label_pages": [
+      74
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q003",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 3,
+    "label_pages": [
+      74
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q004",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 4,
+    "label_pages": [
+      76
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q005",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 5,
+    "label_pages": [
+      76
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q006",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 6,
+    "label_pages": [
+      76
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q007",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 7,
+    "label_pages": [
+      76
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q008",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 8,
+    "label_pages": [
+      78
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q009",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 9,
+    "label_pages": [
+      78
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q010",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 10,
+    "label_pages": [
+      78
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q011",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 11,
+    "label_pages": [
+      78
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q012",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 12,
+    "label_pages": [
+      80
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q013",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 13,
+    "label_pages": [
+      80
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q014",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 14,
+    "label_pages": [
+      80
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q015",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 15,
+    "label_pages": [
+      80
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q016",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 16,
+    "label_pages": [
+      80
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q017",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 17,
+    "label_pages": [
+      82
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q018",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 18,
+    "label_pages": [
+      82
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q019",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 19,
+    "label_pages": [
+      82
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q020",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 20,
+    "label_pages": [
+      82
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q021",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 21,
+    "label_pages": [
+      82
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q022",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 22,
+    "label_pages": [
+      84
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q023",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 23,
+    "label_pages": [
+      84
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q024",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 24,
+    "label_pages": [
+      86
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q025",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 25,
+    "label_pages": [
+      86
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q026",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 26,
+    "label_pages": [
+      86
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q027",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 27,
+    "label_pages": [
+      86
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q028",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 28,
+    "label_pages": [
+      86
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q029",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 29,
+    "label_pages": [
+      88
+    ],
+    "section": "D",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q030",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 30,
+    "label_pages": [
+      88
+    ],
+    "section": "D",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q031",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 31,
+    "label_pages": [
+      90
+    ],
+    "section": "E",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q032",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 32,
+    "label_pages": [
+      92
+    ],
+    "section": "E",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P04-Q033",
+    "paper_id": "P04",
+    "qp_code": "56/5/1",
+    "question_number": 33,
+    "label_pages": [
+      94
+    ],
+    "section": "E",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q001",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 1,
+    "label_pages": [
+      97
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q002",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 2,
+    "label_pages": [
+      97
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q003",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 3,
+    "label_pages": [
+      99
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q004",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 4,
+    "label_pages": [
+      99
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q005",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 5,
+    "label_pages": [
+      99
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q006",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 6,
+    "label_pages": [
+      101
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q007",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 7,
+    "label_pages": [
+      101
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q008",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 8,
+    "label_pages": [
+      101
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q009",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 9,
+    "label_pages": [
+      103
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q010",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 10,
+    "label_pages": [
+      103
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q011",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 11,
+    "label_pages": [
+      103
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q012",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 12,
+    "label_pages": [
+      103
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q013",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 13,
+    "label_pages": [
+      105
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q014",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 14,
+    "label_pages": [
+      105
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q015",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 15,
+    "label_pages": [
+      105
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q016",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 16,
+    "label_pages": [
+      105
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q017",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 17,
+    "label_pages": [
+      105
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q018",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 18,
+    "label_pages": [
+      105
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q019",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 19,
+    "label_pages": [
+      107
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q020",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 20,
+    "label_pages": [
+      107
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q021",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 21,
+    "label_pages": [
+      107
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q022",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 22,
+    "label_pages": [
+      107
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q023",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 23,
+    "label_pages": [
+      109
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q024",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 24,
+    "label_pages": [
+      109
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q025",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 25,
+    "label_pages": [
+      109
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q026",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 26,
+    "label_pages": [
+      109
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q027",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 27,
+    "label_pages": [
+      111
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q028",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 28,
+    "label_pages": [
+      111
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q029",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 29,
+    "label_pages": [
+      111
+    ],
+    "section": "D",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q030",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 30,
+    "label_pages": [
+      113
+    ],
+    "section": "D",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q031",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 31,
+    "label_pages": [
+      113
+    ],
+    "section": "E",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q032",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 32,
+    "label_pages": [
+      115
+    ],
+    "section": "E",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P05-Q033",
+    "paper_id": "P05",
+    "qp_code": "56/6/1",
+    "question_number": 33,
+    "label_pages": [
+      115
+    ],
+    "section": "E",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q001",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 1,
+    "label_pages": [
+      120
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q002",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 2,
+    "label_pages": [
+      120
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q003",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 3,
+    "label_pages": [
+      122
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q004",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 4,
+    "label_pages": [
+      122
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q005",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 5,
+    "label_pages": [
+      122
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q006",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 6,
+    "label_pages": [
+      124
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q007",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 7,
+    "label_pages": [
+      124
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q008",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 8,
+    "label_pages": [
+      124
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q009",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 9,
+    "label_pages": [
+      124
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q010",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 10,
+    "label_pages": [
+      126
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q011",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 11,
+    "label_pages": [
+      126
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q012",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 12,
+    "label_pages": [
+      126
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q013",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 13,
+    "label_pages": [
+      128
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q014",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 14,
+    "label_pages": [
+      128
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q015",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 15,
+    "label_pages": [
+      128
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q016",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 16,
+    "label_pages": [
+      128
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q017",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 17,
+    "label_pages": [
+      128
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q018",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 18,
+    "label_pages": [
+      128
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q019",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 19,
+    "label_pages": [
+      130
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q020",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 20,
+    "label_pages": [
+      130
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q021",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 21,
+    "label_pages": [
+      130
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q022",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 22,
+    "label_pages": [
+      130
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q023",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 23,
+    "label_pages": [
+      130
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q024",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 24,
+    "label_pages": [
+      132
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q025",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 25,
+    "label_pages": [
+      132
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q026",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 26,
+    "label_pages": [
+      132
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q027",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 27,
+    "label_pages": [
+      134
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q028",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 28,
+    "label_pages": [
+      134
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q029",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 29,
+    "label_pages": [
+      134
+    ],
+    "section": "D",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q030",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 30,
+    "label_pages": [
+      136
+    ],
+    "section": "D",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q031",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 31,
+    "label_pages": [
+      136
+    ],
+    "section": "E",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q032",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 32,
+    "label_pages": [
+      138
+    ],
+    "section": "E",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P06-Q033",
+    "paper_id": "P06",
+    "qp_code": "56/7/1",
+    "question_number": 33,
+    "label_pages": [
+      140
+    ],
+    "section": "E",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q001",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 1,
+    "label_pages": [
+      143
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q002",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 2,
+    "label_pages": [
+      143
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q003",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 3,
+    "label_pages": [
+      145
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q004",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 4,
+    "label_pages": [
+      145
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q005",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 5,
+    "label_pages": [
+      145
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q006",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 6,
+    "label_pages": [
+      145
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q007",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 7,
+    "label_pages": [
+      145
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q008",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 8,
+    "label_pages": [
+      147
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q009",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 9,
+    "label_pages": [
+      147
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q010",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 10,
+    "label_pages": [
+      147
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q011",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 11,
+    "label_pages": [
+      147
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q012",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 12,
+    "label_pages": [
+      147
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q013",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 13,
+    "label_pages": [
+      149
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q014",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 14,
+    "label_pages": [
+      149
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q015",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 15,
+    "label_pages": [
+      149
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q016",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 16,
+    "label_pages": [
+      149
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q017",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 17,
+    "label_pages": [
+      151
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q018",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 18,
+    "label_pages": [
+      151
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q019",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 19,
+    "label_pages": [
+      151
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q020",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 20,
+    "label_pages": [
+      151
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q021",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 21,
+    "label_pages": [
+      151
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q022",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 22,
+    "label_pages": [
+      153
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q023",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 23,
+    "label_pages": [
+      153
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q024",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 24,
+    "label_pages": [
+      153
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q025",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 25,
+    "label_pages": [
+      153
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q026",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 26,
+    "label_pages": [
+      155
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q027",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 27,
+    "label_pages": [
+      155
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q028",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 28,
+    "label_pages": [
+      155
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q029",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 29,
+    "label_pages": [
+      157
+    ],
+    "section": "D",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q030",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 30,
+    "label_pages": [
+      159
+    ],
+    "section": "D",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q031",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 31,
+    "label_pages": [
+      159
+    ],
+    "section": "E",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q032",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 32,
+    "label_pages": [
+      161
+    ],
+    "section": "E",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P07-Q033",
+    "paper_id": "P07",
+    "qp_code": "56/S/1",
+    "question_number": 33,
+    "label_pages": [
+      161
+    ],
+    "section": "E",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q001",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 1,
+    "label_pages": [
+      166
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q002",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 2,
+    "label_pages": [
+      168
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q003",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 3,
+    "label_pages": [
+      168
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q004",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 4,
+    "label_pages": [
+      168
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q005",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 5,
+    "label_pages": [
+      168
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q006",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 6,
+    "label_pages": [
+      168
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q007",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 7,
+    "label_pages": [
+      170
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q008",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 8,
+    "label_pages": [
+      170
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q009",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 9,
+    "label_pages": [
+      170
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q010",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 10,
+    "label_pages": [
+      170
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q011",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 11,
+    "label_pages": [
+      170
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q012",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 12,
+    "label_pages": [
+      172
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q013",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 13,
+    "label_pages": [
+      172
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q014",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 14,
+    "label_pages": [
+      172
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q015",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 15,
+    "label_pages": [
+      174
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q016",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 16,
+    "label_pages": [
+      174
+    ],
+    "section": "A",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q017",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 17,
+    "label_pages": [
+      174
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q018",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 18,
+    "label_pages": [
+      174
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q019",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 19,
+    "label_pages": [
+      174
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q020",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 20,
+    "label_pages": [
+      176
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q021",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 21,
+    "label_pages": [
+      176
+    ],
+    "section": "B",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q022",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 22,
+    "label_pages": [
+      176
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q023",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 23,
+    "label_pages": [
+      176
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q024",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 24,
+    "label_pages": [
+      176
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q025",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 25,
+    "label_pages": [
+      178
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q026",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 26,
+    "label_pages": [
+      178
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q027",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 27,
+    "label_pages": [
+      178
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q028",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 28,
+    "label_pages": [
+      178
+    ],
+    "section": "C",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q029",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 29,
+    "label_pages": [
+      180
+    ],
+    "section": "D",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q030",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 30,
+    "label_pages": [
+      182
+    ],
+    "section": "D",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q031",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 31,
+    "label_pages": [
+      182
+    ],
+    "section": "E",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q032",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 32,
+    "label_pages": [
+      184
+    ],
+    "section": "E",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  },
+  {
+    "record_id": "P08-Q033",
+    "paper_id": "P08",
+    "qp_code": "56(B)",
+    "question_number": 33,
+    "label_pages": [
+      186
+    ],
+    "section": "E",
+    "method": "selectable-text label inventory",
+    "warning": "Label pages only; actual question continuation span must be established during extraction. Repeated alternative labels inside one parent remain within that parent."
+  }
+]

@@ -1,0 +1,34 @@
+SOCl2
+HO
+△
+OH
+CHO
+NaCN/HCl
+(d)
+COOH
+32.(A) (a)Calculate the standard Gibbs energy (△,G°) of the following
+reaction at 25 °C :
+3+2
+Au(s) + Ca2+(1M) →Au3+(1M) + Ca(s)
+E"Aus+/Au
+= + 1.5 V, E Ca2+/Ca
+=-2.87V
+Predict whether the reaction will be spontaneous or not at 25
+°℃.
+[1 F = 96500 C mol-1]
+(b)
+Tarnished silver contains Ag2S. Can this tarnish be removed by
+placing tarnished silverware in an aluminium pan containing
+an inert electrolytic solutionsuchas NaCl? The standard
+electrode potential for half reaction :
+Ag2S(s) + 2e- —→ 2Ag(s) + S2- is -0.71 V and for
+Al3+ + 3e- —→ 2Al(s) is -1.66 V
+OR
+32.(B)(a)Define the following:
+2+3
+(i)
+Cell potential
+(ii)Fuel cell
+56/2/1
+21
+P.T.O.

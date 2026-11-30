@@ -1,0 +1,46 @@
+GeneralInstructions:
+Read the following instructions carefully and follow them :
+(i)
+This question paper contains33questions.All questions are
+compulsory.
+(ii)
+This question paper is divided into five sections - Section A, B, C, D
+and E.
+(iii)
+Section A-questions number1 to16 are multiple choice type
+questions. Each question carries 1 mark.
+(iu)
+Section B - questions number 17 to 21 are very short answer type
+questions.Each question carries 2 marks.
+(u)
+Section C - questions number 22 to 28 are short answer type
+questions.Eachquestioncarries3marks.
+(?0)
+Section D - questions number 29 and 30 are case-based questions.
+Eachquestioncarries4marks.
+(uii) Section E - questions number 31 to 33 are long answer type questions.
+Eachquestioncarries5marks.
+(vii) There is no overall choice given in the question paper. However, an
+internalchoicehasbeenprovidedinfew questionsin all the sections
+exceptSection-A.
+(ix)
+Kindly note that there is a separate question paper for Visually
+Impairedcandidates.
+(x)
+UseofcalculatorisNOTallowed.
+You may use the following values of physical constants wherever necessary :
+c = 3×108m/s
+h = 6.63 × 10-34 Js
+e = 1.6 x 10-19 C
+μo = 4π × 10-7 T m A-1
+8o = 8.854 × 10-12 C2 N-1 m-2
+1
+= 9 × 109 N m2 C-2
+4π80
+Mass of electron (m) = 9.1 x 10-31 kg.
+Mass of neutron = 1.675 x 10-27 kg.
+Mass of proton = 1.673 × 10-27 kg.
+Avogadro's number = 6.023 × 1023 per gram mole
+Boltzmann's constant = 1.38 × 10-23 JK-1
+56/1/1
+P.T.O.

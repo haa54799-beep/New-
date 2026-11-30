@@ -1,0 +1,58 @@
+ 
+ 
+ 
+56/S/1 
+ # 15 # 
+P.T.O. 
+26. 
+Ethanamine reacts with benzoyl chloride to form a product ‘X’. Give the 
+structure and IUPAC name of ‘X’. Can ‘X’ undergo Hoffmann bromamide 
+degradation reaction ? If yes, then give the structure of the product. If no, 
+then give reason.  
+3  
+27. 
+The following data were obtained during the kinetic studies of the reaction :   
+A+2B
+C+2D
+→
+ 
+Experiment  
+Initial [A] 
+(mol/L) 
+Initial [B] 
+(mol/L) 
+Initial rate of formation of  
+             C (M min–1) 
+1 
+0 10 
+0 10 
+3 0  10– 4 
+2 
+0 30 
+0 30 
+9 0  10– 4 
+3 
+0 10 
+0 30 
+3 0  10– 4 
+4 
+0 20 
+0 40 
+6 0  10– 4 
+ 
+Determine the order of reaction with respect to each reactant and the overall 
+order of the reaction. Write the rate law expression for the reaction. 
+3 
+ 
+28. 
+Give plausible explanation for each of the following : 
+3 
+ 
+(a) 
+Sodium hydrogen sulphite is used for separation and purification of 
+aldehydes.  
+(b) 
+2,2,6-trimethylcyclohexanone does not form cyanohydrin.  
+(c) 
+Only one  – NH2 group of semicarbazide is involved in the formation 
+of semicarbazone.  

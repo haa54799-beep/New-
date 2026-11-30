@@ -1,0 +1,90 @@
+ 
+ 
+ 
+56/6/1 
+ # 15 # 
+P.T.O. 
+23. 
+The rate of a reaction : 
+ 
+A + B 
+⎯→
+⎯
+product 
+ 
+ 
+is given below as a function of different initial concentrations of A and B. 
+ 
+ 
+ 
+ 
+ 
+ 
+Calculate the order of the reaction with respect to A and B. Determine 
+the rate constant of the reaction.  
+3 
+24. 
+Give reasons for the following : 
+31=3 
+(a) 
+The pH of aqueous NaCl increases when it is electrolysed. 
+(b) 
+Unlike dry cell, mercury cell has a constant cell potential through 
+its lifetime. 
+(c) 
+Conductivity of solution decreases with dilution.  
+ 
+25. 
+(a) 
+Answer the following about the complexes 
+31=3 
+ 
+ 
+[FeF6]3–  and  [Fe(CN)6]4– : 
+ 
+(i) 
+Write the hybridization involved in each case. 
+(ii) 
+Which of them is the outer orbital complex and which one is 
+the inner orbital complex ? 
+(iii) 
+Compare their magnetic behaviour. 
+ 
+[Atomic number : Fe = 26] 
+ 
+ 
+ 
+OR 
+ 
+(b) 
+(i) 
+What happens to the colour of complex [Ti(H2O)6]3+ when 
+heated gradually ? 
+(ii) 
+Write the electronic configuration for d5 ion if o  P. 
+(iii) 
+Write the hybridization and magnetic behaviour of the 
+complex [Ni(CO)4]. 
+ 
+[Atomic number : Ni = 28]  
+31=3 
+26. 
+Write any two differences between SN1 and SN2 reactions. Which of the 
+following compounds would undergo SN1 reaction faster and why ? 
+3 
+ 
+                  CH2 – Cl    or                    CH2 – Cl 
+Experiment [A] / mol L–1 [B] / mol L–1 
+Initial Rate/mol L–1 min–1 
+1 
+0·01 
+0·01 
+5  10 –3 
+2 
+0·02 
+0·01 
+1  10 –2 
+3 
+0·01 
+0·02 
+5  10 –3 

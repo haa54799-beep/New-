@@ -1,0 +1,37 @@
+SECTION-D
+The following questions are case based questions. Read the passage
+carefully and answer the questions that follow.
+29.  The rate of a chemical reaction is expressed either in terms of decrease in
+the concentration of reactants or increase in the concentration of a
+product per unit time.Rate of the reaction depends upon the nature of
+reactants, concentration of reactants, temperature, presence of catalyst,
+surface area of the reactants and presence of light. Rate of reaction is
+directlyrelated to the concentrationofreactant.Ratelawstates that the
+rate of reaction depends upon the concentration terms on which the rate
+of reaction actually depends, as observed experimentally. The sum of
+powers of the concentration of the reactants in the Rate law expression
+is called order of reaction while the number of reacting species taking
+order tobring about a chemical reaction is called molecularity of the
+reaction.
+Answer the following questions :
+(a)(i)
+What is a rate determining step?
+(1+1=2)
+(ii)
+Definecomplexreaction.
+(b)
+What is the effect of temperature on the rate constant of a reaction?
+1
+OR
+(b)
+whereas order is applicable for elementary as well as complex
+reactions ?
+1
+(c)
+The conversion of molecule X to Y follows second order kinetics.If
+concentration of X is increased 3 times,how will it affect the rate of
+formation ofY?
+1
+56/1/1
+~17
+P.T.O.

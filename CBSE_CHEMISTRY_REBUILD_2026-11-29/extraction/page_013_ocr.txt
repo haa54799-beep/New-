@@ -1,0 +1,38 @@
+SECTION-C
+22. A solution of glucose (molar mass = 180 g mol-1) in water has a boiling
+constants for water Kf and K, are 1.86 K kg mol-1 and 0.512 K kg mol-1
+respectively.
+3
+23.(a) State the following :
+3
+(i)
+Kohlrauschlaw of independent migration ofions and
+(ii)
+Faraday's first law of electrolysis.
+(b)
+Using
+of X and Y given below,predict which is better for
+values
+coating the surface of iron to prevent corrosion and why ?
+E2+y =-0.14 V,
+Epe2+/Fe
+ = -0.44 V
+24.A certain reaction is 50% complete in 20 minutes at 300 K and the same
+reaction is 50% completein 5 minutes at 350K.Calculate the activation
+energy if it is a first order reaction.
+3
+[R = 8.314 J K-1 mol-1; log 4 = 0.602]
+25.  The elements of 3d transition series are given as :
+(1+1+1= 3)
+Sc, Ti, V, Cr, Mn, Fe, Co, Ni, Cu, Zn
+Answer the following :
+(a)
+ Copper has exceptionally positive EM2/M value, why ?
+(b)
+Which element is a strong reducing agent in +2 oxidation state and
+why ?
+(c)
+Zn2+ salts are colourless.Why ?
+56/1/1
+~ 13
+P.T.O.

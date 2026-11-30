@@ -1,0 +1,88 @@
+ 
+ 
+ 
+56/5/1 
+ # 19 # 
+P.T.O. 
+ 
+Answer the following questions :     
+ 
+ 
+(a) 
+One mole of CrCl3 . 4H2O precipitates one mole of AgCl when 
+treated with excess of AgNO3 solution. Write (i) the structural 
+formula of the complex, and (ii) the secondary valency of Cr. 
+2 
+ 
+(b) 
+What is the difference between a complex and a double salt ? 
+1 
+ 
+(c) 
+(i) 
+Arrange the following complexes in the increasing order of 
+conductivity of their solution : 
+1 
+ 
+ 
+ 
+[Cr(NH3)3Cl3],   [Cr(NH3)6]Cl3,   [Cr(NH3)5Cl]Cl2   
+ 
+ 
+ 
+OR 
+ 
+(c) 
+(ii) 
+Write two differences between primary and secondary 
+valences in coordination compounds.  
+1 
+SECTION E 
+31. 
+(a) 
+(i) 
+For a galvanic cell, the following half reactions are given. 
+Decide, which will remain as reduction reaction and which 
+will be reversed to become an oxidation reaction. Give 
+reason for your answer.   
+2 
+ 
+ 
+ 
+(I) 
+Cr3+ + 3e– → Cr(s);  E = – 0·74 V 
+ 
+ 
+ 
+(II) 
+Fe2+ + 2e– → Fe(s);  E = – 0·44 V 
+(ii) 
+Represent the cell in which the following reaction takes 
+place : 
+3 
+ 
+Mg(s) + 2Ag+ (0·001 M) → Mg2+ (0·100 M) + 2Ag(s)   
+ 
+Calculate  Ecell if 
+
+cell
+E
+ = 3·17 V. (log 10 = 1)  
+                                           OR 
+ 
+(b) 
+(i) 
+State Kohlrausch’s law. Give any two applications of it.  
+2 
+(ii) 
+m
+NH4Cl, 
+m
+NaOH and 
+m
+NaCl are 129·8, 217·4,  
+and 108·9 S cm2 mol–1 respectively. Molar conductivity  
+of 1  10–2 M solution of NH4OH is 9·33 S cm2 mol–1. 
+Calculate the degree of dissociation () of NH4OH solution 
+at this concentration.  
+3 

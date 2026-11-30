@@ -1,0 +1,37 @@
+(b) Account for the following ;
+(i)
+On the basis of E° values, O2 gas should be liberated at
+anode but it is Cl, gas which is liberated in the electrolysis
+of aqueous NaCl.
+(ii)
+Conductivity of CH,COOH decreases on dilution.
+OR
+31.(B)(a)
+Write the anodeandcathodereactions and the overall cell
+reaction occurring in a lead storage battery during its use. (2 + 3 = 5)
+(b)
+Calculate the potential for half-cell containing O.o1 M
+K2Cr2O(aq), 0.01 M Cr3+ (aq) and 1.0 × 10-4 M H+(aq).
+The half cell reaction is
+Cr20²-(aq) + 14H+(aq) + 6e- -> 2Cr3+(aq) + 7H2O(l)
+and the standard electrode potential is given as E° = 1.33 V.
+[Given : log 10 = 1]
+32.(A) Answer the following :
+5
+(a)
+Low spin tetrahedral complexes are not known.
+(b)
+Co2+ is easily oxidised to Co3+ in the presence of a strong ligand
+[At. No. of Co = 27]
+(c)
+What type of isomerism is shown by the complex [Co(NH3)6]
+[Cr(CN)6] ?
+(d)
+Why a solution of [Ni(H2O)]?+ is green while a solution of
+[Ni(CN)4]²- is colourless. (At. No. of Ni = 28)
+(e)
+Write the IUPAC name of the following complex : [Co(NH)5(CO)]CI
+OR
+56/1/1
+21
+P.T.O.

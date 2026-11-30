@@ -1,0 +1,77 @@
+ 
+ 
+ 
+56/S/1 
+ # 17 # 
+P.T.O. 
+SECTION D 
+The following questions are case-based questions. Read the case carefully and 
+answer the questions that follow. 
+29. 
+One of the most distinctive properties of transition metal complexes is 
+their wide range of colours. This means that some of the visible spectrum 
+is being removed from white light as it passes through the sample, so the 
+light that emerges is no longer white. The colour of the complex is 
+complementary to that which is absorbed. The complementary colour is the 
+colour generated from the wavelength left over. If green light is absorbed 
+by the complex, it appears red. Table given below, gives the relationship 
+between different wavelengths of the light absorbed and the colour 
+observed. 
+ 
+ 
+Coordination Entity  Wavelength of 
+light absorbed 
+(nm)   
+Colour of light 
+absorbed 
+Colour of 
+coordination 
+entity 
+[CoCl(NH3)5]2+ 
+535 
+Yellow  
+Violet  
+[Co(NH3)5(H2O)]3+ 
+500 
+Blue-green   
+Red 
+[Co(NH3)6]3+ 
+475 
+Blue  
+Yellow-orange 
+[Co(CN)6]3– 
+310 
+Ultra-Violet (U.V.) 
+Pale Yellow  
+[Cu(H2O)4]2+ 
+600 
+Red 
+Blue 
+[Ti(H2O)6]3+ 
+498 
+Blue-green   
+Violet 
+ 
+ 
+(a) 
+What is spectrochemical series ? Write the relationship between 
+ t and o. 
+2 
+ 
+(b) 
+(i) Arrange [Co(CN)6]3– , [Co(NH3)6]3+ and [Cu(H2O)4]2+ in 
+increasing order of wavelength of light absorbed.  
+1 
+ 
+ 
+ 
+OR 
+ 
+(b) 
+(ii) On the basis of crystal field theory, write the electronic 
+configuration of d5 ion if o < P. 
+1 
+ 
+(c) 
+Define crystal field splitting energy.  
+1 

@@ -1,0 +1,67 @@
+ 
+ 
+ 
+56(B) 
+ 
+P.T.O. 
+~  7   ~ 
+7. 
+Kohlrausch gave the following relation for strong electrolytes at 
+low concentration : 
+ 
+ 
+m = 
+0
+m – A C  
+ 
+Which of the following equality holds true ? 
+ 
+(A) m = 
+0
+m as C  A  
+(B) m = 
+0
+m as C  0  
+ 
+(C) m = 
+0
+m as C    
+(D) m = 
+0
+m as C  1  
+8. 
+The rate of reaction X + Y  products, is given by the equation 
+ 
+ 
+Rate = k[X] [Y]. 
+ 
+If Y is taken in large excess, the order of the reaction would be 
+ 
+(A) 0 
+(B) 1 
+ 
+(C) 2 
+(D) 1
+2  
+9. 
+The synthesis of alkyl fluoride is best accomplished by 
+ 
+(A) Sandmeyer reaction 
+(B) Finkelstein reaction 
+ 
+(C) Wurtz reaction 
+(D) Swarts reaction 
+10. Benzene diazonium chloride on hydrolysis gives 
+ 
+(A) Chlorobenzene 
+(B) Phenol 
+ 
+(C) Anisole 
+(D) Aniline 
+11. Solubility of gases in liquid decreases with increase in 
+ 
+(A) pressure 
+(B) volume 
+ 
+(C) number of solute particles 
+(D) temperature 
