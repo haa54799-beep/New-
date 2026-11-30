@@ -1004,5 +1004,182 @@
     ],
     "review_notes": "is/are slash wording and singular protein retained. All option wording and cross-reference D compared. Repeated material across papers remains a distinct record.",
     "ledger_text_sha256": "de18220b52a10b669e27b74db6ebac06d71d5b4aa466d232c4e112be97cde18a"
+  },
+  {
+    "record_id": "P02-Q011",
+    "source_pages": [
+      31
+    ],
+    "stem": "Nucleotides are joined together by",
+    "choices": [
+      [
+        "A",
+        "Glycosidic linkage"
+      ],
+      [
+        "B",
+        "Peptide linkage"
+      ],
+      [
+        "C",
+        "Hydrogen bonding"
+      ],
+      [
+        "D",
+        "Phosphodiester linkage"
+      ]
+    ],
+    "review_notes": "Complete stem and all four options compared to source p31, including Phosphodiester spelling/capitalization. Source has no stem terminal question mark. No answer inferred; no diagram, table or subpart present. One mark from the source Section A descriptor.",
+    "ledger_text_sha256": "26097d52c321e62e9fd24d2aea100b766670b2ab0d904e44a375e0b96779839c"
+  },
+  {
+    "record_id": "P02-Q012",
+    "source_pages": [
+      31
+    ],
+    "stem": "Scurvy is caused due to deficiency of",
+    "choices": [
+      [
+        "A",
+        "Vitamin B1"
+      ],
+      [
+        "B",
+        "Vitamin B2"
+      ],
+      [
+        "C",
+        "Ascorbic acid"
+      ],
+      [
+        "D",
+        "Glutamic acid"
+      ]
+    ],
+    "review_notes": "Full stem and options compared. The source prints B1 and B2 as normal-baseline numerals, retained exactly rather than silently styling them as subscripts. No question mark or chemical answer added. One mark from Section A descriptor.",
+    "ledger_text_sha256": "426f79477b9651bb0ff666913e1ff5d4958677a7817e0adac26acc481e577c1f"
+  },
+  {
+    "record_id": "P02-Q013",
+    "source_pages": [
+      33
+    ],
+    "stem": "Assertion (A) : In a first order reaction, if the concentration of the reactant is doubled, its half-life is also doubled.",
+    "body_text": "Reason (R) : The half-life of a reaction does not depend upon the initial concentration of the reactant in a first order reaction.",
+    "shared_instruction_id": "P02-AR13-16",
+    "review_notes": "Both complete statements, comma after doubled, every initial/concentration/first order phrase and half-life hyphens checked. The printed false assertion was not corrected. The entire source-specific shared paragraph and four codes were also compared and stored at batch level for placement once before Q13.",
+    "ledger_text_sha256": "69e5cf6b4a8cf7c0399e4163afaef1265f52d084ce551640edc0a58b1d273525"
+  },
+  {
+    "record_id": "P02-Q014",
+    "source_pages": [
+      33
+    ],
+    "stem": "Assertion (A) : Cu cannot liberate H₂ on reaction with dilute mineral acids.",
+    "body_text": "Reason (R) : Cu has positive electrode potential.",
+    "shared_instruction_id": "P02-AR13-16",
+    "review_notes": "Complete assertion and reason compared to source. Cu capitalization and H2 subscript inspected; positive electrode potential wording preserved. Shared instructions/codes apply and are saved in full. No standard sign, chemical explanation or answer appended.",
+    "ledger_text_sha256": "48e98408a0e79de89a4d20d7d77f08cbeea79b7fd3e6c1ecad09a5c330a0ef6e"
+  },
+  {
+    "record_id": "P02-Q015",
+    "source_pages": [
+      33
+    ],
+    "stem": "Assertion (A) : Aromatic primary amines cannot be prepared by Gabriel Phthalimide synthesis.",
+    "body_text": "Reason (R) : Aryl halides do not undergo nucleophilic substitution reaction with the anion formed by phthalimide.",
+    "shared_instruction_id": "P02-AR13-16",
+    "review_notes": "Full two-line assertion and two-line reason compared. Gabriel Phthalimide capitalization in assertion and lowercase phthalimide in reason retained. The repeated assertion also appears elsewhere in the source but remains a separate question occurrence. Shared codes and instructions preserved.",
+    "ledger_text_sha256": "98cd977648dba6abea385093da03663c33fe81a6265c96956d89f37176f2c70a"
+  },
+  {
+    "record_id": "P02-Q016",
+    "source_pages": [
+      33
+    ],
+    "stem": "Assertion (A) : Vitamin D cannot be stored in our body.",
+    "body_text": "Reason (R) : Vitamin D is fat soluble vitamin and is not excreted from the body in urine.",
+    "shared_instruction_id": "P02-AR13-16",
+    "review_notes": "Complete source wording compared, including cannot, fat soluble without an inserted hyphen/article, and final in urine. False assertion is deliberately unchanged. Full shared instructions and codes compared; no correction, solution or explanation added.",
+    "ledger_text_sha256": "f1d19bf77934ab2449b4ed9708d554b73807f2454e23e9f1ed6d675712a9059a"
+  },
+  {
+    "record_id": "P02-Q017",
+    "source_pages": [
+      35
+    ],
+    "stem": "(A) The rate constant for a zero order reaction A → P is 0.0030 mol L⁻¹s⁻¹. How long will it take for the initial concentration of A to fall from 0.10 M to 0.075 M ?",
+    "body_text": "OR\n(B) The decomposition of NH₃ on platinum surface is zero order reaction. What are the rates of production of N₂ and H₂ if k = 2.5 × 10⁻⁴ mol L⁻¹ s⁻¹ ?",
+    "subquestion_labels": "(A); OR (B)",
+    "marks_source": "PDF p35: A printed 2; OR B printed 2",
+    "marks_placements": [
+      {
+        "part": "A",
+        "value": "2"
+      },
+      {
+        "part": "B",
+        "value": "2"
+      }
+    ],
+    "review_notes": "Both alternatives and both printed marks compared in full. A→P direction, 0.0030 trailing zero, initial/final 0.10 and 0.075 M, NH3/N2/H2 indices, k, multiplication sign, exponent –4 and inverse L/s powers checked. No rate calculation, ammonia equation or products beyond the printed wording supplied. Section B transition saved before this record.",
+    "ledger_text_sha256": "2a14c177232b8f78c67b52a078b34a2bf7010828f5cd00cb564fd795422b6216"
+  },
+  {
+    "record_id": "P02-Q018",
+    "source_pages": [
+      35
+    ],
+    "stem": "Define the following terms :",
+    "body_text": "(a) Pseudo first order reaction\n(b) Half-life period of reaction (t_{1/2})",
+    "subquestion_labels": "(a);(b)",
+    "marks_source": "PDF p35: printed 2 × 1",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "2 × 1"
+      }
+    ],
+    "review_notes": "Both terms and labels checked directly. Pseudo first order has no inserted hyphens; Half-life has its source hyphen. Printed t subscript 1/2 and parentheses retained as explicit markup for later mathematical typesetting. No definitions or =2 appended to the source marks expression.",
+    "ledger_text_sha256": "b255ff7f31e07e968a91f0c8d8cf2de2fce38826bd00905c3d93fa5ede37d8e1"
+  },
+  {
+    "record_id": "P02-Q019",
+    "source_pages": [
+      35
+    ],
+    "stem": "Examine the following observations :",
+    "body_text": "(a) Transition elements generally form coloured compounds.\n(b) Zinc is not regarded as a transition element.",
+    "subquestion_labels": "(a);(b)",
+    "marks_source": "PDF p35: printed 2 × 1",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "2 × 1"
+      }
+    ],
+    "review_notes": "Exact imperative Examine retained, not replaced with Explain or Give reasons. Complete statements, generally, coloured spelling and source punctuation checked. Both labels and marks retained; no explanation added.",
+    "ledger_text_sha256": "32c37e64d5f1cf12ac1e4923a85a691ffa4968059f9da6bbd4bd49ac2efc3430"
+  },
+  {
+    "record_id": "P02-Q020",
+    "source_pages": [
+      35
+    ],
+    "stem": "Name the following coordination compounds according to IUPAC norms :",
+    "body_text": "(a) [Co(NH₃)₄(H₂O)Cl]Cl₂\n(b) [CrCl₂ (en)₂] Cl",
+    "subquestion_labels": "(a);(b)",
+    "marks_source": "PDF p35: printed 2 × 1",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "2 × 1"
+      }
+    ],
+    "extra_evidence": [
+      "assets/source_evidence/P02-Q020_formulas_close.png"
+    ],
+    "review_notes": "Whole stem and both formulas compared on p35 and magnified source crop. Co/Cr distinction, NH3 multiplier 4, H2O, coordinated Cl versus outside Cl2, CrCl2, lowercase en multiplier 2, all brackets and outside single Cl checked. The source uses italic Cl glyphs; chemical letters are C followed by lowercase l, not CI. No IUPAC names, ionic charges or corrected formulas invented. These are editable inline formulas, not a standalone figure/table. Q21 begins below and is excluded from this batch.",
+    "ledger_text_sha256": "748428e4910409b8ca550fdfd64c5d46d477fee8751e197708feb9d64febac0d"
   }
 ]

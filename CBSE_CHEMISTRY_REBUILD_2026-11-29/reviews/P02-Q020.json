@@ -1,0 +1,36 @@
+{
+  "record_id": "P02-Q020",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper02_questions_011-020",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with rendered original source PDF English pages 31, 33 and 35 in this execution, including the full shared assertion/reason code paragraph, every option, Q17 both OR branches and all printed marks. Q20 coordination formulas additionally compared with a 3-scale source crop; raw OCR was not accepted for its damaged ligand subscripts/Cl glyphs.",
+  "notes": "Whole stem and both formulas compared on p35 and magnified source crop. Co/Cr distinction, NH3 multiplier 4, H2O, coordinated Cl versus outside Cl2, CrCl2, lowercase en multiplier 2, all brackets and outside single Cl checked. The source uses italic Cl glyphs; chemical letters are C followed by lowercase l, not CI. No IUPAC names, ionic charges or corrected formulas invented. These are editable inline formulas, not a standalone figure/table. Q21 begins below and is excluded from this batch.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "748428e4910409b8ca550fdfd64c5d46d477fee8751e197708feb9d64febac0d",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P02_011-020.json",
+      "sha256": "ee26ef3ba1b4cbbe87af0f6ad319982fb07061436467dd5bba56395713cbfd04"
+    },
+    {
+      "path": "assets/source_evidence/page_035.png",
+      "sha256": "ff5e21ec31620a8ae8a24ab80580f5f503daa51f7c2581c04e98795cec195330"
+    },
+    {
+      "path": "assets/source_evidence/P02-Q020_formulas_close.png",
+      "sha256": "075bdb1e223d3766de74ab3a901a55339a6a4faaf1a07b9749d4cb337313f3cb"
+    }
+  ],
+  "batch_source": "extraction/batch_P02_011-020.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

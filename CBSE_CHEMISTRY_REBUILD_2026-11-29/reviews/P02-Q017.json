@@ -1,0 +1,32 @@
+{
+  "record_id": "P02-Q017",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper02_questions_011-020",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with rendered original source PDF English pages 31, 33 and 35 in this execution, including the full shared assertion/reason code paragraph, every option, Q17 both OR branches and all printed marks. Q20 coordination formulas additionally compared with a 3-scale source crop; raw OCR was not accepted for its damaged ligand subscripts/Cl glyphs.",
+  "notes": "Both alternatives and both printed marks compared in full. A→P direction, 0.0030 trailing zero, initial/final 0.10 and 0.075 M, NH3/N2/H2 indices, k, multiplication sign, exponent –4 and inverse L/s powers checked. No rate calculation, ammonia equation or products beyond the printed wording supplied. Section B transition saved before this record.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "2a14c177232b8f78c67b52a078b34a2bf7010828f5cd00cb564fd795422b6216",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P02_011-020.json",
+      "sha256": "ee26ef3ba1b4cbbe87af0f6ad319982fb07061436467dd5bba56395713cbfd04"
+    },
+    {
+      "path": "assets/source_evidence/page_035.png",
+      "sha256": "ff5e21ec31620a8ae8a24ab80580f5f503daa51f7c2581c04e98795cec195330"
+    }
+  ],
+  "batch_source": "extraction/batch_P02_011-020.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

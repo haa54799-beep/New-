@@ -211,16 +211,36 @@ P02-Q010,P02,31,A,10,,"Which of the following is/are examples of denaturation of
 (B) Curdling of milk
 (C) Clotting of blood
 (D) Both (A) and (B)",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_001-010,fa34b47ea4beb6fcdd5c1a1d7fb3469b2b44610f,1,PDF p29 section A descriptor: Question No. 1 to 16 are Multiple Choice type questions carrying 1 mark each.
-P02-Q011,P02,31,A,11,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P02-Q012,P02,31,A,12,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P02-Q013,P02,33,A,13,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P02-Q014,P02,33,A,14,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P02-Q015,P02,33,A,15,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P02-Q016,P02,33,A,16,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P02-Q017,P02,35,B,17,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
-P02-Q018,P02,35,B,18,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
-P02-Q019,P02,35,B,19,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
-P02-Q020,P02,35,B,20,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
+P02-Q011,P02,31,A,11,,"Nucleotides are joined together by
+(A) Glycosidic linkage
+(B) Peptide linkage
+(C) Hydrogen bonding
+(D) Phosphodiester linkage",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_011-020,f5c79d52b196cb05f69bb4b5dfeb6fdfeac85c1d,1,PDF p29 Paper 56/2/1 Section A descriptor: Question No. 1 to 16 are Multiple Choice type questions carrying 1 mark each.
+P02-Q012,P02,31,A,12,,"Scurvy is caused due to deficiency of
+(A) Vitamin B1
+(B) Vitamin B2
+(C) Ascorbic acid
+(D) Glutamic acid",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_011-020,f5c79d52b196cb05f69bb4b5dfeb6fdfeac85c1d,1,PDF p29 Paper 56/2/1 Section A descriptor: Question No. 1 to 16 are Multiple Choice type questions carrying 1 mark each.
+P02-Q013,P02,33,A,13,,"Assertion (A) : In a first order reaction, if the concentration of the reactant is doubled, its half-life is also doubled.
+Reason (R) : The half-life of a reaction does not depend upon the initial concentration of the reactant in a first order reaction.",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_011-020,f5c79d52b196cb05f69bb4b5dfeb6fdfeac85c1d,1,PDF p29 Paper 56/2/1 Section A descriptor: Question No. 1 to 16 are Multiple Choice type questions carrying 1 mark each.
+P02-Q014,P02,33,A,14,,"Assertion (A) : Cu cannot liberate H₂ on reaction with dilute mineral acids.
+Reason (R) : Cu has positive electrode potential.",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_011-020,f5c79d52b196cb05f69bb4b5dfeb6fdfeac85c1d,1,PDF p29 Paper 56/2/1 Section A descriptor: Question No. 1 to 16 are Multiple Choice type questions carrying 1 mark each.
+P02-Q015,P02,33,A,15,,"Assertion (A) : Aromatic primary amines cannot be prepared by Gabriel Phthalimide synthesis.
+Reason (R) : Aryl halides do not undergo nucleophilic substitution reaction with the anion formed by phthalimide.",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_011-020,f5c79d52b196cb05f69bb4b5dfeb6fdfeac85c1d,1,PDF p29 Paper 56/2/1 Section A descriptor: Question No. 1 to 16 are Multiple Choice type questions carrying 1 mark each.
+P02-Q016,P02,33,A,16,,"Assertion (A) : Vitamin D cannot be stored in our body.
+Reason (R) : Vitamin D is fat soluble vitamin and is not excreted from the body in urine.",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_011-020,f5c79d52b196cb05f69bb4b5dfeb6fdfeac85c1d,1,PDF p29 Paper 56/2/1 Section A descriptor: Question No. 1 to 16 are Multiple Choice type questions carrying 1 mark each.
+P02-Q017,P02,35,B,17,(A); OR (B),"(A) The rate constant for a zero order reaction A → P is 0.0030 mol L⁻¹s⁻¹. How long will it take for the initial concentration of A to fall from 0.10 M to 0.075 M ?
+OR
+(B) The decomposition of NH₃ on platinum surface is zero order reaction. What are the rates of production of N₂ and H₂ if k = 2.5 × 10⁻⁴ mol L⁻¹ s⁻¹ ?",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_011-020,f5c79d52b196cb05f69bb4b5dfeb6fdfeac85c1d,2,PDF p35: A printed 2; OR B printed 2
+P02-Q018,P02,35,B,18,(a);(b),"Define the following terms :
+(a) Pseudo first order reaction
+(b) Half-life period of reaction (t_{1/2})",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_011-020,f5c79d52b196cb05f69bb4b5dfeb6fdfeac85c1d,2,PDF p35: printed 2 × 1
+P02-Q019,P02,35,B,19,(a);(b),"Examine the following observations :
+(a) Transition elements generally form coloured compounds.
+(b) Zinc is not regarded as a transition element.",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_011-020,f5c79d52b196cb05f69bb4b5dfeb6fdfeac85c1d,2,PDF p35: printed 2 × 1
+P02-Q020,P02,35,B,20,(a);(b),"Name the following coordination compounds according to IUPAC norms :
+(a) [Co(NH₃)₄(H₂O)Cl]Cl₂
+(b) [CrCl₂ (en)₂] Cl",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_011-020,f5c79d52b196cb05f69bb4b5dfeb6fdfeac85c1d,2,PDF p35: printed 2 × 1
 P02-Q021,P02,35,B,21,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
 P02-Q022,P02,37,C,22,,,OCR + source-image label confirmation,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
 P02-Q023,P02,37,C,23,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
