@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "project": "source-based rebuild; no prior extraction restored",
+  "session_date": "2026-11-29",
+  "phase": "1_workspace_initialized",
+  "total_papers_identified": null,
+  "total_question_occurrences_identified": null,
+  "questions_extracted": 0,
+  "questions_source_checked": 0,
+  "questions_fully_verified": 0,
+  "questions_needing_review": 0,
+  "unresolved_questions": 0,
+  "last_successfully_saved_checkpoint": "checkpoint_initial_before_extraction",
+  "last_successful_backup": null,
+  "last_successful_git_commit": null,
+  "final_docx": null,
+  "final_pdf": null,
+  "completion_claim": false,
+  "source_files": [
+    {
+      "filename": "25_Chemistry (1).pdf",
+      "size_bytes": 9856765,
+      "sha256": "74fcbac655b4f6d6d259f9a215d2e02d5235e4738c52d7664091b7165d00f400",
+      "role": "content_authority",
+      "modified": false
+    },
+    {
+      "filename": "1GUYd-CYM1vPQN71SUa4X2sPvKN9GpCkd4uGqpoqLl4.jpg",
+      "size_bytes": 4174982,
+      "sha256": "d4651877e098335bcf40def54946b85f6b0fbca37d1a90a4778b86aa9a2a2e5e",
+      "role": "layout_authority",
+      "modified": false
+    }
+  ],
+  "batch_limit": 10,
+  "count_semantics": "null = not established; 0 verified means no fresh source comparison yet"
+}
