@@ -1,0 +1,12 @@
+{
+  "checkpoint": "checkpoint_inventory_source_labels",
+  "content_commit": "0b281183d6b40e8c6289e1d9fe964ad97bb546a7",
+  "external_backup": "CBSE_CHEMISTRY_RECOVERY_BACKUPS/checkpoint_inventory_source_labels.zip",
+  "project_backup": "CBSE_CHEMISTRY_REBUILD_2026-11-29/backups/checkpoint_inventory_source_labels.zip",
+  "sha256": "3e7b3dbf76116e0d1f7a8cfc06e0179e7e0e6877387c7c8dfdde6bc03589265e",
+  "size_bytes": 1149268,
+  "archive_members": 320,
+  "archive_reopened_and_all_members_compared": true,
+  "sources": "Originals remain in repository; identity manifest included. Archives omit caches/environments/recursive backups.",
+  "remote": "not yet attempted"
+}

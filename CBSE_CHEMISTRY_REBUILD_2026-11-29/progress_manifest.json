@@ -11,8 +11,12 @@
   "questions_needing_review": 264,
   "unresolved_questions": 0,
   "last_successfully_saved_checkpoint": "checkpoint_inventory_source_labels",
-  "last_successful_backup": null,
-  "last_successful_git_commit": "ec05f2986d50a9811795ab1f004bc6e91187f8b6",
+  "last_successful_backup": {
+    "external_backup": "CBSE_CHEMISTRY_RECOVERY_BACKUPS/checkpoint_inventory_source_labels.zip",
+    "project_backup": "CBSE_CHEMISTRY_REBUILD_2026-11-29/backups/checkpoint_inventory_source_labels.zip",
+    "sha256": "3e7b3dbf76116e0d1f7a8cfc06e0179e7e0e6877387c7c8dfdde6bc03589265e"
+  },
+  "last_successful_git_commit": "0b281183d6b40e8c6289e1d9fe964ad97bb546a7",
   "final_docx": null,
   "final_pdf": null,
   "completion_claim": false,
