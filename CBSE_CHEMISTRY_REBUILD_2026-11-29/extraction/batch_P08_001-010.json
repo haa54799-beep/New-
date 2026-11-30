@@ -1,0 +1,274 @@
+{
+  "checkpoint": "checkpoint_paper08_questions_001-010",
+  "review_basis": "Complete direct visual comparison with English PDF166/168/170, ten entire questions/40options, all source math including square roots overC and optionA A; Q8D source stackedhalf, Q3spacedname typography. No diagram/table.",
+  "extraction_method": "manual source-image transcription",
+  "default_marks_source": "PDF166 general section descriptor:Q1–16 one mark each; English SectionA has no separate question-specific descriptor/printedtotal",
+  "section_header": {
+    "section": "A",
+    "printed_heading": "SECTION – A",
+    "source_page": 166
+  },
+  "notation_policy": "Λ_m⁰ baselineLambda withsubm and superscript0; sqrt bars typeset over respectiveC/A. Half choiceD editablemath. Source capitalized names/spaced dashes retained.",
+  "records": [
+    {
+      "record_id": "P08-Q001",
+      "source_pages": [
+        166
+      ],
+      "stem": "Which of the following is a polysaccharide ?",
+      "choices": [
+        [
+          "A",
+          "Maltose"
+        ],
+        [
+          "B",
+          "Glucose"
+        ],
+        [
+          "C",
+          "Cellulose"
+        ],
+        [
+          "D",
+          "Sucrose"
+        ]
+      ],
+      "review_notes": "Complete direct fresh source English image comparison of full prompt/all40total options, exact capitalization/wording/punctuation and scientific notation. Q7optionA square root over A explicitly checked visually and retained despite flattened text; no answer or source correction."
+    },
+    {
+      "record_id": "P08-Q002",
+      "source_pages": [
+        168
+      ],
+      "stem": "The Gabriel Phthalimide Synthesis is used for the preparation of",
+      "choices": [
+        [
+          "A",
+          "Secondary amines"
+        ],
+        [
+          "B",
+          "Primary aromatic amines"
+        ],
+        [
+          "C",
+          "Tertiary amines"
+        ],
+        [
+          "D",
+          "Primary aliphatic amines"
+        ]
+      ],
+      "review_notes": "Complete direct fresh source English image comparison of full prompt/all40total options, exact capitalization/wording/punctuation and scientific notation. Q7optionA square root over A explicitly checked visually and retained despite flattened text; no answer or source correction."
+    },
+    {
+      "record_id": "P08-Q003",
+      "source_pages": [
+        168
+      ],
+      "stem": "The compound which undergoes dehydration most easily is",
+      "choices": [
+        [
+          "A",
+          "2-Methylpropan –2– ol"
+        ],
+        [
+          "B",
+          "Ethanol"
+        ],
+        [
+          "C",
+          "2-Methylbutan –2– ol"
+        ],
+        [
+          "D",
+          "Propan –1– ol"
+        ]
+      ],
+      "review_notes": "Complete direct fresh source English image comparison of full prompt/all40total options, exact capitalization/wording/punctuation and scientific notation. Q7optionA square root over A explicitly checked visually and retained despite flattened text; no answer or source correction."
+    },
+    {
+      "record_id": "P08-Q004",
+      "source_pages": [
+        168
+      ],
+      "stem": "The conversion of an alkyl halide into an alcohol by aqueous NaOH is classified as",
+      "choices": [
+        [
+          "A",
+          "an addition reaction"
+        ],
+        [
+          "B",
+          "a substitution reaction"
+        ],
+        [
+          "C",
+          "a dehydrohalogenation reaction"
+        ],
+        [
+          "D",
+          "a dehydration reaction"
+        ]
+      ],
+      "review_notes": "Complete direct fresh source English image comparison of full prompt/all40total options, exact capitalization/wording/punctuation and scientific notation. Q7optionA square root over A explicitly checked visually and retained despite flattened text; no answer or source correction."
+    },
+    {
+      "record_id": "P08-Q005",
+      "source_pages": [
+        168
+      ],
+      "stem": "Which of the following transition metals does not show variable oxidation states ?",
+      "choices": [
+        [
+          "A",
+          "Cu"
+        ],
+        [
+          "B",
+          "Sc"
+        ],
+        [
+          "C",
+          "Ti"
+        ],
+        [
+          "D",
+          "Fe"
+        ]
+      ],
+      "review_notes": "Complete direct fresh source English image comparison of full prompt/all40total options, exact capitalization/wording/punctuation and scientific notation. Q7optionA square root over A explicitly checked visually and retained despite flattened text; no answer or source correction."
+    },
+    {
+      "record_id": "P08-Q006",
+      "source_pages": [
+        168
+      ],
+      "stem": "An azeotropic mixture of two liquids has a boiling point higher than that of either of the two liquids when it",
+      "choices": [
+        [
+          "A",
+          "obeys Raoult’s law."
+        ],
+        [
+          "B",
+          "shows positive deviation from Raoult’s law."
+        ],
+        [
+          "C",
+          "shows negative deviation from Raoult’s law."
+        ],
+        [
+          "D",
+          "obeys Henry’s law."
+        ]
+      ],
+      "review_notes": "Complete direct fresh source English image comparison of full prompt/all40total options, exact capitalization/wording/punctuation and scientific notation. Q7optionA square root over A explicitly checked visually and retained despite flattened text; no answer or source correction."
+    },
+    {
+      "record_id": "P08-Q007",
+      "source_pages": [
+        170
+      ],
+      "stem": "Kohlrausch gave the following relation for strong electrolytes at low concentration :\nΛ_m = Λ_m⁰ – A√C\nWhich of the following equality holds true ?",
+      "choices": [
+        [
+          "A",
+          "Λ_m = Λ_m⁰ as C → √A"
+        ],
+        [
+          "B",
+          "Λ_m = Λ_m⁰ as C → 0"
+        ],
+        [
+          "C",
+          "Λ_m = Λ_m⁰ as C → ∞"
+        ],
+        [
+          "D",
+          "Λ_m = Λ_m⁰ as C → 1"
+        ]
+      ],
+      "review_notes": "Complete direct fresh source English image comparison of full prompt/all40total options, exact capitalization/wording/punctuation and scientific notation. Q7optionA square root over A explicitly checked visually and retained despite flattened text; no answer or source correction."
+    },
+    {
+      "record_id": "P08-Q008",
+      "source_pages": [
+        170
+      ],
+      "stem": "The rate of reaction X + Y → products, is given by the equation\nRate = k[X] [Y].\nIf Y is taken in large excess, the order of the reaction would be",
+      "choices": [
+        [
+          "A",
+          "0"
+        ],
+        [
+          "B",
+          "1"
+        ],
+        [
+          "C",
+          "2"
+        ],
+        [
+          "D",
+          "½"
+        ]
+      ],
+      "review_notes": "Complete direct fresh source English image comparison of full prompt/all40total options, exact capitalization/wording/punctuation and scientific notation. Q7optionA square root over A explicitly checked visually and retained despite flattened text; no answer or source correction."
+    },
+    {
+      "record_id": "P08-Q009",
+      "source_pages": [
+        170
+      ],
+      "stem": "The synthesis of alkyl fluoride is best accomplished by",
+      "choices": [
+        [
+          "A",
+          "Sandmeyer reaction"
+        ],
+        [
+          "B",
+          "Finkelstein reaction"
+        ],
+        [
+          "C",
+          "Wurtz reaction"
+        ],
+        [
+          "D",
+          "Swarts reaction"
+        ]
+      ],
+      "review_notes": "Complete direct fresh source English image comparison of full prompt/all40total options, exact capitalization/wording/punctuation and scientific notation. Q7optionA square root over A explicitly checked visually and retained despite flattened text; no answer or source correction."
+    },
+    {
+      "record_id": "P08-Q010",
+      "source_pages": [
+        170
+      ],
+      "stem": "Benzene diazonium chloride on hydrolysis gives",
+      "choices": [
+        [
+          "A",
+          "Chlorobenzene"
+        ],
+        [
+          "B",
+          "Phenol"
+        ],
+        [
+          "C",
+          "Anisole"
+        ],
+        [
+          "D",
+          "Aniline"
+        ]
+      ],
+      "review_notes": "Complete direct fresh source English image comparison of full prompt/all40total options, exact capitalization/wording/punctuation and scientific notation. Q7optionA square root over A explicitly checked visually and retained despite flattened text; no answer or source correction."
+    }
+  ]
+}

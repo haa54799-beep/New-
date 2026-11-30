@@ -1,0 +1,32 @@
+{
+  "record_id": "P08-Q002",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper08_questions_001-010",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with English PDF166/168/170, ten entire questions/40options, all source math including square roots overC and optionA A; Q8D source stackedhalf, Q3spacedname typography. No diagram/table.",
+  "notes": "Complete direct fresh source English image comparison of full prompt/all40total options, exact capitalization/wording/punctuation and scientific notation. Q7optionA square root over A explicitly checked visually and retained despite flattened text; no answer or source correction.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "5c1f0f5907aea11bbd0f241d48d90ba368be4337b96ecb730b01cdec7f5ec87c",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P08_001-010.json",
+      "sha256": "b6f2c163cf57cd8f429329e596997e8171e173c5d872aaccb71e88f78411b1a5"
+    },
+    {
+      "path": "assets/source_evidence/page_168.png",
+      "sha256": "df5cd9dee2930ff6d980acba0ac690263c83e116f1a19ac798bed268f60a7045"
+    }
+  ],
+  "batch_source": "extraction/batch_P08_001-010.json",
+  "final_export_visual_check": "pending; no final export yet"
+}
