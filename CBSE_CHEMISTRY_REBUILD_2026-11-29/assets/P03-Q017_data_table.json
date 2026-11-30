@@ -1,0 +1,11 @@
+{
+  "asset_id": "P03-Q017-T01",
+  "record_id": "P03-Q017",
+  "source_page": 59,
+  "type": "editable_table",
+  "headers": ["Time/Hours", "[A]/M"],
+  "rows": [["0", "0·40"], ["1", "0·20"], ["2", "0·10"], ["3", "0·05"]],
+  "layout": {"columns": 2, "body_rows": 4, "header_italic": [0], "horizontal_rules": "all", "vertical_rules": "all", "alignment": "center"},
+  "decimal_policy": "Middle dots are the printed decimal marks, not multiplications; trailing zeros are required.",
+  "source_fallback": "assets/fallbacks/P03-Q017_data_table_source.png"
+}

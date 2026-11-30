@@ -1828,5 +1828,205 @@
     ],
     "review_notes": "Full two-line prompt, DDT capitals and all four options compared. Preserve singular application, fertilizer spelling and D non-biodegradable hyphen. No pesticide facts or answer appended.",
     "ledger_text_sha256": "4e09ffd9fb82bbf69202293cf1af98cf63ed93db4ffd5eda3544fddc1a766a38"
+  },
+  {
+    "record_id": "P03-Q011",
+    "source_pages": [
+      57
+    ],
+    "stem": "What amount of electric charge is required for the reduction of 1 mole of MnO₄⁻ into Mn²⁺ ?",
+    "choices": [
+      [
+        "A",
+        "1 F"
+      ],
+      [
+        "B",
+        "5 F"
+      ],
+      [
+        "C",
+        "4 F"
+      ],
+      [
+        "D",
+        "6 F"
+      ]
+    ],
+    "review_notes": "Full two-line prompt, 1 mole, MnO4minus→Mn2plus and every Faraday option compared. Options are printed two columns but stored A/B/C/D, not row order. No reduction charge selected.",
+    "ledger_text_sha256": "7e08f5bc75e8b445b4ba24d4a92b30a824527d4ad19dbc660dd03f885948cce4"
+  },
+  {
+    "record_id": "P03-Q012",
+    "source_pages": [
+      57
+    ],
+    "stem": "Alkenes are formed by heating alcohols with conc. H₂SO₄. The first step in the reaction is :",
+    "choices": [
+      [
+        "A",
+        "formation of carbocation"
+      ],
+      [
+        "B",
+        "formation of ester"
+      ],
+      [
+        "C",
+        "protonation of alcohol molecule"
+      ],
+      [
+        "D",
+        "elimination of water"
+      ]
+    ],
+    "review_notes": "Entire two-line stem and all four alternatives checked. conc abbreviation, sulfuric acid indices, ester distractor and no terminal option punctuation retained. No mechanistic answer or added formula.",
+    "ledger_text_sha256": "17a1baa8b42b3fd539a245aa3d3add7598dfd9d79f6b874e1efe23441154ee22"
+  },
+  {
+    "record_id": "P03-Q013",
+    "source_pages": [
+      57
+    ],
+    "stem": "Assertion (A) : Electrolysis of aqueous NaCl gives H₂ at cathode and Cl₂ at anode.",
+    "body_text": "Reason (R) : Chlorine has higher oxidation potential than H₂O.",
+    "shared_instruction_id": "P03-AR13-16",
+    "review_notes": "Complete assertion across two lines and complete reason checked, including source oxidation potential rather than chemistry-correcting to reduction potential. Entire shared paragraph and all four code statements compared independently of other papers; source capital Questions/plural and final period retained.",
+    "ledger_text_sha256": "0b17aac893f4cc5027c382e0b3ae549bb4448591955640d9d32843011ed6b0ee"
+  },
+  {
+    "record_id": "P03-Q014",
+    "source_pages": [
+      57
+    ],
+    "stem": "Assertion (A) : Cuprous salts are diamagnetic.",
+    "body_text": "Reason (R) : Cuprous ion has completely filled 3d-orbitals.",
+    "shared_instruction_id": "P03-AR13-16",
+    "review_notes": "Both complete statements, Cuprous capitalization, completely filled and source 3d-orbitals hyphen checked. Shared code paragraph saved; no configuration, answer or explanation appended.",
+    "ledger_text_sha256": "25272c936e61d6a434013f7e6e76b81f56428ee557b631338edd62dc82fa6aa4"
+  },
+  {
+    "record_id": "P03-Q015",
+    "source_pages": [
+      57
+    ],
+    "stem": "Assertion (A) : n-Butyl chloride has higher boiling point than n-Butyl bromide.",
+    "body_text": "Reason (R) : C – Cl bond is more polar than C – Br bond.",
+    "shared_instruction_id": "P03-AR13-16",
+    "review_notes": "Entire assertion including line break continuation n-Butyl bromide and both n-Butyl hyphens/capitals checked. Higher is retained despite scientifically false comparison. C–Cl versus C–Br and source polar wording preserved. Shared codes apply; no repair or solution.",
+    "ledger_text_sha256": "985cd36514cf77ce406ecd09d4f7509bd47bf0369c91e27527b9d7eff17ef1ed"
+  },
+  {
+    "record_id": "P03-Q016",
+    "source_pages": [
+      57
+    ],
+    "stem": "Assertion (A) : Acetanilide is less basic than aniline.",
+    "body_text": "Reason (R) : Acetylation of aniline results in decrease of electron density on nitrogen.",
+    "shared_instruction_id": "P03-AR13-16",
+    "review_notes": "Full assertion/reason compared, including source results in decrease without an inserted article and last continuation density on nitrogen. Shared instructions/code source evidence retained. No structures or resonance explanation added.",
+    "ledger_text_sha256": "22b6a9b86a5dd693b86ab4ad8f389b57d5b064a7df84ec6ccf41cf7fbedd1845"
+  },
+  {
+    "record_id": "P03-Q017",
+    "source_pages": [
+      59
+    ],
+    "stem": "(a) Reactant ‘A’ underwent a decomposition reaction. The concentration of ‘A’ was measured periodically and recorded in the table given below :\nTime/Hours\t[A]/M\n0\t0·40\n1\t0·20\n2\t0·10\n3\t0·05\nBased on the above data, predict the order of the reaction and write the expression for the rate law.",
+    "body_text": "OR\n(b) The reaction between H₂ (g) and I₂ (g) was carried out in a sealed isothermal container. The rate law for the reaction was found to be :\nRate = k[H₂] [I₂]\nIf 1 mole of H₂ (g) was added to the reaction chamber and the temperature was kept constant, then predict the change in rate of the reaction and the rate constant.",
+    "body_assets": [
+      "assets/P03-Q017_data_table.json"
+    ],
+    "content_blocks": [
+      {
+        "type": "text",
+        "text": "(a) Reactant ‘A’ underwent a decomposition reaction. The concentration of ‘A’ was measured periodically and recorded in the table given below :"
+      },
+      {
+        "type": "table",
+        "asset": "assets/P03-Q017_data_table.json"
+      },
+      {
+        "type": "text",
+        "text": "Based on the above data, predict the order of the reaction and write the expression for the rate law."
+      },
+      {
+        "type": "body_text",
+        "field": "body_text"
+      }
+    ],
+    "subquestion_labels": "(a); OR (b)",
+    "marks_source": "PDF p59: a 2; OR b 2",
+    "marks_placements": [
+      {
+        "part": "a",
+        "value": "2"
+      },
+      {
+        "part": "b",
+        "value": "2"
+      }
+    ],
+    "extra_evidence": [
+      "assets/fallbacks/P03-Q017_data_table_source.png"
+    ],
+    "review_notes": "Both complete alternatives checked. All two table headers/eight body cells compared individually to opened source crop, including 0/1/2/3 hours, 0·40/0·20/0·10/0·05, middle-dot decimals and trailing zeros. Editable table JSON has all grid rules and italic first header; raw image is fallback only. In b, preserve sealed isothermal container, H2/I2 gas states, Rate=k[H2][I2], 1 mole addition and both requested rate/rate-constant changes. No data-derived reaction order, law or rate answer added. Source lowercase a/b OR labels retained, no invented uppercase A/B.",
+    "ledger_text_sha256": "d4a338c4a61ee8ccd89c1eba54e739bc2546ceb4ac376d87af86aef5bb9583ee"
+  },
+  {
+    "record_id": "P03-Q018",
+    "source_pages": [
+      59
+    ],
+    "stem": "PtCl₄ . 2KCl doesn’t give precipitate of AgCl with AgNO₃ solution. Write the structural formula and IUPAC name of the complex.",
+    "marks_source": "PDF p59: printed 2",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "2"
+      }
+    ],
+    "review_notes": "Complete two-line prompt compared. Source PtCl4 followed by baseline dot and 2KCl retained, not converted to a multiplication or new complex formula. AgCl/AgNO3 and doesn’t apostrophe checked. Both structural formula and IUPAC name requested; no solution supplied.",
+    "ledger_text_sha256": "54f7f2804922f03ea950c2b2b3a98ec0220e33a2c105d592ba3d6d02b42f8829"
+  },
+  {
+    "record_id": "P03-Q019",
+    "source_pages": [
+      59
+    ],
+    "stem": "Define fuel cell. Give two advantages of fuel cell over ordinary cell.",
+    "marks_source": "PDF p59: printed 2",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "2"
+      }
+    ],
+    "review_notes": "Both complete sentences and singular ordinary cell checked, as is printed two-mark allocation. No fuel-cell diagram, equation, definition or advantages added.",
+    "ledger_text_sha256": "fe672a476b1f0ec58ee3bd2274ccb501815d9d6721de1cbd01d960fa9b4ca1e2"
+  },
+  {
+    "record_id": "P03-Q020",
+    "source_pages": [
+      59
+    ],
+    "stem": "Write the structures of the main products of the following reactions :",
+    "body_assets": [
+      "assets/P03-Q020_reactions.svg"
+    ],
+    "subquestion_labels": "(a);(b)",
+    "marks_source": "PDF p59: printed 2",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "2"
+      }
+    ],
+    "extra_evidence": [
+      "assets/P03-Q020_reactions_render.png",
+      "assets/fallbacks/P03-Q020_reactions_source.png"
+    ],
+    "review_notes": "Both entire source reaction prompts checked: a six-member ring ketone with adjacent CH2CH2–C(=O)–O–CH3, NaBH4 above directed arrow and blank product; b central C bearing left CH3/top CH3/bottom CH3/right OH with prefix6 and +2Al and blank product arrow. Initial SVG string-based alignment misplaced side-chain carbonyl under O and vertical branches away from central C; replaced with individually positioned atom labels/bonds, rerendered and reopened corrected preview against original. Fallback crop expanded to include ring carbonyl O fully, reopened. All indices, coefficients, connections and labels now compared. No reduction/aluminium products invented. Q21 below belongs next batch.",
+    "ledger_text_sha256": "f89adcacde386464749f8f964418b1945a4b79938d705918373709b34304ad49"
   }
 ]

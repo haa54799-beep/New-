@@ -1,0 +1,32 @@
+{
+  "record_id": "P03-Q018",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper03_questions_011-020",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original English source PDF57/59, including full source-specific assertion/reason instructions/codes, both Q17 alternatives with every table cell, all reaction figures, source marks and question continuation. Q20 SVG rendered/opened and corrected atomic attachment placements compared again with separately opened complete source fallback. Table fallback opened and all headers/values/rules checked against editable table JSON.",
+  "notes": "Complete two-line prompt compared. Source PtCl4 followed by baseline dot and 2KCl retained, not converted to a multiplication or new complex formula. AgCl/AgNO3 and doesn’t apostrophe checked. Both structural formula and IUPAC name requested; no solution supplied.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "54f7f2804922f03ea950c2b2b3a98ec0220e33a2c105d592ba3d6d02b42f8829",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P03_011-020.json",
+      "sha256": "369757462a36f766d4110c8ed1b435600b5c2f2857b91142595db778220425c4"
+    },
+    {
+      "path": "assets/source_evidence/page_059.png",
+      "sha256": "c3dc22f20d3e952dde0c2ef250a2422211e349e405af6eafe079b1425ab14148"
+    }
+  ],
+  "batch_source": "extraction/batch_P03_011-020.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

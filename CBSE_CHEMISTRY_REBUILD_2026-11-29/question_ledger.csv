@@ -365,16 +365,38 @@ P03-Q010,P03,55,A,10,,"Polyhalogen compounds have wide application in industries
 (B) fertilizer
 (C) biodegradable insecticide
 (D) non-biodegradable insecticide",selectable PDF text auxiliary check + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper03_questions_001-010,d33a8804e5b32f5cae1d7648eef650dc3f095358,1,"PDF p51 Section A descriptor: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
-P03-Q011,P03,57,A,11,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P03-Q012,P03,57,A,12,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P03-Q013,P03,57,A,13,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P03-Q014,P03,57,A,14,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P03-Q015,P03,57,A,15,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P03-Q016,P03,57,A,16,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P03-Q017,P03,59,B,17,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
-P03-Q018,P03,59,B,18,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
-P03-Q019,P03,59,B,19,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
-P03-Q020,P03,59,B,20,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
+P03-Q011,P03,57,A,11,,"What amount of electric charge is required for the reduction of 1 mole of MnO₄⁻ into Mn²⁺ ?
+(A) 1 F
+(B) 5 F
+(C) 4 F
+(D) 6 F",manual source-image transcription and complete visual comparison of selectable PDF pages,,source_checked,verified,,,checkpoint_paper03_questions_011-020,8672c4e3505d8b71681879ccd959428a83e6df32,1,"PDF p51 Section A descriptor: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P03-Q012,P03,57,A,12,,"Alkenes are formed by heating alcohols with conc. H₂SO₄. The first step in the reaction is :
+(A) formation of carbocation
+(B) formation of ester
+(C) protonation of alcohol molecule
+(D) elimination of water",manual source-image transcription and complete visual comparison of selectable PDF pages,,source_checked,verified,,,checkpoint_paper03_questions_011-020,8672c4e3505d8b71681879ccd959428a83e6df32,1,"PDF p51 Section A descriptor: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P03-Q013,P03,57,A,13,,"Assertion (A) : Electrolysis of aqueous NaCl gives H₂ at cathode and Cl₂ at anode.
+Reason (R) : Chlorine has higher oxidation potential than H₂O.",manual source-image transcription and complete visual comparison of selectable PDF pages,,source_checked,verified,,,checkpoint_paper03_questions_011-020,8672c4e3505d8b71681879ccd959428a83e6df32,1,"PDF p51 Section A descriptor: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P03-Q014,P03,57,A,14,,"Assertion (A) : Cuprous salts are diamagnetic.
+Reason (R) : Cuprous ion has completely filled 3d-orbitals.",manual source-image transcription and complete visual comparison of selectable PDF pages,,source_checked,verified,,,checkpoint_paper03_questions_011-020,8672c4e3505d8b71681879ccd959428a83e6df32,1,"PDF p51 Section A descriptor: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P03-Q015,P03,57,A,15,,"Assertion (A) : n-Butyl chloride has higher boiling point than n-Butyl bromide.
+Reason (R) : C – Cl bond is more polar than C – Br bond.",manual source-image transcription and complete visual comparison of selectable PDF pages,,source_checked,verified,,,checkpoint_paper03_questions_011-020,8672c4e3505d8b71681879ccd959428a83e6df32,1,"PDF p51 Section A descriptor: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P03-Q016,P03,57,A,16,,"Assertion (A) : Acetanilide is less basic than aniline.
+Reason (R) : Acetylation of aniline results in decrease of electron density on nitrogen.",manual source-image transcription and complete visual comparison of selectable PDF pages,,source_checked,verified,,,checkpoint_paper03_questions_011-020,8672c4e3505d8b71681879ccd959428a83e6df32,1,"PDF p51 Section A descriptor: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P03-Q017,P03,59,B,17,(a); OR (b),"(a) Reactant ‘A’ underwent a decomposition reaction. The concentration of ‘A’ was measured periodically and recorded in the table given below :
+Time/Hours	[A]/M
+0	0·40
+1	0·20
+2	0·10
+3	0·05
+Based on the above data, predict the order of the reaction and write the expression for the rate law.
+OR
+(b) The reaction between H₂ (g) and I₂ (g) was carried out in a sealed isothermal container. The rate law for the reaction was found to be :
+Rate = k[H₂] [I₂]
+If 1 mole of H₂ (g) was added to the reaction chamber and the temperature was kept constant, then predict the change in rate of the reaction and the rate constant.",manual source-image transcription and complete visual comparison of selectable PDF pages,assets/P03-Q017_data_table.json,source_checked,verified,,,checkpoint_paper03_questions_011-020,8672c4e3505d8b71681879ccd959428a83e6df32,2,PDF p59: a 2; OR b 2
+P03-Q018,P03,59,B,18,,PtCl₄ . 2KCl doesn’t give precipitate of AgCl with AgNO₃ solution. Write the structural formula and IUPAC name of the complex.,manual source-image transcription and complete visual comparison of selectable PDF pages,,source_checked,verified,,,checkpoint_paper03_questions_011-020,8672c4e3505d8b71681879ccd959428a83e6df32,2,PDF p59: printed 2
+P03-Q019,P03,59,B,19,,Define fuel cell. Give two advantages of fuel cell over ordinary cell.,manual source-image transcription and complete visual comparison of selectable PDF pages,,source_checked,verified,,,checkpoint_paper03_questions_011-020,8672c4e3505d8b71681879ccd959428a83e6df32,2,PDF p59: printed 2
+P03-Q020,P03,59,B,20,(a);(b),Write the structures of the main products of the following reactions :,manual source-image transcription and complete visual comparison of selectable PDF pages,assets/P03-Q020_reactions.svg,source_checked,verified,,,checkpoint_paper03_questions_011-020,8672c4e3505d8b71681879ccd959428a83e6df32,2,PDF p59: printed 2
 P03-Q021,P03,59,B,21,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
 P03-Q022,P03,61,C,22,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
 P03-Q023,P03,61,C,23,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review

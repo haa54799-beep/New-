@@ -1,0 +1,44 @@
+{
+  "record_id": "P03-Q020",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper03_questions_011-020",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original English source PDF57/59, including full source-specific assertion/reason instructions/codes, both Q17 alternatives with every table cell, all reaction figures, source marks and question continuation. Q20 SVG rendered/opened and corrected atomic attachment placements compared again with separately opened complete source fallback. Table fallback opened and all headers/values/rules checked against editable table JSON.",
+  "notes": "Both entire source reaction prompts checked: a six-member ring ketone with adjacent CH2CH2–C(=O)–O–CH3, NaBH4 above directed arrow and blank product; b central C bearing left CH3/top CH3/bottom CH3/right OH with prefix6 and +2Al and blank product arrow. Initial SVG string-based alignment misplaced side-chain carbonyl under O and vertical branches away from central C; replaced with individually positioned atom labels/bonds, rerendered and reopened corrected preview against original. Fallback crop expanded to include ring carbonyl O fully, reopened. All indices, coefficients, connections and labels now compared. No reduction/aluminium products invented. Q21 below belongs next batch.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "f89adcacde386464749f8f964418b1945a4b79938d705918373709b34304ad49",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P03_011-020.json",
+      "sha256": "369757462a36f766d4110c8ed1b435600b5c2f2857b91142595db778220425c4"
+    },
+    {
+      "path": "assets/source_evidence/page_059.png",
+      "sha256": "c3dc22f20d3e952dde0c2ef250a2422211e349e405af6eafe079b1425ab14148"
+    },
+    {
+      "path": "assets/P03-Q020_reactions.svg",
+      "sha256": "6041e5b9bf58ba8a750beb559303e1470e5781a0b29b93ca881ae24f885816e2"
+    },
+    {
+      "path": "assets/P03-Q020_reactions_render.png",
+      "sha256": "54a813fc9ffbef8954eeefa73e7d68c5096e577032316794ccff72da67e61c3d"
+    },
+    {
+      "path": "assets/fallbacks/P03-Q020_reactions_source.png",
+      "sha256": "49cb6e70deb63edfb40cd2932f06782ddab9f8e8b7f07944eb0e627718887c60"
+    }
+  ],
+  "batch_source": "extraction/batch_P03_011-020.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

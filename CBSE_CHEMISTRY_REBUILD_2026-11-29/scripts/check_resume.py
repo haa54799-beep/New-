@@ -24,6 +24,14 @@ assets=list(csv.DictReader((D/'diagram_and_asset_inventory.csv').open()))
 for a in assets:
     assert (D/a['filename']).is_file() and (D/a['fallback_filename']).is_file()
     if a['filename'].endswith('.svg'):ET.parse(D/a['filename'])
+    if a['kind']=='table':
+        table=json.loads((D/a['filename']).read_text())
+        assert table['type']=='editable_table'
+        assert all(len(row)==len(table['headers']) for row in table['rows'])
+        text='\n'.join('\t'.join(row) for row in [table['headers']]+table['rows'])
+        assert text in lookup[a['record_id']]['extracted_text'],a['asset_id']
+assert saved['scientific_figure_groups_handled']==sum(a['kind']!='table' for a in assets)
+assert saved['tables_handled']==sum(a['kind']=='table' for a in assets)
 backups=[]
 for p in sorted((D/'checkpoints').glob('*/persistence_receipt.json')):
     receipt=json.loads(p.read_text());outer=ROOT/receipt['external_backup'];inner=ROOT/receipt['project_backup']
@@ -32,5 +40,5 @@ for p in sorted((D/'checkpoints').glob('*/persistence_receipt.json')):
     assert len(a)==receipt['archive_members']
     backups.append({'checkpoint':receipt['checkpoint'],'logical_members':len(a),'both_copies_and_parent_chains_valid':True,'sha256':receipt['sha256']})
 branch=subprocess.check_output(['git','branch','--show-current'],cwd=ROOT,text=True).strip();assert branch=='arena/c2c6fc2d-new'
-result={'scope':'Mechanical source/persistence/record consistency only; not independent content or output audit','branch':branch,'ledger_rows':len(rows),'compiled_records':len(compiled),'verified':m['questions_fully_verified'],'needs_review':m['questions_needing_review'],'unresolved':m['unresolved_questions'],'scientific_figure_groups':len(assets),'verified_backup_pairs':backups,'next_unextracted_record':saved.get('next_unextracted_record'),'unresolved_ids':[r['record_id'] for r in rows if r['reviewer_status']=='unresolved'],'source_hashes_rechecked':True,'compiled_text_matches_ledger':True,'all_review_evidence_hashes_match':True,'final_files_present':{n:(D/n).exists() for n in ['final_question_collection.docx','final_question_collection.pdf']}}
+result={'scope':'Mechanical source/persistence/record consistency only; not independent content or output audit','branch':branch,'ledger_rows':len(rows),'compiled_records':len(compiled),'verified':m['questions_fully_verified'],'needs_review':m['questions_needing_review'],'unresolved':m['unresolved_questions'],'scientific_figure_groups':sum(a['kind']!='table' for a in assets),'tables_handled':sum(a['kind']=='table' for a in assets),'verified_backup_pairs':backups,'next_unextracted_record':saved.get('next_unextracted_record'),'unresolved_ids':[r['record_id'] for r in rows if r['reviewer_status']=='unresolved'],'source_hashes_rechecked':True,'compiled_text_matches_ledger':True,'all_review_evidence_hashes_match':True,'final_files_present':{n:(D/n).exists() for n in ['final_question_collection.docx','final_question_collection.pdf']}}
 print(json.dumps(result,indent=2))
