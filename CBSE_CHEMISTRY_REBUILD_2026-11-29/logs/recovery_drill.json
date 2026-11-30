@@ -1,0 +1,12 @@
+{
+  "archive": "CBSE_CHEMISTRY_RECOVERY_BACKUPS/checkpoint_paper02_questions_001-010.zip",
+  "archive_sha256": "cc9a3144067a26740439593882a61a569aac66ddcc0b483437b41c464911db52",
+  "scratch_destination": "CBSE_CHEMISTRY_REBUILD_2026-11-29/working/recovery_drill",
+  "members_actually_restored_and_reread": 407,
+  "all_member_bytes_equal_validated_snapshot": true,
+  "reopened_ledger_rows": 264,
+  "reopened_ledger_extracted": 43,
+  "reopened_ledger_verified": 42,
+  "reopened_ledger_unresolved": 1,
+  "active_project_overwritten": false
+}

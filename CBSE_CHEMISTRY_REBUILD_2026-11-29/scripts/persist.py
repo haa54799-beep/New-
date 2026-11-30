@@ -46,6 +46,7 @@ def main():
     if cp.exists(): raise SystemExit('Checkpoint exists; choose a new name, never overwrite a checkpoint')
     cp.mkdir(parents=True)
     m,rows=validate()
+    previous_backup=m.get('last_successful_backup')
     m['last_successfully_saved_checkpoint']=label
     m['last_successful_backup']=None # Set only after verified copies exist.
     save(D/'progress_manifest.json',m)
@@ -59,17 +60,17 @@ def main():
     files=[p for p in sorted(D.rglob('*')) if p.is_file() and not exclusions.intersection(p.relative_to(D).parts)]
     archive=BACK/(label+'.zip')
     if archive.exists():raise SystemExit('Backup exists; refusing overwrite')
-    with zipfile.ZipFile(archive,'x',compression=zipfile.ZIP_DEFLATED) as z:
-        for p in files:z.write(p,arcname=p.relative_to(ROOT))
-    with zipfile.ZipFile(archive) as z:
-        assert z.testzip() is None
-        assert len(z.namelist())==len(files)
-        for p in files:
-            assert hashlib.sha256(z.read(str(p.relative_to(ROOT)))).hexdigest()==digest(p)
+    from recovery_archive import create, load
+    parent=ROOT/previous_backup['external_backup'] if previous_backup else None
+    snapshot=create(archive,files,ROOT,parent=parent,content_commit=commit)
     copy=D/'backups'/archive.name
     with copy.open('xb') as f:f.write(archive.read_bytes())
     assert digest(copy)==digest(archive)
-    receipt={'checkpoint':label,'content_commit':commit,'external_backup':str(archive.relative_to(ROOT)),'project_backup':str(copy.relative_to(ROOT)),'sha256':digest(archive),'size_bytes':archive.stat().st_size,'archive_members':len(files),'archive_reopened_and_all_members_compared':True,'sources':'Originals remain in repository; identity manifest included. Archives omit caches/environments/recursive backups.','remote':'not yet attempted'}
+    assert load(copy)==load(archive), 'Separate recovery-copy chain failed'
+    # Compare the complete logically restored snapshot, not only changed members.
+    restored=load(archive)
+    for p in files:assert restored[p.relative_to(ROOT).as_posix()]==p.read_bytes()
+    receipt={'checkpoint':label,'content_commit':commit,'external_backup':str(archive.relative_to(ROOT)),'project_backup':str(copy.relative_to(ROOT)),'sha256':digest(archive),'size_bytes':archive.stat().st_size,'archive_members':len(files),'format':'incremental_zip','parent_archive':snapshot['parent_archive'],'changed_member_count':snapshot['changed_member_count'],'archive_reopened_and_all_members_compared':True,'sources':'Originals remain in repository; identity manifest included. Archives omit caches/environments/recursive backups.','remote':'not yet attempted'}
     m['last_successful_backup']={k:receipt[k] for k in ['external_backup','project_backup','sha256']}
     save(D/'progress_manifest.json',m)
     save(cp/'persistence_receipt.json',receipt)

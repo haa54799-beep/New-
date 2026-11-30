@@ -1,0 +1,5 @@
+{
+  "status": "failed_attempt",
+  "error": "Shell output redirection created an empty in-project JSON log before the validator ran; validator correctly rejected this unparseable file. No ledger/source alteration.",
+  "resolution": "Capture validator stdout in memory, parse it, then write a new complete JSON log."
+}
