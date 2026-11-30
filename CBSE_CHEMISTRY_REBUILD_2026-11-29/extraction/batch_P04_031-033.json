@@ -1,0 +1,139 @@
+{
+  "checkpoint": "checkpoint_paper04_questions_031-033",
+  "review_basis": "Complete direct visual comparison with English PDF90/92/94 of all three complete source questions and both alternatives each, all marks/formulas/data/labels. Q32 original-vector reaction panel rendered/opened and compared. End of paper inspected; no further English question follows Q33.",
+  "extraction_method": "manual source-image transcription and original-vector figure preservation",
+  "section_headers": [
+    {
+      "before_record": "P04-Q031",
+      "heading": "SECTION E",
+      "source_page": 90
+    }
+  ],
+  "notation_policy": "E°_{couple}, E_{cell}, Λ°_m and pK_b encode source scientific subscript/standard-state positions; Unicode indices/charges and source decimal middle dots retained.",
+  "records": [
+    {
+      "record_id": "P04-Q031",
+      "source_pages": [
+        90
+      ],
+      "stem": "(a) (i) For a galvanic cell, the following half reactions are given. Decide, which will remain as reduction reaction and which will be reversed to become an oxidation reaction. Give reason for your answer.",
+      "body_text": "(I) Cr³⁺ + 3e⁻ → Cr(s); E° = – 0·74 V\n(II) Fe²⁺ + 2e⁻ → Fe(s); E° = – 0·44 V\n(ii) Represent the cell in which the following reaction takes place :\nMg(s) + 2Ag⁺ (0·001 M) → Mg²⁺ (0·100 M) + 2Ag(s)\nCalculate E_{cell} if E°_{cell} = 3·17 V. (log 10 = 1)\nOR\n(b) (i) State Kohlrausch’s law. Give any two applications of it.\n(ii) Λ°_m NH₄Cl, Λ°_m NaOH and Λ°_m NaCl are 129·8, 217·4, and 108·9 S cm² mol⁻¹ respectively. Molar conductivity of 1 × 10⁻² M solution of NH₄OH is 9·33 S cm² mol⁻¹. Calculate the degree of dissociation (α) of NH₄OH solution at this concentration.",
+      "marks_source": "PDF90: a(i)2;a(ii)3;OR b(i)2;b(ii)3",
+      "review_notes": "Both entire alternatives, every nested label/mark, full source wording, scientific formula/charge/subscript/decimal and all question-specific data compared directly with original source image. Source anomalies retained; no answer or chemistry repair supplied.",
+      "subquestion_labels": "(a)(i)(I–II);(a)(ii); OR (b)(i);(b)(ii)",
+      "marks_placements": [
+        {
+          "part": "a(i)",
+          "value": "2"
+        },
+        {
+          "part": "a(ii)",
+          "value": "3"
+        },
+        {
+          "part": "b(i)",
+          "value": "2"
+        },
+        {
+          "part": "b(ii)",
+          "value": "3"
+        }
+      ]
+    },
+    {
+      "record_id": "P04-Q032",
+      "source_pages": [
+        92
+      ],
+      "stem": "(a) (i) In a chemistry practical class, the teacher gave his students an amine ‘X’ having molecular formula C₂H₇N, and asked the students to identify the type of amine. One of the students, Neeta, observed that it reacts with C₆H₅SO₂Cl, to give a compound which dissolves in NaOH solution. Can you help Neeta to identify the compound ‘X’ ?",
+      "body_text": "(ii) Arrange the following in the increasing order of their pK_b value in aqueous phase :\nC₆H₅NH₂, (CH₃)₂NH, NH₃, CH₃NH₂, (CH₃)₃N\n(iii) Aniline on nitration gives considerable amount of meta product along with ortho and para products. Why ?\n(iv) Convert aniline to :\n(I) p-bromoaniline\n(II) phenol\nOR\n(b) (i) Arun heated a mixture of ethylamine and CHCl₃ with ethanolic KOH, which forms a foul smelling gas. Write the chemical equation involved.\n(ii) Identify A and B in the following reactions :\n(iii) Convert aniline to :\n(I) benzene\n(II) sulphanilic acid",
+      "marks_source": "PDF92: a(i)1;a(ii)1;a(iii)1;a(iv)2; OR b(i)1;b(ii)2;b(iii)2",
+      "review_notes": "Entire source A/B alternatives, names Neeta/Arun, complete source data and all marks inspected. Source-vector scheme preview opened: left A→NH2benzene with H2/Pd above ethanol below, right B→same ring points LEFT with Br2/NaOH above. Ring double bonds/labels and exact in-flow b(ii) placement compared. No inferred reactants, answer or amine type supplied.",
+      "subquestion_labels": "(a)(i–iv); OR (b)(i–iii)",
+      "body_assets": [
+        "assets/P04-Q032_reactions.svg"
+      ],
+      "extra_evidence": [
+        "assets/P04-Q032_reactions_render.png",
+        "assets/fallbacks/P04-Q032_reactions_source.png"
+      ],
+      "content_blocks": [
+        {
+          "type": "text",
+          "field": "stem"
+        },
+        {
+          "type": "text",
+          "text": "(ii) Arrange the following in the increasing order of their pK_b value in aqueous phase :\nC₆H₅NH₂, (CH₃)₂NH, NH₃, CH₃NH₂, (CH₃)₃N\n(iii) Aniline on nitration gives considerable amount of meta product along with ortho and para products. Why ?\n(iv) Convert aniline to :\n(I) p-bromoaniline\n(II) phenol\nOR\n(b) (i) Arun heated a mixture of ethylamine and CHCl₃ with ethanolic KOH, which forms a foul smelling gas. Write the chemical equation involved.\n(ii) Identify A and B in the following reactions :"
+        },
+        {
+          "type": "asset",
+          "asset": "assets/P04-Q032_reactions.svg"
+        },
+        {
+          "type": "text",
+          "text": "(iii) Convert aniline to :\n(I) benzene\n(II) sulphanilic acid"
+        }
+      ],
+      "marks_placements": [
+        {
+          "part": "a(i)",
+          "value": "1"
+        },
+        {
+          "part": "a(ii)",
+          "value": "1"
+        },
+        {
+          "part": "a(iii)",
+          "value": "1"
+        },
+        {
+          "part": "a(iv)",
+          "value": "2"
+        },
+        {
+          "part": "b(i)",
+          "value": "1"
+        },
+        {
+          "part": "b(ii)",
+          "value": "2"
+        },
+        {
+          "part": "b(iii)",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "record_id": "P04-Q033",
+      "source_pages": [
+        94
+      ],
+      "stem": "(a) (i) When pyrolusite ore is fused with KOH, in presence of air, a dark green coloured product ‘A’ is obtained which changes to purple coloured compound ‘B’ in acidic medium.",
+      "body_text": "(I) Write the formulae of ‘A’ and ‘B’.\n(II) Write the ionic equation for the reaction when compound ‘B’ reacts with Fe²⁺ in acidic medium.\n(ii) Give reasons :\n(I) Ce⁴⁺ in aqueous solution is a good oxidising agent.\n(II) The actinoid contraction is greater from element to element than lanthanoid contraction.\n(III) E°_{Zn²⁺/Zn} value is more negative than expected, whereas E°_{Cu²⁺/Cu} is positive.\nOR\n(b) (i) While studying the periodic properties, Arti came across an abnormal behaviour in the atomic size of Hf. She found that, even though Hf is placed below Zr in the same group, both have almost similar atomic sizes.\n(I) Which phenomenon is responsible for the above behaviour ? Define it.\n(II) Mention any other consequence of the above phenomenon.\n(ii) Give reasons for the following :\n(I) Transition metals exhibit catalytic properties.\n(II) Transition metals have high enthalpy of atomisation.\n(III) Sc is a transition element, while Zn is not.",
+      "marks_source": "PDF94: a(i)2;a(ii)3;OR b(i)2;b(ii)3",
+      "review_notes": "Both entire alternatives, every nested label/mark, full source wording, scientific formula/charge/subscript/decimal and all question-specific data compared directly with original source image. Source anomalies retained; no answer or chemistry repair supplied.",
+      "subquestion_labels": "(a)(i)(I–II);(a)(ii)(I–III); OR (b)(i)(I–II);(b)(ii)(I–III)",
+      "marks_placements": [
+        {
+          "part": "a(i)",
+          "value": "2"
+        },
+        {
+          "part": "a(ii)",
+          "value": "3"
+        },
+        {
+          "part": "b(i)",
+          "value": "2"
+        },
+        {
+          "part": "b(ii)",
+          "value": "3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "record_id": "P04-Q033",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper04_questions_031-033",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with English PDF90/92/94 of all three complete source questions and both alternatives each, all marks/formulas/data/labels. Q32 original-vector reaction panel rendered/opened and compared. End of paper inspected; no further English question follows Q33.",
+  "notes": "Both entire alternatives, every nested label/mark, full source wording, scientific formula/charge/subscript/decimal and all question-specific data compared directly with original source image. Source anomalies retained; no answer or chemistry repair supplied.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "56a20a6a9f154129930dd6d8c554950d8317267146bf0f8e4f973bc69de72c30",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P04_031-033.json",
+      "sha256": "d977ed44d3d2cbe3330baa7cda20db61d2bf2b78db5a739e8cd38e13a85674fd"
+    },
+    {
+      "path": "assets/source_evidence/page_094.png",
+      "sha256": "321fb87303f02d4b5dad8ad88a4ad77aa2bf74987bbff22424beb4706ed2fb4f"
+    }
+  ],
+  "batch_source": "extraction/batch_P04_031-033.json",
+  "final_export_visual_check": "pending; no final export yet"
+}
