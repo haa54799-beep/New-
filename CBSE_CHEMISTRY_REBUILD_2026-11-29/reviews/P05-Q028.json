@@ -1,0 +1,32 @@
+{
+  "record_id": "P05-Q028",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper05_questions_021-030",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with English PDF107/109/111/113 of all ten parents, all table cells, every OR alternative and both entire case passages. Q23 editable table fallback opened/checked; Q26 source-vector pair rendered/opened and compared. Source-specific case instructions/Section C/D headings saved.",
+  "notes": "Entire source prompt and all parts/alternatives, every scientific formula/index/charge, data/units and printed marks compared directly to original page image. No answer, chemical/grammatical correction or omitted source instruction.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "4aaa3956a84f7cf0a17435664b5083fce27c7e298c18041b897fe0bea1f2fe07",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P05_021-030.json",
+      "sha256": "c294b2b8f289cdbdb0a54427b6891a85ade14f6b4511bf2aa1a2256bb9266b1b"
+    },
+    {
+      "path": "assets/source_evidence/page_111.png",
+      "sha256": "8d3afc365b35d8dd0ea9380b4a44cae1cc31c6353c7d8f39da29b872f9a5fefb"
+    }
+  ],
+  "batch_source": "extraction/batch_P05_021-030.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

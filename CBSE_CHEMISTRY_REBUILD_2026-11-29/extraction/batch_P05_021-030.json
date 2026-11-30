@@ -1,0 +1,252 @@
+{
+  "checkpoint": "checkpoint_paper05_questions_021-030",
+  "review_basis": "Complete direct visual comparison with English PDF107/109/111/113 of all ten parents, all table cells, every OR alternative and both entire case passages. Q23 editable table fallback opened/checked; Q26 source-vector pair rendered/opened and compared. Source-specific case instructions/Section C/D headings saved.",
+  "extraction_method": "manual source-image transcription; editable table; source-vector figure",
+  "section_headers": [
+    {
+      "before_record": "P05-Q022",
+      "heading": "SECTION C",
+      "source_page": 107
+    },
+    {
+      "before_record": "P05-Q029",
+      "heading": "SECTION D",
+      "source_page": 111
+    }
+  ],
+  "shared_instructions": [
+    {
+      "id": "P05-CASE29-30",
+      "before_record": "P05-Q029",
+      "applies_to": [
+        "P05-Q029",
+        "P05-Q030"
+      ],
+      "source_page": 111,
+      "text": "The following questions are case-based questions. Read the case carefully and answer the questions that follow.",
+      "style": "italic"
+    }
+  ],
+  "notation_policy": "Unicode indices/charges; Δ_o/S_N1/S_N2/K_f encode source subscripts; following SN numeral baseline. CH₃^{⊕} is source circled-plus superscript. Table TSV ledger equivalent only; render once via content_blocks.",
+  "records": [
+    {
+      "record_id": "P05-Q021",
+      "source_pages": [
+        107
+      ],
+      "stem": "How do you explain the following ?",
+      "marks_source": "PDF107: 1+1=2",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "1+1=2"
+        }
+      ],
+      "review_notes": "Entire source prompt and all parts/alternatives, every scientific formula/index/charge, data/units and printed marks compared directly to original page image. No answer, chemical/grammatical correction or omitted source instruction.",
+      "body_text": "(a) Presence of an aldehydic group in glucose.\n(b) Presence of five – OH groups in glucose.",
+      "subquestion_labels": "(a);(b)"
+    },
+    {
+      "record_id": "P05-Q022",
+      "source_pages": [
+        107
+      ],
+      "stem": "Vapour pressure of pure water at 298 K is 24·8 mm Hg. Calculate the lowering in vapour pressure of an aqueous solution which freezes at – 0·3°C. (K_f of water = 1·86 K kg mol⁻¹)",
+      "marks_source": "PDF107: 3",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "3"
+        }
+      ],
+      "review_notes": "Entire source prompt and all parts/alternatives, every scientific formula/index/charge, data/units and printed marks compared directly to original page image. No answer, chemical/grammatical correction or omitted source instruction."
+    },
+    {
+      "record_id": "P05-Q023",
+      "source_pages": [
+        109
+      ],
+      "stem": "The rate of a reaction :\nA + B ⟶ product\nis given below as a function of different initial concentrations of A and B.\nExperiment\t[A] / mol L⁻¹\t[B] / mol L⁻¹\tInitial Rate/mol L⁻¹ min⁻¹\n1\t0·01\t0·01\t5 × 10⁻³\n2\t0·02\t0·01\t1 × 10⁻²\n3\t0·01\t0·02\t5 × 10⁻³\nCalculate the order of the reaction with respect to A and B. Determine the rate constant of the reaction.",
+      "marks_source": "PDF109: 3",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "3"
+        }
+      ],
+      "review_notes": "Complete prompt/instruction, all four headers/twelve body cells individually compared to opened table fallback. Min inverse rather than s inverse retained;0·01/0·02 and5×10−3/1×10−2 exactly preserved. Editable table, no kinetic values solved.",
+      "body_assets": [
+        "assets/P05-Q023_table.json"
+      ],
+      "extra_evidence": [
+        "assets/fallbacks/P05-Q023_table_source.png"
+      ],
+      "content_blocks": [
+        {
+          "type": "text",
+          "text": "The rate of a reaction :\nA + B ⟶ product\nis given below as a function of different initial concentrations of A and B."
+        },
+        {
+          "type": "table",
+          "asset": "assets/P05-Q023_table.json"
+        },
+        {
+          "type": "text",
+          "text": "Calculate the order of the reaction with respect to A and B. Determine the rate constant of the reaction."
+        }
+      ]
+    },
+    {
+      "record_id": "P05-Q024",
+      "source_pages": [
+        109
+      ],
+      "stem": "Give reasons for the following :",
+      "marks_source": "PDF109: 3×1=3",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "3×1=3"
+        }
+      ],
+      "review_notes": "Entire source prompt and all parts/alternatives, every scientific formula/index/charge, data/units and printed marks compared directly to original page image. No answer, chemical/grammatical correction or omitted source instruction.",
+      "body_text": "(a) The pH of aqueous NaCl increases when it is electrolysed.\n(b) Unlike dry cell, mercury cell has a constant cell potential through its lifetime.\n(c) Conductivity of solution decreases with dilution.",
+      "subquestion_labels": "(a);(b);(c)"
+    },
+    {
+      "record_id": "P05-Q025",
+      "source_pages": [
+        109
+      ],
+      "stem": "(a) Answer the following about the complexes\n[FeF₆]³⁻ and [Fe(CN)₆]⁴⁻ :",
+      "marks_source": "PDF109: a3×1=3; OR b3×1=3",
+      "marks_placements": [
+        {
+          "part": "a",
+          "value": "3×1=3"
+        },
+        {
+          "part": "b",
+          "value": "3×1=3"
+        }
+      ],
+      "review_notes": "Entire source prompt and all parts/alternatives, every scientific formula/index/charge, data/units and printed marks compared directly to original page image. No answer, chemical/grammatical correction or omitted source instruction.",
+      "body_text": "(i) Write the hybridization involved in each case.\n(ii) Which of them is the outer orbital complex and which one is the inner orbital complex ?\n(iii) Compare their magnetic behaviour.\n[Atomic number : Fe = 26]\nOR\n(b) (i) What happens to the colour of complex [Ti(H₂O)₆]³⁺ when heated gradually ?\n(ii) Write the electronic configuration for d⁵ ion if Δ_o < P.\n(iii) Write the hybridization and magnetic behaviour of the complex [Ni(CO)₄].\n[Atomic number : Ni = 28]",
+      "subquestion_labels": "(a)(i–iii); OR (b)(i–iii)"
+    },
+    {
+      "record_id": "P05-Q026",
+      "source_pages": [
+        109
+      ],
+      "stem": "Write any two differences between S_N1 and S_N2 reactions. Which of the following compounds would undergo S_N1 reaction faster and why ?",
+      "marks_source": "PDF109: 3",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "3"
+        }
+      ],
+      "review_notes": "Full question compared; source-vector pair opened and compared: saturated six-ring–CH2Cl and aromatic six-ring–CH2Cl, exact original double-bond orientations and or separator. N subscript/following numeral baseline encoded; no faster-compound answer supplied.",
+      "body_assets": [
+        "assets/P05-Q026_pair.svg"
+      ],
+      "extra_evidence": [
+        "assets/P05-Q026_pair_render.png",
+        "assets/fallbacks/P05-Q026_pair_source.png"
+      ]
+    },
+    {
+      "record_id": "P05-Q027",
+      "source_pages": [
+        111
+      ],
+      "stem": "A compound (A) with molecular formula C₄H₅N on reduction with DIBAL-H followed by hydrolysis, gives a compound (B). Compound (B) gives positive Tollens’ test but does not give iodoform test. Compound (B) can also be obtained when ethanal is treated with dilute NaOH followed by heating. Identify (A) and (B). Write the reactions of (A) with DIBAL-H followed by hydrolysis.",
+      "marks_source": "PDF111: 3",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "3"
+        }
+      ],
+      "review_notes": "Entire source prompt and all parts/alternatives, every scientific formula/index/charge, data/units and printed marks compared directly to original page image. No answer, chemical/grammatical correction or omitted source instruction."
+    },
+    {
+      "record_id": "P05-Q028",
+      "source_pages": [
+        111
+      ],
+      "stem": "How will you obtain the following from aniline ? Give chemical equations only.",
+      "marks_source": "PDF111: 3×1=3",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "3×1=3"
+        }
+      ],
+      "review_notes": "Entire source prompt and all parts/alternatives, every scientific formula/index/charge, data/units and printed marks compared directly to original page image. No answer, chemical/grammatical correction or omitted source instruction.",
+      "body_text": "(a) Sulphanilic acid\n(b) Phenylisocyanide\n(c) Acetanilide",
+      "subquestion_labels": "(a);(b);(c)"
+    },
+    {
+      "record_id": "P05-Q029",
+      "source_pages": [
+        111
+      ],
+      "stem": "Alcohols undergo a number of reactions involving the cleavage of C – OH bond. However, phenols do not undergo reactions involving the cleavage of C – OH bond. Alcohols are weaker acids than water. Alcohols react with halogen acids to form the corresponding haloalkanes. Phenols are stronger acids than alcohols. A characteristic feature of phenols is that they undergo electrophilic substitution reactions such as halogenation, nitration, etc. Since – OH group is a strong activating group, phenol gives trisubstituted products during halogenation, nitration, etc.",
+      "marks_source": "PDF111: a2;b(i)1;OR b(ii)1;c1",
+      "marks_placements": [
+        {
+          "part": "a",
+          "value": "2"
+        },
+        {
+          "part": "b(i)",
+          "value": "1"
+        },
+        {
+          "part": "b(ii)",
+          "value": "1"
+        },
+        {
+          "part": "c",
+          "value": "1"
+        }
+      ],
+      "review_notes": "Entire case passage and all nested questions/marks compared sentence by sentence. Source circled plus above CH3 retained as explicit superscript markup CH3^{⊕}; not ordinary plus or invented radical. Source capitalization Butan/2-Methyl and Conc. retained. OR only for b; no mechanism or explanation added.",
+      "body_text": "(a) What happens when phenol is treated with the following ?\n(i) Br₂ water\n(ii) Conc. HNO₃\n(b) (i) Write the mechanism of alcohol reacting as nucleophile in a reaction with CH₃^{⊕}.\nOR\n(b) (ii) Why do phenols not undergo reactions involving cleavage of C – OH bond ?\n(c) How can you distinguish between Butan-1-ol and 2-Methylpropan-2-ol by using HCl in the presence of anhydrous ZnCl₂ ?",
+      "subquestion_labels": "(a)(i–ii);(b)(i); OR (b)(ii);(c)",
+      "shared_instruction_id": "P05-CASE29-30"
+    },
+    {
+      "record_id": "P05-Q030",
+      "source_pages": [
+        113
+      ],
+      "stem": "The α-amino acids are the building blocks of proteins. All α-amino acids exist as zwitter ion due to which they show amphoteric behaviour. All amino acids are joined through peptide bond. Proteins are broadly classified as globular proteins and fibrous proteins. Globular proteins are water soluble, whereas fibrous proteins are not. The complete structure of protein is discussed at four different levels i.e. primary, secondary, tertiary and quaternary structures. Protein loses its biological activity in denatured form.",
+      "marks_source": "PDF113: a2;b1;c(i)1;OR c(ii)1",
+      "marks_placements": [
+        {
+          "part": "a",
+          "value": "2"
+        },
+        {
+          "part": "b",
+          "value": "1"
+        },
+        {
+          "part": "c(i)",
+          "value": "1"
+        },
+        {
+          "part": "c(ii)",
+          "value": "1"
+        }
+      ],
+      "review_notes": "Entire source prompt and all parts/alternatives, every scientific formula/index/charge, data/units and printed marks compared directly to original page image. No answer, chemical/grammatical correction or omitted source instruction.",
+      "body_text": "(a) Define the following :\n(i) Peptide linkage\n(ii) Denatured protein\n(b) Why do amino acids show amphoteric behaviour ?\n(c) (i) How can you differentiate between Fibrous protein and Globular protein ?\nOR\n(c) (ii) Write the names of two different secondary structures of proteins.",
+      "subquestion_labels": "(a)(i–ii);(b);(c)(i); OR (c)(ii)",
+      "shared_instruction_id": "P05-CASE29-30"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "asset_id": "P05-Q023-T01",
+  "record_id": "P05-Q023",
+  "source_page": 109,
+  "type": "editable_table",
+  "headers": [
+    "Experiment",
+    "[A] / mol L⁻¹",
+    "[B] / mol L⁻¹",
+    "Initial Rate/mol L⁻¹ min⁻¹"
+  ],
+  "rows": [
+    [
+      "1",
+      "0·01",
+      "0·01",
+      "5 × 10⁻³"
+    ],
+    [
+      "2",
+      "0·02",
+      "0·01",
+      "1 × 10⁻²"
+    ],
+    [
+      "3",
+      "0·01",
+      "0·02",
+      "5 × 10⁻³"
+    ]
+  ],
+  "layout": {
+    "horizontal_rules": "all",
+    "vertical_rules": "all",
+    "alignment": "center",
+    "header_italic": []
+  },
+  "source_fallback": "assets/fallbacks/P05-Q023_table_source.png"
+}
