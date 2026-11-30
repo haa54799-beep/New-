@@ -1,0 +1,36 @@
+{
+  "record_id": "P06-Q031",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper06_questions_031-033",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison. All three full long-answer parents compared directly with English PDF136/138/140; both complete alternatives each, every continuation/nestedpart/data/given value/figure and marks. Q32originalvector previewopened and compared. No answer supplied.",
+  "notes": "Full direct source-image comparison: all main/OR branches and nested labels, chemical equations/data/charge signs/standard-potential notation and marks on every continuation page checked; no solution added.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "faf342c38fec81992bec6d77f355cfa8d1e11427fd97428efc9d961e6c0d7546",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P06_031-033.json",
+      "sha256": "d77eaea255051578833eac3b790b94046c887424b0e6230ec17ccb091fb3d0ab"
+    },
+    {
+      "path": "assets/source_evidence/page_136.png",
+      "sha256": "3c12fb82362fdc6851096b46c4ade8d79297d5569db668fe732ae408dd138bb0"
+    },
+    {
+      "path": "assets/source_evidence/page_138.png",
+      "sha256": "112cf587971ac49c605fdc08fc6ee49ed83836c0598ee2c77f5aed8ef4dd9ee0"
+    }
+  ],
+  "batch_source": "extraction/batch_P06_031-033.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

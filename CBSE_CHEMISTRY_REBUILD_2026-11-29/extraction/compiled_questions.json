@@ -4812,5 +4812,132 @@
     "subquestion_labels": "(a)(i–ii);(b);(c)(i); OR (c)(ii)",
     "shared_instruction_id": "P06-CASE29-30",
     "ledger_text_sha256": "fb7b73015bedc4e990067ce19882824cb60bdce47fcf988dd551bcb86066850b"
+  },
+  {
+    "record_id": "P06-Q031",
+    "source_pages": [
+      136,
+      138
+    ],
+    "stem": "(a) (i) Account for the following :",
+    "body_text": "(I) The E°_{Mn²⁺/Mn} value for manganese is highly negative, whereas E°_{Mn³⁺/Mn²⁺} is highly positive.\n(II) Actinoids show wide range of oxidation states.\n(III) Transition metals have high melting points.\n(ii) Complete the following ionic equations :\n(I) 5SO₃²⁻ + 2MnO₄⁻ + 6H⁺ ⟶\n(II) 2MnO₄⁻ + H₂O + I⁻ ⟶\nOR\n(b) Answer the following questions :\n(i) Name two elements of 3d series for which the third ionisation enthalpies are quite high.\n(ii) Out of KMnO₄ and K₂MnO₄, which one is paramagnetic and why ?\n(iii) Write any one consequence of lanthanoid contraction.\n(iv) How do you prepare potassium manganate from pyrolusite ore ?\n(v) Why is the ability of oxygen more than fluorine to stabilise higher oxidation states of transition metals ?",
+    "marks_source": "PDF136:a(i)I/II/III1 each;PDF138:a(ii)I/II1 each; OR b5×1=5",
+    "review_notes": "Full direct source-image comparison: all main/OR branches and nested labels, chemical equations/data/charge signs/standard-potential notation and marks on every continuation page checked; no solution added.",
+    "marks_placements": [
+      {
+        "part": "a(i)I",
+        "value": "1"
+      },
+      {
+        "part": "a(i)II",
+        "value": "1"
+      },
+      {
+        "part": "a(i)III",
+        "value": "1"
+      },
+      {
+        "part": "a(ii)I",
+        "value": "1"
+      },
+      {
+        "part": "a(ii)II",
+        "value": "1"
+      },
+      {
+        "part": "b",
+        "value": "5×1=5"
+      }
+    ],
+    "subquestion_labels": "(a)(i)(I–III),(ii)(I–II); OR (b)(i–v)",
+    "emphasis_spans": [
+      {
+        "text": "3d",
+        "style": "bold"
+      }
+    ],
+    "ledger_text_sha256": "faf342c38fec81992bec6d77f355cfa8d1e11427fd97428efc9d961e6c0d7546"
+  },
+  {
+    "record_id": "P06-Q032",
+    "source_pages": [
+      138,
+      140
+    ],
+    "stem": "(a) (i) An organic compound (X) having molecular formula C₅H₁₀O can show various properties depending on its structures. Draw each of the structures if it :",
+    "body_text": "(I) shows Cannizzaro reaction.\n(II) reduces Tollens’ reagent and has a chiral carbon.\n(III) gives positive iodoform test.\n(ii) Write the reaction involved in the following :\n(I) Clemmensen reduction\n(II) Etard reaction\nOR\n(b) Answer the following questions :\n(i) Draw structure of the methyl hemiacetal of methanal.\n(ii) There are two – NH₂ groups in semicarbazide. However only one is involved in the formation of semicarbazones. Give reason.\n(iii) How will you convert ethanol to 3-hydroxybutanal ?\n(iv) Complete the following equation :\n(v) Write the final product formed when phthalic acid is treated with NH₃ followed by strong heating.",
+    "marks_source": "PDF138:a(i)I1/II1/III1,a(ii)2; OR b5×1=5",
+    "review_notes": "Entire question on PDF138 plus b(iv/v)continuation140 compared directly; opened vector preview confirms cyclohexanol–OH bond and CrO3 arrow to?; inserted exactly afterb(iv), not afterb(v). All main/ORnestedlabels/marks preserved; Tollens’ exact source spelling.",
+    "marks_placements": [
+      {
+        "part": "a(i)I",
+        "value": "1"
+      },
+      {
+        "part": "a(i)II",
+        "value": "1"
+      },
+      {
+        "part": "a(i)III",
+        "value": "1"
+      },
+      {
+        "part": "a(ii)",
+        "value": "2"
+      },
+      {
+        "part": "b",
+        "value": "5×1=5"
+      }
+    ],
+    "subquestion_labels": "(a)(i)(I–III),(ii)(I–II); OR (b)(i–v)",
+    "body_assets": [
+      "assets/P06-Q032_biv.svg"
+    ],
+    "extra_evidence": [
+      "assets/P06-Q032_biv_render.png",
+      "assets/fallbacks/P06-Q032_biv_source.png"
+    ],
+    "content_blocks": [
+      {
+        "type": "text",
+        "text": "(a) (i) An organic compound (X) having molecular formula C₅H₁₀O can show various properties depending on its structures. Draw each of the structures if it :\n(I) shows Cannizzaro reaction.\n(II) reduces Tollens’ reagent and has a chiral carbon.\n(III) gives positive iodoform test.\n(ii) Write the reaction involved in the following :\n(I) Clemmensen reduction\n(II) Etard reaction\nOR\n(b) Answer the following questions :\n(i) Draw structure of the methyl hemiacetal of methanal.\n(ii) There are two – NH₂ groups in semicarbazide. However only one is involved in the formation of semicarbazones. Give reason.\n(iii) How will you convert ethanol to 3-hydroxybutanal ?\n(iv) Complete the following equation :"
+      },
+      {
+        "type": "asset",
+        "asset": "assets/P06-Q032_biv.svg"
+      },
+      {
+        "type": "text",
+        "text": "(v) Write the final product formed when phthalic acid is treated with NH₃ followed by strong heating."
+      }
+    ],
+    "ledger_text_sha256": "917bc3361f6d0c7324f262281bb996cf86decc3d29acffa331ccb7e774d72ce7"
+  },
+  {
+    "record_id": "P06-Q033",
+    "source_pages": [
+      140
+    ],
+    "stem": "(a) (i) Calculate the emf of the following cell at 25°C :",
+    "body_text": "Zn(s)|Zn²⁺ (0·1 M) || H⁺ (0·01 M)|H₂(g) (1 bar), Pt(s)\n[ Given : E°_{Zn²⁺/Zn} = – 0·76 V, E°_{2H⁺/H₂} = 0·00 V, log 10 = 1 ]\n(ii) State Faraday’s second law of electrolysis. How much electricity is required in terms of Faraday for the reduction of 1 mol of Cr₂O₇²⁻ to Cr³⁺ ?\nOR\n(b) Answer the following questions :\n(i) The conductivity of 0·20 M solution of KCl is 2·48 × 10⁻² S cm⁻¹. Calculate its molar conductivity and degree of dissociation (α).\n[Given : λ°_{(K⁺)} = 73·5 S cm² mol⁻¹\nλ°_{(Cl⁻)} = 76·5 S cm² mol⁻¹]\n(ii) Calculate Δ_rG° of the following cell :\nMg(s) + Cu²⁺(aq) ⟶ Mg²⁺(aq) + Cu(s)\n[Given : E°_{Mg²⁺/Mg} = – 2·37 V, E°_{Cu²⁺/Cu} = + 0·34 V\n1 F = 96500 C mol⁻¹]\n(iii) What type of cell is mercury cell ? Why is it more advantageous than dry cell ?",
+    "marks_source": "PDF140:a(i)3/a(ii)2;OR b2+2+1=5",
+    "review_notes": "Full direct source-image comparison: all main/OR branches and nested labels, chemical equations/data/charge signs/standard-potential notation and marks on every continuation page checked; no solution added.",
+    "marks_placements": [
+      {
+        "part": "a(i)",
+        "value": "3"
+      },
+      {
+        "part": "a(ii)",
+        "value": "2"
+      },
+      {
+        "part": "b",
+        "value": "2+2+1=5"
+      }
+    ],
+    "subquestion_labels": "(a)(i–ii); OR (b)(i–iii)",
+    "ledger_text_sha256": "6718c82992a8584d5029c448b9dee1476a0b8f66ab8d7a60f5ada84b24238dfc"
   }
 ]
