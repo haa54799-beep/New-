@@ -1,0 +1,274 @@
+{
+  "checkpoint": "checkpoint_paper02_questions_021-030",
+  "review_basis": "Complete direct visual comparison with original PDF English pages 35, 37, 39, 41 and 43, including both complete case passages, all continuation subparts/OR alternatives and printed marks. Three SVG figure groups rendered and visually compared against original source crops, which were separately opened. Q30 passage additionally inspected in enlarged source crop. No answer or chemical repair inferred.",
+  "section_headers": [
+    {
+      "before_record": "P02-Q022",
+      "heading": "SECTION – C",
+      "source_page": 37
+    },
+    {
+      "before_record": "P02-Q029",
+      "heading": "SECTION – D",
+      "source_page": 39
+    }
+  ],
+  "notation_policy": "Unicode indices/charges encode source typography. S_N1 and S_N2 mean N is subscript on S, with subsequent numeral on baseline. Arrow labels in Q24 are explicitly structured for editable mathematical layout. Q30 source superscript short strokes after p and m are transcribed p⁻/m⁻, without interpreting them as actual ionic charges or silently replacing them. Preserve source wording including substitute and the unusual third aromatic structure.",
+  "records": [
+    {
+      "record_id": "P02-Q021",
+      "source_pages": [
+        35
+      ],
+      "stem": "(a) In the following pair of halogen compounds, which compound undergoes S_N1 reaction faster and why ?",
+      "body_assets": [
+        "assets/P02-Q021_halogen_pair.svg"
+      ],
+      "after_asset_text": "(b) Arrange the following compounds in increasing order of their reactivity towards S_N2 displacement :\n2–Bromo–2–methylbutane, 1–Bromopentane, 2–Bromopentane.",
+      "subquestion_labels": "(a);(b)",
+      "marks_source": "PDF p35: a 1; b 1",
+      "marks_placements": [
+        {
+          "part": "a",
+          "value": "1"
+        },
+        {
+          "part": "b",
+          "value": "1"
+        }
+      ],
+      "extra_evidence": [
+        "assets/P02-Q021_halogen_pair_render.png",
+        "assets/fallbacks/P02-Q021_halogen_pair_source.png"
+      ],
+      "review_notes": "Both full subparts, halogen pair and three compound names compared. Source skeletal left center bears Cl and three terminal carbon bonds; right is five-carbon zigzag with central Cl. All connections and labels checked in source crop against rendered SVG. No name/carbocation inserted into source text. Figure placed between a and b, not after the compound list. S with subscript N followed by baseline numeral retained as explicit markup. Both printed marks are 1."
+    },
+    {
+      "record_id": "P02-Q022",
+      "source_pages": [
+        37
+      ],
+      "stem": "At 25 °C the saturated vapour pressure of water is 24 mm Hg. Find the saturated vapour pressure of a 5% aqueous solution of urea at the same temperature. (Molar mass of urea = 60 g mol⁻¹)",
+      "marks_source": "PDF p37: printed 3",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "3"
+        }
+      ],
+      "review_notes": "Complete three-line problem and parenthetical molar mass compared: 25 degrees C, 24 mm Hg, 5%, 60 g mol inverse. No density, water molar mass, percentage basis or solution added. Section C heading preserved before this question."
+    },
+    {
+      "record_id": "P02-Q023",
+      "source_pages": [
+        37
+      ],
+      "stem": "The electrical resistance of a column of 0.05 M NaOH solution of area 0.8 cm² and length 40 cm is 5 × 10³ ohm. Calculate its resistivity, conductivity and molar conductivity.",
+      "marks_source": "PDF p37: printed 3",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "3"
+        }
+      ],
+      "review_notes": "All problem wording, 0.05 M, 0.8 cm squared, 40 cm, 5 times 10 cubed and printed word ohm checked. Preserve three requested quantities; no unit normalization or cell calculation."
+    },
+    {
+      "record_id": "P02-Q024",
+      "source_pages": [
+        37
+      ],
+      "stem": "Complete and balance the following chemical equations :",
+      "body_text": "(a) MnO₄⁻ + C₂O₄²⁻ + H⁺ ⟶\n(b) KMnO₄ \\xrightarrow[513 K]{Heat}\n(c) Cr₂O₇²⁻ + H₂S + H⁺ ⟶",
+      "equations": [
+        {
+          "label": "a",
+          "left": "MnO₄⁻ + C₂O₄²⁻ + H⁺",
+          "arrow": "right",
+          "above": "",
+          "below": "",
+          "right": ""
+        },
+        {
+          "label": "b",
+          "left": "KMnO₄",
+          "arrow": "right",
+          "above": "Heat",
+          "below": "513 K",
+          "right": ""
+        },
+        {
+          "label": "c",
+          "left": "Cr₂O₇²⁻ + H₂S + H⁺",
+          "arrow": "right",
+          "above": "",
+          "below": "",
+          "right": ""
+        }
+      ],
+      "equation_layout_policy": "Render from structured equations, not body_text alone: Q24(b) must show Heat above and 513 K below its arrow. Products are blank in source and must remain blank.",
+      "subquestion_labels": "(a);(b);(c)",
+      "marks_source": "PDF p37: printed 3 × 1",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "3 × 1"
+        }
+      ],
+      "review_notes": "Every reactant, charge, coefficient absence and arrow checked. Source has MnO4 minus, oxalate 2minus, Hplus; KMnO4 with Heat above and 513 K below arrow; dichromate 2minus/H2S/Hplus. Above/below placement stored explicitly and is required for export. No products or balancing coefficients inferred. Editable inline equations, not screenshot substitutes."
+    },
+    {
+      "record_id": "P02-Q025",
+      "source_pages": [
+        37
+      ],
+      "stem": "Using valence bond theory, explain the hybridization and magnetic character of the following :",
+      "body_text": "(a) [Co(NH₃)₆]³⁺\n(b) [Ni(CO)₄]\n[At. no. : Co = 27, Ni = 28]",
+      "subquestion_labels": "(a);(b)",
+      "marks_source": "PDF p37: printed 2 × 1½ = 3",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "2 × 1½ = 3"
+        }
+      ],
+      "review_notes": "Full prompt, hybridization spelling, Co hexammine superscript 3plus and neutral nickel carbonyl compared. Whole atomic-number data bracket including lowercase no. and colon retained. Fractional marks copied without rounding. No geometries or magnetic conclusions added."
+    },
+    {
+      "record_id": "P02-Q026",
+      "source_pages": [
+        37
+      ],
+      "stem": "(a) Define the following :",
+      "body_text": "(i) Enantiomers\n(ii) Racemic mixture\n(b) Why is chlorobenzene resistant to nucleophilic substitution reaction ?",
+      "subquestion_labels": "(a)(i);(a)(ii);(b)",
+      "marks_source": "PDF p37: printed 2 + 1 = 3",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "2 + 1 = 3"
+        }
+      ],
+      "review_notes": "Full two-level subpart hierarchy checked. Enantiomers and Racemic mixture labels and capitalization retained, as is singular substitution reaction. Source allocation 2 + 1 = 3 saved without imposing a different subpart allocation."
+    },
+    {
+      "record_id": "P02-Q027",
+      "source_pages": [
+        39
+      ],
+      "stem": "(A) Explain the following reactions and write chemical equation involved :",
+      "body_text": "(a) Wolff-Kishner reduction\n(b) Etard reaction\n(c) Cannizzaro reaction\nOR\n(B) Write the structures of A, B and C in the following sequence of reactions :",
+      "body_assets": [
+        "assets/P02-Q027_sequences.svg"
+      ],
+      "asset_placements": [
+        {
+          "asset": "assets/P02-Q027_sequences.svg",
+          "after": "OR branch B prompt"
+        }
+      ],
+      "subquestion_labels": "(A)(a);(A)(b);(A)(c); OR (B)(a);(B)(b)",
+      "marks_source": "PDF p39: A 3 × 1 = 3; OR B 2 × 1½ = 3",
+      "marks_placements": [
+        {
+          "part": "A",
+          "value": "3 × 1 = 3"
+        },
+        {
+          "part": "B",
+          "value": "2 × 1½ = 3"
+        }
+      ],
+      "extra_evidence": [
+        "assets/P02-Q027_sequences_render.png",
+        "assets/fallbacks/P02-Q027_sequences_source.png"
+      ],
+      "review_notes": "Both complete alternatives checked. Three named reactions retained with exact spellings. B figure has two source sequences, six arrows, A/B/C blanks, CH3COOH through SOCl2 then H2,Pd-BaSO4 then H2N–NH2; CH3CN with 1.(DIBAL–H) above/2.H2O below first arrow, Dil. NaOH above second and delta above third. All source labels, positions, indices, arrows and starting molecules compared with SVG preview and opened fallback. No reagents or missing structures supplied; both fractional/whole marks preserved."
+    },
+    {
+      "record_id": "P02-Q028",
+      "source_pages": [
+        39
+      ],
+      "stem": "Define the following terms :",
+      "body_text": "(a) Glycosidic linkage\n(b) Invert sugar\n(c) Oligosaccharides",
+      "subquestion_labels": "(a);(b);(c)",
+      "marks_source": "PDF p39: printed 3 × 1 = 3",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "3 × 1 = 3"
+        }
+      ],
+      "review_notes": "All three terms, capital letters and source marks expression checked. Oligosaccharides is plural. No definitions or cross-paper deduplication."
+    },
+    {
+      "record_id": "P02-Q029",
+      "source_pages": [
+        39,
+        41
+      ],
+      "stem": "The spontaneous flow of the solvent through a semipermeable membrane from a pure solvent to a solution or from a dilute solution to a concentrated solution is called osmosis. The phenomenon of osmosis can be demonstrated by taking two eggs of the same size. In an egg, the membrane below the shell and around the egg material is semipermeable. The outer hard shell can be removed by putting the egg in dilute hydrochloric acid. After removing the hard shell, one egg is placed in distilled water and the other in a saturated salt solution. After some time, the egg placed in distilled water swells-up while the egg placed in salt solution shrinks. The external pressure applied to stop the osmosis is termed as osmotic pressure (a colligative property). Reverse osmosis takes place when the applied external pressure becomes larger than the osmotic pressure.",
+      "body_text": "(a) Define reverse osmosis. Name one SPM which can be used in the process of reverse osmosis.\n(b) (i) What do you expect to happen when red blood corpuscles (RBC’s) are placed in 0.5% NaCl solution ?\nOR\n(b) (ii) Which one of the following will have higher osmotic pressure in 1 M KCl or 1 M urea solution. Justify your answer.\n(c) Why osmotic pressure is a colligative property ?",
+      "subquestion_labels": "(a);(b)(i); OR (b)(ii);(c)",
+      "marks_source": "PDF p41: a 2; b(i) 1; OR b(ii) 1; c 1",
+      "marks_placements": [
+        {
+          "part": "a",
+          "value": "2"
+        },
+        {
+          "part": "b(i)",
+          "value": "1"
+        },
+        {
+          "part": "b(ii)",
+          "value": "1"
+        },
+        {
+          "part": "c",
+          "value": "1"
+        }
+      ],
+      "review_notes": "Entire source case passage compared sentence by sentence, including two eggs, removal using dilute hydrochloric acid, swells-up hyphen and definition/condition of reverse osmosis. All p41 subparts and OR apply only to b, not the entire parent. Preserve RBC’s apostrophe, 0.5%, both 1 M concentrations and source period after solution in b(ii), not a substituted question mark. All four mark placements retained. Section D heading stored before Q29."
+    },
+    {
+      "record_id": "P02-Q030",
+      "source_pages": [
+        41,
+        43
+      ],
+      "stem": "Amines have a lone pair of electrons on nitrogen atom due to which they behave as Lewis base. Greater the value of K_b or smaller the value of pK_b, stronger is the base. Amines are more basic than alcohols, ethers, esters, etc. The basic character of aliphatic amines should increase with the increase of alkyl substitution. But it does not occur in a regular manner as a secondary aliphatic amine is unexpectedly more basic than a tertiary amine in aqueous solutions. Aromatic amines are weaker bases than ammonia and aliphatic amines. Electron releasing groups such as –CH₃, –OCH₃, –NH₂, etc., increase the basicity while electron-withdrawing substituents such as –NO₂, –CN, halogens etc., decrease the basicity of amines. The effect of these substitute is more at p⁻ than at m⁻ position.\n(a) Arrange the following in the increasing order of their basic character. Give reason :",
+      "body_assets": [
+        "assets/P02-Q030_aromatic_group.svg"
+      ],
+      "body_text": "(b) Why pK_b of aniline is more than that of methylamine ?\n(c) (i) Arrange the following in the increasing order of their basic character in an aqueous solution :\n(CH₃)₃N, (CH₃)₂NH, NH₃, CH₃NH₂\nOR\n(c) (ii) Why ammonolysis of alkyl halides is not a good method to prepare pure amines ?",
+      "subquestion_labels": "(a);(b);(c)(i); OR (c)(ii)",
+      "marks_source": "PDF p41: a 2; b 1; PDF p43: c(i) 1; OR c(ii) 1",
+      "marks_placements": [
+        {
+          "part": "a",
+          "value": "2"
+        },
+        {
+          "part": "b",
+          "value": "1"
+        },
+        {
+          "part": "c(i)",
+          "value": "1"
+        },
+        {
+          "part": "c(ii)",
+          "value": "1"
+        }
+      ],
+      "extra_evidence": [
+        "assets/P02-Q030_aromatic_group_render.png",
+        "assets/fallbacks/P02-Q030_aromatic_group_source.png",
+        "assets/source_evidence/P02-Q030_case_close.png"
+      ],
+      "review_notes": "Entire passage compared with full page and magnified source. K/pK subscript b encoded explicitly. Source grammatical form these substitute and elevated short strokes after p/m preserved without correction. Q30(a) three aromatic structures copied exactly: NH2 benzene; para NH2/NO2; para NO2/CH3 (not silently repaired to an amine). Every double bond/attachment/label checked in rendered SVG against opened source crop. Full a prompt occurs before figure; b after figure, c continues p43 with original order of all four formulas, both alternatives and printed one-mark placements. No ordering answer, base correction or scientific explanation invented."
+    }
+  ]
+}

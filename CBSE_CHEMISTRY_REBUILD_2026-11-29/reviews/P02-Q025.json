@@ -1,0 +1,32 @@
+{
+  "record_id": "P02-Q025",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper02_questions_021-030",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original PDF English pages 35, 37, 39, 41 and 43, including both complete case passages, all continuation subparts/OR alternatives and printed marks. Three SVG figure groups rendered and visually compared against original source crops, which were separately opened. Q30 passage additionally inspected in enlarged source crop. No answer or chemical repair inferred.",
+  "notes": "Full prompt, hybridization spelling, Co hexammine superscript 3plus and neutral nickel carbonyl compared. Whole atomic-number data bracket including lowercase no. and colon retained. Fractional marks copied without rounding. No geometries or magnetic conclusions added.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "2910281005091db594d5b76238c8cf7ae285166589161e7fed4b59c38eecfe17",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P02_021-030.json",
+      "sha256": "d9e346b94160490bd6ddcd61b5c9b0beab5462187ac4ff30e1c96d8b64465dff"
+    },
+    {
+      "path": "assets/source_evidence/page_037.png",
+      "sha256": "8840a11507c4fa1a6c18e4827ab215aa13720cd63a34d83ded828bf516592558"
+    }
+  ],
+  "batch_source": "extraction/batch_P02_021-030.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

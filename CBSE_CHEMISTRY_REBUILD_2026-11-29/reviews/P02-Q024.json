@@ -1,0 +1,32 @@
+{
+  "record_id": "P02-Q024",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper02_questions_021-030",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original PDF English pages 35, 37, 39, 41 and 43, including both complete case passages, all continuation subparts/OR alternatives and printed marks. Three SVG figure groups rendered and visually compared against original source crops, which were separately opened. Q30 passage additionally inspected in enlarged source crop. No answer or chemical repair inferred.",
+  "notes": "Every reactant, charge, coefficient absence and arrow checked. Source has MnO4 minus, oxalate 2minus, Hplus; KMnO4 with Heat above and 513 K below arrow; dichromate 2minus/H2S/Hplus. Above/below placement stored explicitly and is required for export. No products or balancing coefficients inferred. Editable inline equations, not screenshot substitutes.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "b8359774c41b37292ae05e80740472b7ca67c2822dc04ccb17e29f07c6f83db2",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P02_021-030.json",
+      "sha256": "d9e346b94160490bd6ddcd61b5c9b0beab5462187ac4ff30e1c96d8b64465dff"
+    },
+    {
+      "path": "assets/source_evidence/page_037.png",
+      "sha256": "8840a11507c4fa1a6c18e4827ab215aa13720cd63a34d83ded828bf516592558"
+    }
+  ],
+  "batch_source": "extraction/batch_P02_021-030.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

@@ -1,0 +1,36 @@
+{
+  "record_id": "P02-Q029",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper02_questions_021-030",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original PDF English pages 35, 37, 39, 41 and 43, including both complete case passages, all continuation subparts/OR alternatives and printed marks. Three SVG figure groups rendered and visually compared against original source crops, which were separately opened. Q30 passage additionally inspected in enlarged source crop. No answer or chemical repair inferred.",
+  "notes": "Entire source case passage compared sentence by sentence, including two eggs, removal using dilute hydrochloric acid, swells-up hyphen and definition/condition of reverse osmosis. All p41 subparts and OR apply only to b, not the entire parent. Preserve RBC’s apostrophe, 0.5%, both 1 M concentrations and source period after solution in b(ii), not a substituted question mark. All four mark placements retained. Section D heading stored before Q29.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "7edd13c2876ae89979f45506a6fd4c3f67dae4bfc7794aee18ec4e071db32fa1",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P02_021-030.json",
+      "sha256": "d9e346b94160490bd6ddcd61b5c9b0beab5462187ac4ff30e1c96d8b64465dff"
+    },
+    {
+      "path": "assets/source_evidence/page_039.png",
+      "sha256": "592e7a5e7f99543fb24de07e26107fce309b3fde445438c3addee30a7d0331c9"
+    },
+    {
+      "path": "assets/source_evidence/page_041.png",
+      "sha256": "9e3e7ac72faedf05296c1be48b51d856bd1f00d045561b0647c81def28cf9655"
+    }
+  ],
+  "batch_source": "extraction/batch_P02_021-030.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

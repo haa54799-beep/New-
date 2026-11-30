@@ -241,16 +241,46 @@ P02-Q019,P02,35,B,19,(a);(b),"Examine the following observations :
 P02-Q020,P02,35,B,20,(a);(b),"Name the following coordination compounds according to IUPAC norms :
 (a) [Co(NH₃)₄(H₂O)Cl]Cl₂
 (b) [CrCl₂ (en)₂] Cl",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_011-020,f5c79d52b196cb05f69bb4b5dfeb6fdfeac85c1d,2,PDF p35: printed 2 × 1
-P02-Q021,P02,35,B,21,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
-P02-Q022,P02,37,C,22,,,OCR + source-image label confirmation,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P02-Q023,P02,37,C,23,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P02-Q024,P02,37,C,24,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P02-Q025,P02,37,C,25,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P02-Q026,P02,37,C,26,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P02-Q027,P02,39,C,27,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P02-Q028,P02,39,C,28,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P02-Q029,P02,39,D,29,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,4,paper section declaration; confirm during question review
-P02-Q030,P02,41,D,30,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,4,paper section declaration; confirm during question review
+P02-Q021,P02,35,B,21,(a);(b),"(a) In the following pair of halogen compounds, which compound undergoes S_N1 reaction faster and why ?
+(b) Arrange the following compounds in increasing order of their reactivity towards S_N2 displacement :
+2–Bromo–2–methylbutane, 1–Bromopentane, 2–Bromopentane.",raw OCR draft + manual source-image transcription and complete visual comparison,assets/P02-Q021_halogen_pair.svg,source_checked,verified,,,checkpoint_paper02_questions_021-030,141da7c42e59b9753d09fbfe236feed771a8365f,2,PDF p35: a 1; b 1
+P02-Q022,P02,37,C,22,,At 25 °C the saturated vapour pressure of water is 24 mm Hg. Find the saturated vapour pressure of a 5% aqueous solution of urea at the same temperature. (Molar mass of urea = 60 g mol⁻¹),raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_021-030,141da7c42e59b9753d09fbfe236feed771a8365f,3,PDF p37: printed 3
+P02-Q023,P02,37,C,23,,"The electrical resistance of a column of 0.05 M NaOH solution of area 0.8 cm² and length 40 cm is 5 × 10³ ohm. Calculate its resistivity, conductivity and molar conductivity.",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_021-030,141da7c42e59b9753d09fbfe236feed771a8365f,3,PDF p37: printed 3
+P02-Q024,P02,37,C,24,(a);(b);(c),"Complete and balance the following chemical equations :
+(a) MnO₄⁻ + C₂O₄²⁻ + H⁺ ⟶
+(b) KMnO₄ \xrightarrow[513 K]{Heat}
+(c) Cr₂O₇²⁻ + H₂S + H⁺ ⟶",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_021-030,141da7c42e59b9753d09fbfe236feed771a8365f,3,PDF p37: printed 3 × 1
+P02-Q025,P02,37,C,25,(a);(b),"Using valence bond theory, explain the hybridization and magnetic character of the following :
+(a) [Co(NH₃)₆]³⁺
+(b) [Ni(CO)₄]
+[At. no. : Co = 27, Ni = 28]",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_021-030,141da7c42e59b9753d09fbfe236feed771a8365f,3,PDF p37: printed 2 × 1½ = 3
+P02-Q026,P02,37,C,26,(a)(i);(a)(ii);(b),"(a) Define the following :
+(i) Enantiomers
+(ii) Racemic mixture
+(b) Why is chlorobenzene resistant to nucleophilic substitution reaction ?",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_021-030,141da7c42e59b9753d09fbfe236feed771a8365f,3,PDF p37: printed 2 + 1 = 3
+P02-Q027,P02,39,C,27,(A)(a);(A)(b);(A)(c); OR (B)(a);(B)(b),"(A) Explain the following reactions and write chemical equation involved :
+(a) Wolff-Kishner reduction
+(b) Etard reaction
+(c) Cannizzaro reaction
+OR
+(B) Write the structures of A, B and C in the following sequence of reactions :",raw OCR draft + manual source-image transcription and complete visual comparison,assets/P02-Q027_sequences.svg,source_checked,verified,,,checkpoint_paper02_questions_021-030,141da7c42e59b9753d09fbfe236feed771a8365f,3,PDF p39: A 3 × 1 = 3; OR B 2 × 1½ = 3
+P02-Q028,P02,39,C,28,(a);(b);(c),"Define the following terms :
+(a) Glycosidic linkage
+(b) Invert sugar
+(c) Oligosaccharides",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_021-030,141da7c42e59b9753d09fbfe236feed771a8365f,3,PDF p39: printed 3 × 1 = 3
+P02-Q029,P02,39;41,D,29,(a);(b)(i); OR (b)(ii);(c),"The spontaneous flow of the solvent through a semipermeable membrane from a pure solvent to a solution or from a dilute solution to a concentrated solution is called osmosis. The phenomenon of osmosis can be demonstrated by taking two eggs of the same size. In an egg, the membrane below the shell and around the egg material is semipermeable. The outer hard shell can be removed by putting the egg in dilute hydrochloric acid. After removing the hard shell, one egg is placed in distilled water and the other in a saturated salt solution. After some time, the egg placed in distilled water swells-up while the egg placed in salt solution shrinks. The external pressure applied to stop the osmosis is termed as osmotic pressure (a colligative property). Reverse osmosis takes place when the applied external pressure becomes larger than the osmotic pressure.
+(a) Define reverse osmosis. Name one SPM which can be used in the process of reverse osmosis.
+(b) (i) What do you expect to happen when red blood corpuscles (RBC’s) are placed in 0.5% NaCl solution ?
+OR
+(b) (ii) Which one of the following will have higher osmotic pressure in 1 M KCl or 1 M urea solution. Justify your answer.
+(c) Why osmotic pressure is a colligative property ?",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_021-030,141da7c42e59b9753d09fbfe236feed771a8365f,4,PDF p41: a 2; b(i) 1; OR b(ii) 1; c 1
+P02-Q030,P02,41;43,D,30,(a);(b);(c)(i); OR (c)(ii),"Amines have a lone pair of electrons on nitrogen atom due to which they behave as Lewis base. Greater the value of K_b or smaller the value of pK_b, stronger is the base. Amines are more basic than alcohols, ethers, esters, etc. The basic character of aliphatic amines should increase with the increase of alkyl substitution. But it does not occur in a regular manner as a secondary aliphatic amine is unexpectedly more basic than a tertiary amine in aqueous solutions. Aromatic amines are weaker bases than ammonia and aliphatic amines. Electron releasing groups such as –CH₃, –OCH₃, –NH₂, etc., increase the basicity while electron-withdrawing substituents such as –NO₂, –CN, halogens etc., decrease the basicity of amines. The effect of these substitute is more at p⁻ than at m⁻ position.
+(a) Arrange the following in the increasing order of their basic character. Give reason :
+(b) Why pK_b of aniline is more than that of methylamine ?
+(c) (i) Arrange the following in the increasing order of their basic character in an aqueous solution :
+(CH₃)₃N, (CH₃)₂NH, NH₃, CH₃NH₂
+OR
+(c) (ii) Why ammonolysis of alkyl halides is not a good method to prepare pure amines ?",raw OCR draft + manual source-image transcription and complete visual comparison,assets/P02-Q030_aromatic_group.svg,source_checked,verified,,,checkpoint_paper02_questions_021-030,141da7c42e59b9753d09fbfe236feed771a8365f,4,PDF p41: a 2; b 1; PDF p43: c(i) 1; OR c(ii) 1
 P02-Q031,P02,43,E,31,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review
 P02-Q032,P02,45,E,32,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review
 P02-Q033,P02,47,E,33,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review

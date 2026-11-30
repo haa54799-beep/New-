@@ -1,0 +1,52 @@
+{
+  "record_id": "P02-Q030",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper02_questions_021-030",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original PDF English pages 35, 37, 39, 41 and 43, including both complete case passages, all continuation subparts/OR alternatives and printed marks. Three SVG figure groups rendered and visually compared against original source crops, which were separately opened. Q30 passage additionally inspected in enlarged source crop. No answer or chemical repair inferred.",
+  "notes": "Entire passage compared with full page and magnified source. K/pK subscript b encoded explicitly. Source grammatical form these substitute and elevated short strokes after p/m preserved without correction. Q30(a) three aromatic structures copied exactly: NH2 benzene; para NH2/NO2; para NO2/CH3 (not silently repaired to an amine). Every double bond/attachment/label checked in rendered SVG against opened source crop. Full a prompt occurs before figure; b after figure, c continues p43 with original order of all four formulas, both alternatives and printed one-mark placements. No ordering answer, base correction or scientific explanation invented.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "c77812a4bb96b576bff778735e7d3d000897155bb87412a1d4061856ffd47e94",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P02_021-030.json",
+      "sha256": "d9e346b94160490bd6ddcd61b5c9b0beab5462187ac4ff30e1c96d8b64465dff"
+    },
+    {
+      "path": "assets/source_evidence/page_041.png",
+      "sha256": "9e3e7ac72faedf05296c1be48b51d856bd1f00d045561b0647c81def28cf9655"
+    },
+    {
+      "path": "assets/source_evidence/page_043.png",
+      "sha256": "430f97ef253fc900042d68a378e689f592a489575245b5e685397f307b9b0c05"
+    },
+    {
+      "path": "assets/P02-Q030_aromatic_group.svg",
+      "sha256": "27ad34aa8e92b3ceac299864fc97c7d1eb1c60788b276ec6b4644e296f4cb6cf"
+    },
+    {
+      "path": "assets/P02-Q030_aromatic_group_render.png",
+      "sha256": "d771b4830e5f5f482fcefdce22f5a05fa2db82ef10f69e9abd75b6ce23973a6a"
+    },
+    {
+      "path": "assets/fallbacks/P02-Q030_aromatic_group_source.png",
+      "sha256": "3f629127b04c167f2189046bb1e47b4fdda15bcd465b669e9b255268933d8380"
+    },
+    {
+      "path": "assets/source_evidence/P02-Q030_case_close.png",
+      "sha256": "4a5d54adefee2b8dc359bed3607470b8b4da8489724ff0c382255e5d206282eb"
+    }
+  ],
+  "batch_source": "extraction/batch_P02_021-030.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

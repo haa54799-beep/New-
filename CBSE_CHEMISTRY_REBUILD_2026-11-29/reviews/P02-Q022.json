@@ -1,0 +1,32 @@
+{
+  "record_id": "P02-Q022",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper02_questions_021-030",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original PDF English pages 35, 37, 39, 41 and 43, including both complete case passages, all continuation subparts/OR alternatives and printed marks. Three SVG figure groups rendered and visually compared against original source crops, which were separately opened. Q30 passage additionally inspected in enlarged source crop. No answer or chemical repair inferred.",
+  "notes": "Complete three-line problem and parenthetical molar mass compared: 25 degrees C, 24 mm Hg, 5%, 60 g mol inverse. No density, water molar mass, percentage basis or solution added. Section C heading preserved before this question.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "c6059c79fa80342f380615d4aceb222846e502d704d6c331af482f941e0294a8",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P02_021-030.json",
+      "sha256": "d9e346b94160490bd6ddcd61b5c9b0beab5462187ac4ff30e1c96d8b64465dff"
+    },
+    {
+      "path": "assets/source_evidence/page_037.png",
+      "sha256": "8840a11507c4fa1a6c18e4827ab215aa13720cd63a34d83ded828bf516592558"
+    }
+  ],
+  "batch_source": "extraction/batch_P02_021-030.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

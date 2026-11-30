@@ -1,0 +1,44 @@
+{
+  "record_id": "P02-Q021",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper02_questions_021-030",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original PDF English pages 35, 37, 39, 41 and 43, including both complete case passages, all continuation subparts/OR alternatives and printed marks. Three SVG figure groups rendered and visually compared against original source crops, which were separately opened. Q30 passage additionally inspected in enlarged source crop. No answer or chemical repair inferred.",
+  "notes": "Both full subparts, halogen pair and three compound names compared. Source skeletal left center bears Cl and three terminal carbon bonds; right is five-carbon zigzag with central Cl. All connections and labels checked in source crop against rendered SVG. No name/carbocation inserted into source text. Figure placed between a and b, not after the compound list. S with subscript N followed by baseline numeral retained as explicit markup. Both printed marks are 1.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "134605d84de20661001fe7e5ff561dfc3d3a74819b814d1032ea7ac14a4fb9fe",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P02_021-030.json",
+      "sha256": "d9e346b94160490bd6ddcd61b5c9b0beab5462187ac4ff30e1c96d8b64465dff"
+    },
+    {
+      "path": "assets/source_evidence/page_035.png",
+      "sha256": "ff5e21ec31620a8ae8a24ab80580f5f503daa51f7c2581c04e98795cec195330"
+    },
+    {
+      "path": "assets/P02-Q021_halogen_pair.svg",
+      "sha256": "50e542dd9837f44d7cdf13c091140b31450a8004aa43ec2a58ed653c2cfab0e2"
+    },
+    {
+      "path": "assets/P02-Q021_halogen_pair_render.png",
+      "sha256": "85dc3d172f27b6dc3201f68948de04a77defd5313395e28bab0ae99428256084"
+    },
+    {
+      "path": "assets/fallbacks/P02-Q021_halogen_pair_source.png",
+      "sha256": "591ee9cbbb58e3edd55988036b860aadb1b0e3770721e53b1fcb32d5ba598c44"
+    }
+  ],
+  "batch_source": "extraction/batch_P02_021-030.json",
+  "final_export_visual_check": "pending; no final export yet"
+}
