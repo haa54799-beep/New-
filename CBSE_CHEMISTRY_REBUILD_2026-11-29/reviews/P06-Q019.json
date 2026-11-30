@@ -1,0 +1,32 @@
+{
+  "record_id": "P06-Q019",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper06_questions_011-020",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original English PDF126/128/130: ten full parents, complete shared assertion/reason paragraph/codes including emphasized not, all chemical notation and marks, Q19 both alternatives. Q11 D vector preview opened/compared. Source Q13 reason says intermolecular and is deliberately not changed to intramolecular.",
+  "notes": "Entire source question, all statements/parts/OR alternatives if present, every option/formula/charge and printed marks compared directly to original source page image. Source false statements retained without repair; no answer supplied.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "be73a3b2f08a78aad90050c5488c8ba5065df331b5197121f62188ae988ad6db",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P06_011-020.json",
+      "sha256": "89f846346a219f554f2abbb3d9df15d1ade16c5cbdcbe16cd26e75cbb32e1209"
+    },
+    {
+      "path": "assets/source_evidence/page_130.png",
+      "sha256": "1e4a98374468a6b35eea0d534388a9283b75700d5b7fa46b423d03afb25aee4a"
+    }
+  ],
+  "batch_source": "extraction/batch_P06_011-020.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

@@ -1,0 +1,44 @@
+{
+  "record_id": "P06-Q011",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper06_questions_011-020",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original English PDF126/128/130: ten full parents, complete shared assertion/reason paragraph/codes including emphasized not, all chemical notation and marks, Q19 both alternatives. Q11 D vector preview opened/compared. Source Q13 reason says intermolecular and is deliberately not changed to intramolecular.",
+  "notes": "Full prompt/all options checked. D structure rendered/opened as original vector and compared: benzene–NH–CH3, ring double bonds and single bonds. Empty D textual string intentionally represents graphic-only option; render at D, not as stem figure.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "c3c6f79c769f6bca805002210ea4301541e46434144ef333b0ec52a6ef3e48d9",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P06_011-020.json",
+      "sha256": "89f846346a219f554f2abbb3d9df15d1ade16c5cbdcbe16cd26e75cbb32e1209"
+    },
+    {
+      "path": "assets/source_evidence/page_126.png",
+      "sha256": "236c6130c5dfcb8e9e1121c5a7c2bf89dd421e6022f380d6f1259654b7a79923"
+    },
+    {
+      "path": "assets/P06-Q011_D.svg",
+      "sha256": "4de0b17d9b317b5668f216be1539d4387a735c3cc4f0ab53d4eb7f7872761844"
+    },
+    {
+      "path": "assets/P06-Q011_D_render.png",
+      "sha256": "a8c715cd138ab93503a7780882dca137315687f180d87d4be776fc34e2fb0011"
+    },
+    {
+      "path": "assets/fallbacks/P06-Q011_D_source.png",
+      "sha256": "09571540aeb661c67dda243e300673e1dd35334ae473532fa7eaafa1fd854a70"
+    }
+  ],
+  "batch_source": "extraction/batch_P06_011-020.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

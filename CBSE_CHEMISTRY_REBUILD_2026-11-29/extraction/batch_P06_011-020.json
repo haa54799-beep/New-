@@ -1,0 +1,224 @@
+{
+  "checkpoint": "checkpoint_paper06_questions_011-020",
+  "review_basis": "Complete direct visual comparison with original English PDF126/128/130: ten full parents, complete shared assertion/reason paragraph/codes including emphasized not, all chemical notation and marks, Q19 both alternatives. Q11 D vector preview opened/compared. Source Q13 reason says intermolecular and is deliberately not changed to intramolecular.",
+  "extraction_method": "manual source-image transcription; original-vector structural option",
+  "default_marks_source": "PDF120 Section A descriptor:Q1–16 one mark each",
+  "section_headers": [
+    {
+      "before_record": "P06-Q017",
+      "heading": "SECTION B",
+      "source_page": 128
+    }
+  ],
+  "shared_instructions": [
+    {
+      "id": "P06-AR13-16",
+      "before_record": "P06-Q013",
+      "applies_to": [
+        "P06-Q013",
+        "P06-Q014",
+        "P06-Q015",
+        "P06-Q016"
+      ],
+      "source_page": 128,
+      "text": "For Questions number 13 to 16, two statements are given — one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (A), (B), (C) and (D) as given below.",
+      "style": "bold_italic",
+      "codes": [
+        [
+          "A",
+          "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A)."
+        ],
+        [
+          "B",
+          "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A)."
+        ],
+        [
+          "C",
+          "Assertion (A) is true, but Reason (R) is false."
+        ],
+        [
+          "D",
+          "Assertion (A) is false, but Reason (R) is true."
+        ]
+      ],
+      "code_emphasis": [
+        {
+          "code": "B",
+          "text": "not",
+          "style": "bold_italic"
+        }
+      ]
+    }
+  ],
+  "notation_policy": "Unicode indices/charges. Choice asset D replaces its intentionally empty text only. Source complex name capitalization/spacing retained.",
+  "records": [
+    {
+      "record_id": "P06-Q011",
+      "source_pages": [
+        126
+      ],
+      "stem": "An amine ‘X’ reacts with Hinsberg reagent and the product obtained is soluble in alkali. The amine ‘X’ is :",
+      "review_notes": "Full prompt/all options checked. D structure rendered/opened as original vector and compared: benzene–NH–CH3, ring double bonds and single bonds. Empty D textual string intentionally represents graphic-only option; render at D, not as stem figure.",
+      "body_assets": [
+        "assets/P06-Q011_D.svg"
+      ],
+      "choice_assets": {
+        "D": "assets/P06-Q011_D.svg"
+      },
+      "extra_evidence": [
+        "assets/P06-Q011_D_render.png",
+        "assets/fallbacks/P06-Q011_D_source.png"
+      ],
+      "choices": [
+        [
+          "A",
+          "CH₃ – NH₂"
+        ],
+        [
+          "B",
+          "(CH₃)₂NH"
+        ],
+        [
+          "C",
+          "(CH₃)₃N"
+        ],
+        [
+          "D",
+          ""
+        ]
+      ]
+    },
+    {
+      "record_id": "P06-Q012",
+      "source_pages": [
+        126
+      ],
+      "stem": "α-helix structure refers to :",
+      "review_notes": "Entire source question, all statements/parts/OR alternatives if present, every option/formula/charge and printed marks compared directly to original source page image. Source false statements retained without repair; no answer supplied.",
+      "choices": [
+        [
+          "A",
+          "primary structure of protein"
+        ],
+        [
+          "B",
+          "secondary structure of protein"
+        ],
+        [
+          "C",
+          "tertiary structure of protein"
+        ],
+        [
+          "D",
+          "quaternary structure of protein"
+        ]
+      ]
+    },
+    {
+      "record_id": "P06-Q013",
+      "source_pages": [
+        128
+      ],
+      "stem": "Assertion (A) : A mixture of o-nitrophenol and p-nitrophenol can be separated by steam distillation.",
+      "review_notes": "Entire source question, all statements/parts/OR alternatives if present, every option/formula/charge and printed marks compared directly to original source page image. Source false statements retained without repair; no answer supplied.",
+      "body_text": "Reason (R) : o-nitrophenol is steam volatile due to intermolecular hydrogen bonding.",
+      "shared_instruction_id": "P06-AR13-16"
+    },
+    {
+      "record_id": "P06-Q014",
+      "source_pages": [
+        128
+      ],
+      "stem": "Assertion (A) : Cooking time is reduced in pressure cooker.",
+      "review_notes": "Entire source question, all statements/parts/OR alternatives if present, every option/formula/charge and printed marks compared directly to original source page image. Source false statements retained without repair; no answer supplied.",
+      "body_text": "Reason (R) : Boiling point of water inside the pressure cooker is elevated.",
+      "shared_instruction_id": "P06-AR13-16"
+    },
+    {
+      "record_id": "P06-Q015",
+      "source_pages": [
+        128
+      ],
+      "stem": "Assertion (A) : Actinoids show irregularities in their electronic configurations.",
+      "review_notes": "Entire source question, all statements/parts/OR alternatives if present, every option/formula/charge and printed marks compared directly to original source page image. Source false statements retained without repair; no answer supplied.",
+      "body_text": "Reason (R) : Actinoids are radioactive in nature.",
+      "shared_instruction_id": "P06-AR13-16"
+    },
+    {
+      "record_id": "P06-Q016",
+      "source_pages": [
+        128
+      ],
+      "stem": "Assertion (A) : Vitamin K can be stored in our body.",
+      "review_notes": "Entire source question, all statements/parts/OR alternatives if present, every option/formula/charge and printed marks compared directly to original source page image. Source false statements retained without repair; no answer supplied.",
+      "body_text": "Reason (R) : Vitamin K is a water soluble vitamin.",
+      "shared_instruction_id": "P06-AR13-16"
+    },
+    {
+      "record_id": "P06-Q017",
+      "source_pages": [
+        128
+      ],
+      "stem": "What is meant by positive deviation from Raoult’s law ? Give an example. What type of azeotrope is formed by positive deviation ?",
+      "review_notes": "Entire source question, all statements/parts/OR alternatives if present, every option/formula/charge and printed marks compared directly to original source page image. Source false statements retained without repair; no answer supplied.",
+      "marks_source": "PDF128:printed2",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "record_id": "P06-Q018",
+      "source_pages": [
+        128
+      ],
+      "stem": "State a condition under which a bimolecular reaction is kinetically first order reaction. Give an example. For which type of reactions, do order and molecularity have the same value ?",
+      "review_notes": "Entire source question, all statements/parts/OR alternatives if present, every option/formula/charge and printed marks compared directly to original source page image. Source false statements retained without repair; no answer supplied.",
+      "marks_source": "PDF128:printed2",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "record_id": "P06-Q019",
+      "source_pages": [
+        130
+      ],
+      "stem": "(a) Write the IUPAC name of the complex [Pt(en)₂Cl₂]²⁺. Draw the structure of geometrical isomer of this complex which is optically inactive.",
+      "review_notes": "Entire source question, all statements/parts/OR alternatives if present, every option/formula/charge and printed marks compared directly to original source page image. Source false statements retained without repair; no answer supplied.",
+      "body_text": "OR\n(b) (i) Write the formula of the following coordination compound :\nPentaamminecarbonatocobalt(III)chloride\n(ii) Write the IUPAC name of the linkage isomer of the complex [Co(NH₃)₅(NO₂)]Cl₂.",
+      "subquestion_labels": "(a); OR (b)(i–ii)",
+      "marks_source": "PDF130:a2; OR b1+1=2",
+      "marks_placements": [
+        {
+          "part": "a",
+          "value": "2"
+        },
+        {
+          "part": "b",
+          "value": "1+1=2"
+        }
+      ]
+    },
+    {
+      "record_id": "P06-Q020",
+      "source_pages": [
+        130
+      ],
+      "stem": "Why are haloarenes less reactive towards nucleophilic substitution reaction ? How does the presence of nitro (–NO₂) group at ortho- and para-positions in haloarenes increase the reactivity towards nucleophilic substitution reaction ?",
+      "review_notes": "Entire source question, all statements/parts/OR alternatives if present, every option/formula/charge and printed marks compared directly to original source page image. Source false statements retained without repair; no answer supplied.",
+      "marks_source": "PDF130:printed2",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "2"
+        }
+      ]
+    }
+  ]
+}

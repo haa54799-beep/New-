@@ -4405,5 +4405,183 @@
     ],
     "review_notes": "Complete stem/all options directly compared with original source page image; all charges/indices, negatives, capitalization, scientific notation and punctuation retained. No answer or source correction.",
     "ledger_text_sha256": "f6ea7226ca80bb4be5e77c442dccdda3e973e908021f95d84d8c5af03af4eeae"
+  },
+  {
+    "record_id": "P06-Q011",
+    "source_pages": [
+      126
+    ],
+    "stem": "An amine ‘X’ reacts with Hinsberg reagent and the product obtained is soluble in alkali. The amine ‘X’ is :",
+    "review_notes": "Full prompt/all options checked. D structure rendered/opened as original vector and compared: benzene–NH–CH3, ring double bonds and single bonds. Empty D textual string intentionally represents graphic-only option; render at D, not as stem figure.",
+    "body_assets": [
+      "assets/P06-Q011_D.svg"
+    ],
+    "choice_assets": {
+      "D": "assets/P06-Q011_D.svg"
+    },
+    "extra_evidence": [
+      "assets/P06-Q011_D_render.png",
+      "assets/fallbacks/P06-Q011_D_source.png"
+    ],
+    "choices": [
+      [
+        "A",
+        "CH₃ – NH₂"
+      ],
+      [
+        "B",
+        "(CH₃)₂NH"
+      ],
+      [
+        "C",
+        "(CH₃)₃N"
+      ],
+      [
+        "D",
+        ""
+      ]
+    ],
+    "ledger_text_sha256": "c3c6f79c769f6bca805002210ea4301541e46434144ef333b0ec52a6ef3e48d9"
+  },
+  {
+    "record_id": "P06-Q012",
+    "source_pages": [
+      126
+    ],
+    "stem": "α-helix structure refers to :",
+    "review_notes": "Entire source question, all statements/parts/OR alternatives if present, every option/formula/charge and printed marks compared directly to original source page image. Source false statements retained without repair; no answer supplied.",
+    "choices": [
+      [
+        "A",
+        "primary structure of protein"
+      ],
+      [
+        "B",
+        "secondary structure of protein"
+      ],
+      [
+        "C",
+        "tertiary structure of protein"
+      ],
+      [
+        "D",
+        "quaternary structure of protein"
+      ]
+    ],
+    "ledger_text_sha256": "cfff28a46c0185e578f83f484f76a57b6c5116a90f97486dcaba6e52257e89e2"
+  },
+  {
+    "record_id": "P06-Q013",
+    "source_pages": [
+      128
+    ],
+    "stem": "Assertion (A) : A mixture of o-nitrophenol and p-nitrophenol can be separated by steam distillation.",
+    "review_notes": "Entire source question, all statements/parts/OR alternatives if present, every option/formula/charge and printed marks compared directly to original source page image. Source false statements retained without repair; no answer supplied.",
+    "body_text": "Reason (R) : o-nitrophenol is steam volatile due to intermolecular hydrogen bonding.",
+    "shared_instruction_id": "P06-AR13-16",
+    "ledger_text_sha256": "b58616d8f90b197f55b931f0f91f8758df5d0a8e724d9d923934408ba2d8c055"
+  },
+  {
+    "record_id": "P06-Q014",
+    "source_pages": [
+      128
+    ],
+    "stem": "Assertion (A) : Cooking time is reduced in pressure cooker.",
+    "review_notes": "Entire source question, all statements/parts/OR alternatives if present, every option/formula/charge and printed marks compared directly to original source page image. Source false statements retained without repair; no answer supplied.",
+    "body_text": "Reason (R) : Boiling point of water inside the pressure cooker is elevated.",
+    "shared_instruction_id": "P06-AR13-16",
+    "ledger_text_sha256": "774652b04094bc52ac148de8595d975ccdd76dc987fc7220c0b5f0d890c0423c"
+  },
+  {
+    "record_id": "P06-Q015",
+    "source_pages": [
+      128
+    ],
+    "stem": "Assertion (A) : Actinoids show irregularities in their electronic configurations.",
+    "review_notes": "Entire source question, all statements/parts/OR alternatives if present, every option/formula/charge and printed marks compared directly to original source page image. Source false statements retained without repair; no answer supplied.",
+    "body_text": "Reason (R) : Actinoids are radioactive in nature.",
+    "shared_instruction_id": "P06-AR13-16",
+    "ledger_text_sha256": "382f684c0a2e56b4b0947e084b5dfe4389fb9c4cc7f79cc1cc89f42fa3a455dd"
+  },
+  {
+    "record_id": "P06-Q016",
+    "source_pages": [
+      128
+    ],
+    "stem": "Assertion (A) : Vitamin K can be stored in our body.",
+    "review_notes": "Entire source question, all statements/parts/OR alternatives if present, every option/formula/charge and printed marks compared directly to original source page image. Source false statements retained without repair; no answer supplied.",
+    "body_text": "Reason (R) : Vitamin K is a water soluble vitamin.",
+    "shared_instruction_id": "P06-AR13-16",
+    "ledger_text_sha256": "50862671360bd13c0fb463067e7f3bdb6c67aec89bda29615291a41cb88fb11a"
+  },
+  {
+    "record_id": "P06-Q017",
+    "source_pages": [
+      128
+    ],
+    "stem": "What is meant by positive deviation from Raoult’s law ? Give an example. What type of azeotrope is formed by positive deviation ?",
+    "review_notes": "Entire source question, all statements/parts/OR alternatives if present, every option/formula/charge and printed marks compared directly to original source page image. Source false statements retained without repair; no answer supplied.",
+    "marks_source": "PDF128:printed2",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "2"
+      }
+    ],
+    "ledger_text_sha256": "1ff4fa39ba4ebedeeda13b2ea3501fb10595855c8460356f9cfd304cc11a449e"
+  },
+  {
+    "record_id": "P06-Q018",
+    "source_pages": [
+      128
+    ],
+    "stem": "State a condition under which a bimolecular reaction is kinetically first order reaction. Give an example. For which type of reactions, do order and molecularity have the same value ?",
+    "review_notes": "Entire source question, all statements/parts/OR alternatives if present, every option/formula/charge and printed marks compared directly to original source page image. Source false statements retained without repair; no answer supplied.",
+    "marks_source": "PDF128:printed2",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "2"
+      }
+    ],
+    "ledger_text_sha256": "3056b47015c1141e1ef806ab588744634b4728b186323e07da63d4a29c1b746e"
+  },
+  {
+    "record_id": "P06-Q019",
+    "source_pages": [
+      130
+    ],
+    "stem": "(a) Write the IUPAC name of the complex [Pt(en)₂Cl₂]²⁺. Draw the structure of geometrical isomer of this complex which is optically inactive.",
+    "review_notes": "Entire source question, all statements/parts/OR alternatives if present, every option/formula/charge and printed marks compared directly to original source page image. Source false statements retained without repair; no answer supplied.",
+    "body_text": "OR\n(b) (i) Write the formula of the following coordination compound :\nPentaamminecarbonatocobalt(III)chloride\n(ii) Write the IUPAC name of the linkage isomer of the complex [Co(NH₃)₅(NO₂)]Cl₂.",
+    "subquestion_labels": "(a); OR (b)(i–ii)",
+    "marks_source": "PDF130:a2; OR b1+1=2",
+    "marks_placements": [
+      {
+        "part": "a",
+        "value": "2"
+      },
+      {
+        "part": "b",
+        "value": "1+1=2"
+      }
+    ],
+    "ledger_text_sha256": "be73a3b2f08a78aad90050c5488c8ba5065df331b5197121f62188ae988ad6db"
+  },
+  {
+    "record_id": "P06-Q020",
+    "source_pages": [
+      130
+    ],
+    "stem": "Why are haloarenes less reactive towards nucleophilic substitution reaction ? How does the presence of nitro (–NO₂) group at ortho- and para-positions in haloarenes increase the reactivity towards nucleophilic substitution reaction ?",
+    "review_notes": "Entire source question, all statements/parts/OR alternatives if present, every option/formula/charge and printed marks compared directly to original source page image. Source false statements retained without repair; no answer supplied.",
+    "marks_source": "PDF130:printed2",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "2"
+      }
+    ],
+    "ledger_text_sha256": "23976b2e3af6601924e1cd1460eef3fa890235ed932cadcacb12b97ed0a359ec"
   }
 ]
