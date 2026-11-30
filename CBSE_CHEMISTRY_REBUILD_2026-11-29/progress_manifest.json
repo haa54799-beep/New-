@@ -48,9 +48,9 @@
     "P01-Q033"
   ],
   "last_successful_remote_checkpoint": {
-    "commit": "0a49ce890ee2e81101a315bfa7fa8d93bd346f8b",
+    "commit": "1c8fa180bf2ace0a4df3b74f3fc9da0778fdfba6",
     "remote_ref": "refs/heads/arena/c2c6fc2d-new",
     "remote_sha_verified": true,
-    "evidence_log": "logs/remote_publication_0a49ce890ee2.json"
+    "evidence_log": "logs/remote_publication_1c8fa180bf2a.json"
   }
 }
