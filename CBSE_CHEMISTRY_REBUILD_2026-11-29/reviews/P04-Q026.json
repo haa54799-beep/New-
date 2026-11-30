@@ -1,0 +1,32 @@
+{
+  "record_id": "P04-Q026",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper04_questions_021-030",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original English PDF82/84/86/88/90, all ten parents and every full OR branch, both complete case passages including p90 continuation, source-specific case instructions, data and printed marks. Q23 table fallback opened and every cell checked. No new standalone figure in this batch.",
+  "notes": "Complete source wording/numbering, all parts and OR alternatives if present, every formula/index/charge/decimal, and printed marks compared directly to original source page images; no answer or source repair supplied.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "2cad4afe68a3cfd6006b7f6e8756a0f8469dc87f94fe10d89eb0fc16b38fbe97",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P04_021-030.json",
+      "sha256": "bc4c087eb5fb5d0ff493c021d029c9987471f007a38612f29ba21976543c722d"
+    },
+    {
+      "path": "assets/source_evidence/page_086.png",
+      "sha256": "15381acc233a36b71f84924e2c7d186a8b925b1604ab429e59b404c90a1ede11"
+    }
+  ],
+  "batch_source": "extraction/batch_P04_021-030.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

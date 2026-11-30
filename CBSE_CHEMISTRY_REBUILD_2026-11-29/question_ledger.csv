@@ -559,16 +559,51 @@ Based on the data given above, give plausible reason for the variation of conduc
 P04-Q019,P04,82,B,19,(a);(b),"(a) Write the rate law expression for the reaction 2HI → H₂ + I₂, if the order of the reaction is zero.
 (b) What is the effect of temperature on the rate of reaction ? Write a mathematical expression for the same.",manual source-image transcription; selectable text auxiliary; editable table reconstruction,,source_checked,verified,,,checkpoint_paper04_questions_011-020,38ff9986ed123f5135414b7bfc126b367cb00a05,2,PDF82:a1;b1
 P04-Q020,P04,82,B,20,,Explain the mechanism of acid catalysed hydration of ethene.,manual source-image transcription; selectable text auxiliary; editable table reconstruction,,source_checked,verified,,,checkpoint_paper04_questions_011-020,38ff9986ed123f5135414b7bfc126b367cb00a05,2,PDF82:printed2
-P04-Q021,P04,82,B,21,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
-P04-Q022,P04,84,C,22,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P04-Q023,P04,84,C,23,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P04-Q024,P04,86,C,24,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P04-Q025,P04,86,C,25,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P04-Q026,P04,86,C,26,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P04-Q027,P04,86,C,27,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P04-Q028,P04,86,C,28,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P04-Q029,P04,88,D,29,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,4,paper section declaration; confirm during question review
-P04-Q030,P04,88,D,30,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,4,paper section declaration; confirm during question review
+P04-Q021,P04,82,B,21,(a);(b),"(a) How can acetaldehyde be prepared from acetyl chloride ?
+(b) Propanal is more reactive than propanone towards nucleophilic addition reaction. Give reason.",manual source-image transcription and editable table preservation,,source_checked,verified,,,checkpoint_paper04_questions_021-030,0fd6cfba0c27e9457abc15f37ed8f7816ba736da,2,PDF82:a1;b1
+P04-Q022,P04,84,C,22,(a)(i–iii); OR (b)(i–iii),"(a) Shweta mixed two liquids A and B of 10 mL each. After mixing, the volume of the solution was found to be 20·2 mL.
+(i) Why was there a volume change after mixing the liquids ?
+(ii) Will there be an increase or decrease of temperature after mixing ?
+(iii) Give one example for this type of solution.
+OR
+(b) (i) How does sprinkling of salt help in clearing the snow covered roads in hilly areas ?
+(ii) What happens when red blood cells are kept in 0·5% (mass/vol) NaCl solution ? Justify your answer.
+(iii) Write an application of reverse osmosis.",manual source-image transcription and editable table preservation,,source_checked,verified,,,checkpoint_paper04_questions_021-030,0fd6cfba0c27e9457abc15f37ed8f7816ba736da,3,PDF84:each of six a/b nested subparts prints1
+P04-Q023,P04,84,C,23,,"For the reaction A + B → Products, the following initial rates were obtained at various initial concentrations of reactants :
+Sl. No.	[A]/mol L⁻¹	[B]/mol L⁻¹	Initial rate/mol L⁻¹ s⁻¹
+1	0·1	0·1	0·05
+2	0·2	0·1	0·10
+3	0·1	0·2	0·05
+Determine the order of the reaction with respect to A and B and overall order of the reaction.",manual source-image transcription and editable table preservation,assets/P04-Q023_table.json,source_checked,verified,,,checkpoint_paper04_questions_021-030,0fd6cfba0c27e9457abc15f37ed8f7816ba736da,3,PDF84: printed3
+P04-Q024,P04,86,C,24,(a)(i);(a)(ii);(b),"(a) What is meant by crystal field splitting energy ? For a d⁴ ion, write the configuration if (i) Δ_o < P, and (ii) Δ_o > P.
+(b) Explain why in tetrahedral coordination entities, low spin configurations are rarely observed.",manual source-image transcription and editable table preservation,,source_checked,verified,,,checkpoint_paper04_questions_021-030,0fd6cfba0c27e9457abc15f37ed8f7816ba736da,3,PDF86: printed3
+P04-Q025,P04,86,C,25,(a);(b);(c),"Account for the following :
+(a) The C – Cl bond length in chlorobenzene is shorter than that in methyl chloride.
+(b) Grignard reagents should be prepared under anhydrous conditions.
+(c) In case of optically active alkyl halides, S_N1 reactions are accompanied by racemisation.",manual source-image transcription and editable table preservation,,source_checked,verified,,,checkpoint_paper04_questions_021-030,0fd6cfba0c27e9457abc15f37ed8f7816ba736da,3,PDF86:a1;b1;c1
+P04-Q026,P04,86,C,26,(a);(b)(i–ii),"(a) Arrange the following compounds in the increasing order of their acidic strength :
+3,5-dinitrophenol, 4-methylphenol, phenol, 2,4,6-trinitrophenol
+(b) What happens when : (write equations)
+(i) Phenol is distilled with Zn dust ?
+(ii) Anisole is treated with HBr ?",manual source-image transcription and editable table preservation,,source_checked,verified,,,checkpoint_paper04_questions_021-030,0fd6cfba0c27e9457abc15f37ed8f7816ba736da,3,PDF86:a1;b2
+P04-Q027,P04,86,C,27,,"An organic compound ‘A’ (molecular formula C₈H₈O) gives 2,4-DNP test. It does not give Tollen’s test, but gives a yellow precipitate ‘B’ with NaOH and I₂. On drastic oxidation, it gives a carboxylic acid ‘C’ with formula C₇H₆O₂. Identify ‘A’, ‘B’, ‘C’ and write the reactions involved.",manual source-image transcription and editable table preservation,,source_checked,verified,,,checkpoint_paper04_questions_021-030,0fd6cfba0c27e9457abc15f37ed8f7816ba736da,3,PDF86: printed3
+P04-Q028,P04,86,C,28,(a);(b),"(a) Name the type of linkage responsible for the formation of proteins from α-amino acids.
+(b) Write any two differences between DNA and RNA.",manual source-image transcription and editable table preservation,,source_checked,verified,,,checkpoint_paper04_questions_021-030,0fd6cfba0c27e9457abc15f37ed8f7816ba736da,3,PDF86:a1;b2
+P04-Q029,P04,88,D,29,(a);(b)(i); OR (b)(ii);(c),"Carbohydrates are polyhydroxy aldehydes or ketones that represent enormous structural diversity in terms of the arrangement of atoms in space, resulting in hundreds of stereoisomers. Although the chemical properties of most stereoisomers may not be very different, their metabolic rate and utilization in biological systems is significantly different and known to influence the overall carbohydrate metabolism. Structural variants, which arise due to a different arrangement of atoms in three-dimensional space are known as stereoisomers. The number of stereoisomers can be theoretically estimated by using the formula 2n, where ‘n’ is the number of stereocenters or asymmetric (chiral) carbon atoms in a molecule. Out of these stereoisomers, there are some structures, which are mirror images of each other, and they are referred to as enantiomers.
+Answer the following questions :
+(a) Give chemical reactions to show the presence of an aldehydic group and straight chain in glucose.
+(b) (i) Define anomers.
+OR
+(b) (ii) Draw the structure of β-D-Glucopyranose.
+(c) Sucrose is known as invert sugar. Explain.",manual source-image transcription and editable table preservation,,source_checked,verified,,,checkpoint_paper04_questions_021-030,0fd6cfba0c27e9457abc15f37ed8f7816ba736da,4,PDF88:a2;b(i)1;OR b(ii)1;c1
+P04-Q030,P04,88;90,D,30,(a)(i–ii);(b);(c)(i); OR (c)(ii),"Werner’s coordination theory in 1893 was the first attempt to explain the bonding in coordination complexes. It must be remembered that this theory was put forward before the electron had been discovered by J.J. Thomson in 1897, and before the electronic theory of valency. Werner did not have any of the modern instrumental techniques and all his studies were made using simple experimental techniques. Werner was able to explain the nature of bonding in complexes and he concluded that in complexes, the metal shows two different sorts of valency : primary and secondary. Primary valences are normally ionisable whereas secondary valences are non ionisable.
+Answer the following questions :
+(a) One mole of CrCl₃ . 4H₂O precipitates one mole of AgCl when treated with excess of AgNO₃ solution. Write (i) the structural formula of the complex, and (ii) the secondary valency of Cr.
+(b) What is the difference between a complex and a double salt ?
+(c) (i) Arrange the following complexes in the increasing order of conductivity of their solution :
+[Cr(NH₃)₃Cl₃], [Cr(NH₃)₆]Cl₃, [Cr(NH₃)₅Cl]Cl₂
+OR
+(c) (ii) Write two differences between primary and secondary valences in coordination compounds.",manual source-image transcription and editable table preservation,,source_checked,verified,,,checkpoint_paper04_questions_021-030,0fd6cfba0c27e9457abc15f37ed8f7816ba736da,4,PDF90:a2;b1;c(i)1;OR c(ii)1
 P04-Q031,P04,90,E,31,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review
 P04-Q032,P04,92,E,32,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review
 P04-Q033,P04,94,E,33,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review

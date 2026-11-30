@@ -1,0 +1,40 @@
+{
+  "record_id": "P04-Q023",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper04_questions_021-030",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original English PDF82/84/86/88/90, all ten parents and every full OR branch, both complete case passages including p90 continuation, source-specific case instructions, data and printed marks. Q23 table fallback opened and every cell checked. No new standalone figure in this batch.",
+  "notes": "Whole stem/instruction and all four table headers/twelve body cells compared individually to opened source fallback; preserve Sl. No., inverse powers, middle dots and0·10 trailing zero. Editable table inserted once from content_blocks. No kinetic order inferred.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "558a0bd9ca1bef88db3aec9260ad69ee52ee7e7514e833634f7d4653c63e22e7",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P04_021-030.json",
+      "sha256": "bc4c087eb5fb5d0ff493c021d029c9987471f007a38612f29ba21976543c722d"
+    },
+    {
+      "path": "assets/source_evidence/page_084.png",
+      "sha256": "d9b61f36153b274dedc25279b141587cdd5456f750b3425d012c9ed316e2c7dd"
+    },
+    {
+      "path": "assets/P04-Q023_table.json",
+      "sha256": "d2634ca425291a1d1c44459ca9e67bbdf5a3a7a7bd5a77d06137a5909b3359bc"
+    },
+    {
+      "path": "assets/fallbacks/P04-Q023_table_source.png",
+      "sha256": "2b92cefddb826f0b4dd6363edebd4fc74c9bdcf839a281cfa7de672e1f547801"
+    }
+  ],
+  "batch_source": "extraction/batch_P04_021-030.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

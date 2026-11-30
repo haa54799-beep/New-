@@ -2898,5 +2898,268 @@
       }
     ],
     "ledger_text_sha256": "4416fa3bbce69e846edb67ff770899892cf451bf95e1157b9219976365a9f5e7"
+  },
+  {
+    "record_id": "P04-Q021",
+    "source_pages": [
+      82
+    ],
+    "stem": "(a) How can acetaldehyde be prepared from acetyl chloride ?",
+    "review_notes": "Complete source wording/numbering, all parts and OR alternatives if present, every formula/index/charge/decimal, and printed marks compared directly to original source page images; no answer or source repair supplied.",
+    "marks_source": "PDF82:a1;b1",
+    "marks_placements": [
+      {
+        "part": "a",
+        "value": "1"
+      },
+      {
+        "part": "b",
+        "value": "1"
+      }
+    ],
+    "body_text": "(b) Propanal is more reactive than propanone towards nucleophilic addition reaction. Give reason.",
+    "subquestion_labels": "(a);(b)",
+    "ledger_text_sha256": "03281752320c4f95abd5df3ba60de930815cee9bbb1b19b694d946a1bcfdb2d1"
+  },
+  {
+    "record_id": "P04-Q022",
+    "source_pages": [
+      84
+    ],
+    "stem": "(a) Shweta mixed two liquids A and B of 10 mL each. After mixing, the volume of the solution was found to be 20·2 mL.",
+    "review_notes": "Complete source wording/numbering, all parts and OR alternatives if present, every formula/index/charge/decimal, and printed marks compared directly to original source page images; no answer or source repair supplied.",
+    "marks_source": "PDF84:each of six a/b nested subparts prints1",
+    "marks_placements": [
+      {
+        "part": "a(i)",
+        "value": "1"
+      },
+      {
+        "part": "a(ii)",
+        "value": "1"
+      },
+      {
+        "part": "a(iii)",
+        "value": "1"
+      },
+      {
+        "part": "b(i)",
+        "value": "1"
+      },
+      {
+        "part": "b(ii)",
+        "value": "1"
+      },
+      {
+        "part": "b(iii)",
+        "value": "1"
+      }
+    ],
+    "body_text": "(i) Why was there a volume change after mixing the liquids ?\n(ii) Will there be an increase or decrease of temperature after mixing ?\n(iii) Give one example for this type of solution.\nOR\n(b) (i) How does sprinkling of salt help in clearing the snow covered roads in hilly areas ?\n(ii) What happens when red blood cells are kept in 0·5% (mass/vol) NaCl solution ? Justify your answer.\n(iii) Write an application of reverse osmosis.",
+    "subquestion_labels": "(a)(i–iii); OR (b)(i–iii)",
+    "ledger_text_sha256": "671f33ffa3be3f83e7f7de4d56c3e323ac85c25d4c56d798cd5307f17a8cd426"
+  },
+  {
+    "record_id": "P04-Q023",
+    "source_pages": [
+      84
+    ],
+    "stem": "For the reaction A + B → Products, the following initial rates were obtained at various initial concentrations of reactants :\nSl. No.\t[A]/mol L⁻¹\t[B]/mol L⁻¹\tInitial rate/mol L⁻¹ s⁻¹\n1\t0·1\t0·1\t0·05\n2\t0·2\t0·1\t0·10\n3\t0·1\t0·2\t0·05\nDetermine the order of the reaction with respect to A and B and overall order of the reaction.",
+    "review_notes": "Whole stem/instruction and all four table headers/twelve body cells compared individually to opened source fallback; preserve Sl. No., inverse powers, middle dots and0·10 trailing zero. Editable table inserted once from content_blocks. No kinetic order inferred.",
+    "marks_source": "PDF84: printed3",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "3"
+      }
+    ],
+    "body_assets": [
+      "assets/P04-Q023_table.json"
+    ],
+    "extra_evidence": [
+      "assets/fallbacks/P04-Q023_table_source.png"
+    ],
+    "content_blocks": [
+      {
+        "type": "text",
+        "text": "For the reaction A + B → Products, the following initial rates were obtained at various initial concentrations of reactants :"
+      },
+      {
+        "type": "table",
+        "asset": "assets/P04-Q023_table.json"
+      },
+      {
+        "type": "text",
+        "text": "Determine the order of the reaction with respect to A and B and overall order of the reaction."
+      }
+    ],
+    "ledger_text_sha256": "558a0bd9ca1bef88db3aec9260ad69ee52ee7e7514e833634f7d4653c63e22e7"
+  },
+  {
+    "record_id": "P04-Q024",
+    "source_pages": [
+      86
+    ],
+    "stem": "(a) What is meant by crystal field splitting energy ? For a d⁴ ion, write the configuration if (i) Δ_o < P, and (ii) Δ_o > P.",
+    "review_notes": "Complete source wording/numbering, all parts and OR alternatives if present, every formula/index/charge/decimal, and printed marks compared directly to original source page images; no answer or source repair supplied.",
+    "marks_source": "PDF86: printed3",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "3"
+      }
+    ],
+    "body_text": "(b) Explain why in tetrahedral coordination entities, low spin configurations are rarely observed.",
+    "subquestion_labels": "(a)(i);(a)(ii);(b)",
+    "ledger_text_sha256": "776984546961763929e993c73967a9d366ec8c7cfc06dc8a16afa4884927fe69"
+  },
+  {
+    "record_id": "P04-Q025",
+    "source_pages": [
+      86
+    ],
+    "stem": "Account for the following :",
+    "review_notes": "Complete source wording/numbering, all parts and OR alternatives if present, every formula/index/charge/decimal, and printed marks compared directly to original source page images; no answer or source repair supplied.",
+    "marks_source": "PDF86:a1;b1;c1",
+    "marks_placements": [
+      {
+        "part": "a",
+        "value": "1"
+      },
+      {
+        "part": "b",
+        "value": "1"
+      },
+      {
+        "part": "c",
+        "value": "1"
+      }
+    ],
+    "body_text": "(a) The C – Cl bond length in chlorobenzene is shorter than that in methyl chloride.\n(b) Grignard reagents should be prepared under anhydrous conditions.\n(c) In case of optically active alkyl halides, S_N1 reactions are accompanied by racemisation.",
+    "subquestion_labels": "(a);(b);(c)",
+    "ledger_text_sha256": "56eb0fc52d9b81316c5a21eb0c9f52908050c8302902c1c1f0fadd2b23f7cc29"
+  },
+  {
+    "record_id": "P04-Q026",
+    "source_pages": [
+      86
+    ],
+    "stem": "(a) Arrange the following compounds in the increasing order of their acidic strength :\n3,5-dinitrophenol, 4-methylphenol, phenol, 2,4,6-trinitrophenol",
+    "review_notes": "Complete source wording/numbering, all parts and OR alternatives if present, every formula/index/charge/decimal, and printed marks compared directly to original source page images; no answer or source repair supplied.",
+    "marks_source": "PDF86:a1;b2",
+    "marks_placements": [
+      {
+        "part": "a",
+        "value": "1"
+      },
+      {
+        "part": "b",
+        "value": "2"
+      }
+    ],
+    "body_text": "(b) What happens when : (write equations)\n(i) Phenol is distilled with Zn dust ?\n(ii) Anisole is treated with HBr ?",
+    "subquestion_labels": "(a);(b)(i–ii)",
+    "ledger_text_sha256": "2cad4afe68a3cfd6006b7f6e8756a0f8469dc87f94fe10d89eb0fc16b38fbe97"
+  },
+  {
+    "record_id": "P04-Q027",
+    "source_pages": [
+      86
+    ],
+    "stem": "An organic compound ‘A’ (molecular formula C₈H₈O) gives 2,4-DNP test. It does not give Tollen’s test, but gives a yellow precipitate ‘B’ with NaOH and I₂. On drastic oxidation, it gives a carboxylic acid ‘C’ with formula C₇H₆O₂. Identify ‘A’, ‘B’, ‘C’ and write the reactions involved.",
+    "review_notes": "Complete source wording/numbering, all parts and OR alternatives if present, every formula/index/charge/decimal, and printed marks compared directly to original source page images; no answer or source repair supplied.",
+    "marks_source": "PDF86: printed3",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "3"
+      }
+    ],
+    "ledger_text_sha256": "a8c20511e8712be47677aba933343a06a6aca16e5005b1a468be83fa371dcb35"
+  },
+  {
+    "record_id": "P04-Q028",
+    "source_pages": [
+      86
+    ],
+    "stem": "(a) Name the type of linkage responsible for the formation of proteins from α-amino acids.",
+    "review_notes": "Complete source wording/numbering, all parts and OR alternatives if present, every formula/index/charge/decimal, and printed marks compared directly to original source page images; no answer or source repair supplied.",
+    "marks_source": "PDF86:a1;b2",
+    "marks_placements": [
+      {
+        "part": "a",
+        "value": "1"
+      },
+      {
+        "part": "b",
+        "value": "2"
+      }
+    ],
+    "body_text": "(b) Write any two differences between DNA and RNA.",
+    "subquestion_labels": "(a);(b)",
+    "ledger_text_sha256": "8a530a17cbfa0507069b0b013d5029ae39a015b234730ec451cf2758c5b07beb"
+  },
+  {
+    "record_id": "P04-Q029",
+    "source_pages": [
+      88
+    ],
+    "stem": "Carbohydrates are polyhydroxy aldehydes or ketones that represent enormous structural diversity in terms of the arrangement of atoms in space, resulting in hundreds of stereoisomers. Although the chemical properties of most stereoisomers may not be very different, their metabolic rate and utilization in biological systems is significantly different and known to influence the overall carbohydrate metabolism. Structural variants, which arise due to a different arrangement of atoms in three-dimensional space are known as stereoisomers. The number of stereoisomers can be theoretically estimated by using the formula 2n, where ‘n’ is the number of stereocenters or asymmetric (chiral) carbon atoms in a molecule. Out of these stereoisomers, there are some structures, which are mirror images of each other, and they are referred to as enantiomers.",
+    "review_notes": "Entire source case paragraph and all subparts/codes/marks compared. Source formula is baseline2n, NOT superscript n; retained without mathematical correction. Source sucrose assertion and β-D-Glucopyranose spelling/capitalization retained. OR applies only to b. No sugar structure or biochemical answer invented.",
+    "marks_source": "PDF88:a2;b(i)1;OR b(ii)1;c1",
+    "marks_placements": [
+      {
+        "part": "a",
+        "value": "2"
+      },
+      {
+        "part": "b(i)",
+        "value": "1"
+      },
+      {
+        "part": "b(ii)",
+        "value": "1"
+      },
+      {
+        "part": "c",
+        "value": "1"
+      }
+    ],
+    "body_text": "Answer the following questions :\n(a) Give chemical reactions to show the presence of an aldehydic group and straight chain in glucose.\n(b) (i) Define anomers.\nOR\n(b) (ii) Draw the structure of β-D-Glucopyranose.\n(c) Sucrose is known as invert sugar. Explain.",
+    "subquestion_labels": "(a);(b)(i); OR (b)(ii);(c)",
+    "shared_instruction_id": "P04-CASE29-30",
+    "ledger_text_sha256": "97999ec59ee77d5a78d14d6d4175f9d140c50fad69a95c7d4cab2c224bba7b55"
+  },
+  {
+    "record_id": "P04-Q030",
+    "source_pages": [
+      88,
+      90
+    ],
+    "stem": "Werner’s coordination theory in 1893 was the first attempt to explain the bonding in coordination complexes. It must be remembered that this theory was put forward before the electron had been discovered by J.J. Thomson in 1897, and before the electronic theory of valency. Werner did not have any of the modern instrumental techniques and all his studies were made using simple experimental techniques. Werner was able to explain the nature of bonding in complexes and he concluded that in complexes, the metal shows two different sorts of valency : primary and secondary. Primary valences are normally ionisable whereas secondary valences are non ionisable.",
+    "review_notes": "Complete source wording/numbering, all parts and OR alternatives if present, every formula/index/charge/decimal, and printed marks compared directly to original source page images; no answer or source repair supplied.",
+    "marks_source": "PDF90:a2;b1;c(i)1;OR c(ii)1",
+    "marks_placements": [
+      {
+        "part": "a",
+        "value": "2"
+      },
+      {
+        "part": "b",
+        "value": "1"
+      },
+      {
+        "part": "c(i)",
+        "value": "1"
+      },
+      {
+        "part": "c(ii)",
+        "value": "1"
+      }
+    ],
+    "body_text": "Answer the following questions :\n(a) One mole of CrCl₃ . 4H₂O precipitates one mole of AgCl when treated with excess of AgNO₃ solution. Write (i) the structural formula of the complex, and (ii) the secondary valency of Cr.\n(b) What is the difference between a complex and a double salt ?\n(c) (i) Arrange the following complexes in the increasing order of conductivity of their solution :\n[Cr(NH₃)₃Cl₃], [Cr(NH₃)₆]Cl₃, [Cr(NH₃)₅Cl]Cl₂\nOR\n(c) (ii) Write two differences between primary and secondary valences in coordination compounds.",
+    "subquestion_labels": "(a)(i–ii);(b);(c)(i); OR (c)(ii)",
+    "shared_instruction_id": "P04-CASE29-30",
+    "ledger_text_sha256": "89a35edb8669becb8a72886f0317ed49cfc1725843ac10b996ae66d9580ed500"
   }
 ]

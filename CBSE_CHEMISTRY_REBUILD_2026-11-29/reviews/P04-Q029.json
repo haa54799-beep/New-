@@ -1,0 +1,32 @@
+{
+  "record_id": "P04-Q029",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper04_questions_021-030",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original English PDF82/84/86/88/90, all ten parents and every full OR branch, both complete case passages including p90 continuation, source-specific case instructions, data and printed marks. Q23 table fallback opened and every cell checked. No new standalone figure in this batch.",
+  "notes": "Entire source case paragraph and all subparts/codes/marks compared. Source formula is baseline2n, NOT superscript n; retained without mathematical correction. Source sucrose assertion and β-D-Glucopyranose spelling/capitalization retained. OR applies only to b. No sugar structure or biochemical answer invented.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "97999ec59ee77d5a78d14d6d4175f9d140c50fad69a95c7d4cab2c224bba7b55",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P04_021-030.json",
+      "sha256": "bc4c087eb5fb5d0ff493c021d029c9987471f007a38612f29ba21976543c722d"
+    },
+    {
+      "path": "assets/source_evidence/page_088.png",
+      "sha256": "a130ebbe18db19690d36cb584632871a540a72da971717d14d59c25fa97851dd"
+    }
+  ],
+  "batch_source": "extraction/batch_P04_021-030.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

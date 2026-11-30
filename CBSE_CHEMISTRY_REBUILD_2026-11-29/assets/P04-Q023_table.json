@@ -1,0 +1,39 @@
+{
+  "asset_id": "P04-Q023-T01",
+  "record_id": "P04-Q023",
+  "source_page": 84,
+  "type": "editable_table",
+  "headers": [
+    "Sl. No.",
+    "[A]/mol L⁻¹",
+    "[B]/mol L⁻¹",
+    "Initial rate/mol L⁻¹ s⁻¹"
+  ],
+  "rows": [
+    [
+      "1",
+      "0·1",
+      "0·1",
+      "0·05"
+    ],
+    [
+      "2",
+      "0·2",
+      "0·1",
+      "0·10"
+    ],
+    [
+      "3",
+      "0·1",
+      "0·2",
+      "0·05"
+    ]
+  ],
+  "layout": {
+    "horizontal_rules": "all",
+    "vertical_rules": "all",
+    "header_italic": "all",
+    "alignment": "center"
+  },
+  "source_fallback": "assets/fallbacks/P04-Q023_table_source.png"
+}
