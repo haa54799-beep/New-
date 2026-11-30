@@ -1,0 +1,32 @@
+{
+  "record_id": "P05-Q032",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper05_questions_031-033",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original English PDF113/115/117, all three complete parents, OR alternatives, nested labels, given data and marks. Q33 source-vector panels rendered/opened and inspected against full source images. English end of paper checked; no further question.",
+  "notes": "Both complete source alternatives, all nested labels/formulas/charges/data/marks and page continuations compared directly with original source images. No inferred answer or correction.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "dfcdcda009bfebb871942e9d3c1eb103390770e6be8e0c1f18af998a642c0d36",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P05_031-033.json",
+      "sha256": "8129fbbb52175ef8dd7750ad6b333a92fb05a99b586ca6a992a69ab6326777f2"
+    },
+    {
+      "path": "assets/source_evidence/page_115.png",
+      "sha256": "13651e6d84651a47a998db6f1d619f79223378bdbdc98e43e1793c16de3e5e72"
+    }
+  ],
+  "batch_source": "extraction/batch_P05_031-033.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

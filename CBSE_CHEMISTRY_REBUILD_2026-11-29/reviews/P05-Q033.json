@@ -1,0 +1,60 @@
+{
+  "record_id": "P05-Q033",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper05_questions_031-033",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original English PDF113/115/117, all three complete parents, OR alternatives, nested labels, given data and marks. Q33 source-vector panels rendered/opened and inspected against full source images. English end of paper checked; no further question.",
+  "notes": "Full source wording/all alternatives and four reaction-scheme prompts compared on115/117. Both original-vector panels opened/inspected for all labels, temperatures273–283K, above/below conditions, right/down arrows, aromatic bonds/substituents, sodium benzoate, P4O10, dimethylcadmium and adjacent CONH2 groups. No products/identities/reagents or chemical corrections added. Source named-reaction capitalization and singular reaction in instruction retained.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "c688cedd660e45f2de578dd52b2488cbc68ffd9bb0258b77dc826cd082a5c13a",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P05_031-033.json",
+      "sha256": "8129fbbb52175ef8dd7750ad6b333a92fb05a99b586ca6a992a69ab6326777f2"
+    },
+    {
+      "path": "assets/source_evidence/page_115.png",
+      "sha256": "13651e6d84651a47a998db6f1d619f79223378bdbdc98e43e1793c16de3e5e72"
+    },
+    {
+      "path": "assets/source_evidence/page_117.png",
+      "sha256": "5f11a2e97d0edb907fa255c6e19ef13ae1caa3d8a31349cc126195c82aedd133"
+    },
+    {
+      "path": "assets/P05-Q033_ai.svg",
+      "sha256": "f30852c7b3a9fd5226ce435ab47e7affe6ebd0bf1c35aaa3ac5b1e3c23ff1ef9"
+    },
+    {
+      "path": "assets/P05-Q033_bi.svg",
+      "sha256": "17a537aa257dd13ba627f15b58d0ceef9e04724f9df1a06b73249c1edc59e1b4"
+    },
+    {
+      "path": "assets/P05-Q033_ai_render.png",
+      "sha256": "3776edaa229fd9fc438e5b8e9e865d4d7e6aa2f9b7175d0cbb308ced936707dd"
+    },
+    {
+      "path": "assets/P05-Q033_bi_render.png",
+      "sha256": "a88c0f77f7d99fdba56feefe88998a122eda49c1c8dc44d102d4eab1ff7db55b"
+    },
+    {
+      "path": "assets/fallbacks/P05-Q033_ai_source.png",
+      "sha256": "9a0fe095a4d99ce6618688961c3f2453d9a0702331e1cffd19c2cc91d5b510a4"
+    },
+    {
+      "path": "assets/fallbacks/P05-Q033_bi_source.png",
+      "sha256": "5bc5151cbe790b9aac1a96572eb985b772e94550ff13b2fad76da60e66c70180"
+    }
+  ],
+  "batch_source": "extraction/batch_P05_031-033.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

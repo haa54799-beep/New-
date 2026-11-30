@@ -766,9 +766,40 @@ P05-Q030,P05,113,D,30,(a)(i–ii);(b);(c)(i); OR (c)(ii),"The α-amino acids are
 (c) (i) How can you differentiate between Fibrous protein and Globular protein ?
 OR
 (c) (ii) Write the names of two different secondary structures of proteins.",manual source-image transcription; editable table; source-vector figure,,source_checked,verified,,,checkpoint_paper05_questions_021-030,e7a29357f967cd4b22824fdd1905f88429cc8a52,4,PDF113: a2;b1;c(i)1;OR c(ii)1
-P05-Q031,P05,113,E,31,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review
-P05-Q032,P05,115,E,32,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review
-P05-Q033,P05,115,E,33,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review
+P05-Q031,P05,113,E,31,(a)(i–ii); OR (b)(i–iii),"(a) (i) Calculate E_{cell} of a galvanic cell in which the following reaction takes place at 25°C :
+Zn(s) + Pb²⁺(0·02 M) ⟶ Zn²⁺(0·1 M) + Pb(s)
+[Given : E°_{Zn²⁺/Zn} = – 0·76 V, E°_{Pb²⁺/Pb} = – 0·13 V;
+log 2 = 0·3010, log 4 = 0·6021, log 5 = 0·6990].
+(ii) State Faraday’s first law of electrolysis. How much electricity, in terms of Faraday, is required to reduce one mol of MnO₄⁻ to Mn²⁺ ion ?
+OR
+(b) (i) The resistance of a conductivity cell containing 0·001 M KCl solution at 298 K is 1000 ohm. What is the cell constant if conductivity of 0·001 M KCl solution at 298 K is 0·125 × 10⁻³ S cm⁻¹ ?
+(ii) Calculate the E_{Mg²⁺/Mg} potential for the following half cell at 25°C :
+Mg/Mg²⁺ (1 × 10⁻⁴ M); E°_{Mg²⁺/Mg} = + 2·36 V
+[Given : log 10 = 1]
+(iii) What is the effect of temperature on the electrical conductance of metallic conductor ?",manual source-image transcription; original-vector scientific scheme preservation,,source_checked,verified,,,checkpoint_paper05_questions_031-033,8728f9909b7941d56580f0ac510f7830842d768f,5,PDF113: a3+2=5; OR b2+2+1=5
+P05-Q032,P05,115,E,32,(a)(i)(I–III);(a)(ii)(I–II); OR (b)(i–v),"(a) (i) Account for the following :
+(I) Orange colour of Cr₂O₇²⁻ ion changes to yellow when treated with an alkali.
+(II) Zn, Cd and Hg are non-transition elements.
+(III) E° value for Mn³⁺/Mn²⁺ couple is highly positive (+1·57 V) as compared to Cr³⁺/Cr²⁺.
+(ii) What happens when :
+(I) Manganate ion undergoes disproportionation reaction in acidic medium ?
+(II) KMnO₄ is heated ?
+OR
+(b) Answer the following questions :
+(i) What is ‘Misch metal’ ? Give its one use.
+(ii) Write the formula of an oxoanion of chromium in which it shows the oxidation state equal to its group number.
+(iii) Why does Vanadium pentoxide (V₂O₅) act as a catalyst ?
+(iv) Why do transition elements have high enthalpies of atomisation ?
+(v) How do you prepare Na₂Cr₂O₇ from Na₂CrO₄ ?",manual source-image transcription; original-vector scientific scheme preservation,,source_checked,verified,,,checkpoint_paper05_questions_031-033,8728f9909b7941d56580f0ac510f7830842d768f,5,PDF115: a3+2=5; OR b5×1=5
+P05-Q033,P05,115;117,E,33,(a)(i);(a)(ii)(I–II); OR (b)(i)(I–III);(b)(ii)(I–II),"(a) (i) Identify A, B and C in the following reactions :
+(ii) Give reasons for the following :
+(I) Carboxylic acids do not give the characteristic reactions of carbonyl group.
+(II) Ethanoic acid is a stronger acid than ethanol.
+OR
+(b) (i) Write the product(s) in the following reactions :
+(ii) Write the reaction involved in the following reactions :
+(I) Wolff-Kishner Reduction
+(II) Decarboxylation Reaction",manual source-image transcription; original-vector scientific scheme preservation,assets/P05-Q033_ai.svg;assets/P05-Q033_bi.svg,source_checked,verified,,,checkpoint_paper05_questions_031-033,8728f9909b7941d56580f0ac510f7830842d768f,5,"PDF[115, 117]: a3+2=5; OR b3+2=5"
 P06-Q001,P06,120,A,1,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
 P06-Q002,P06,120,A,2,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
 P06-Q003,P06,122,A,3,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review

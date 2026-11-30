@@ -1,0 +1,111 @@
+{
+  "checkpoint": "checkpoint_paper05_questions_031-033",
+  "review_basis": "Complete direct visual comparison with original English PDF113/115/117, all three complete parents, OR alternatives, nested labels, given data and marks. Q33 source-vector panels rendered/opened and inspected against full source images. English end of paper checked; no further question.",
+  "extraction_method": "manual source-image transcription; original-vector scientific scheme preservation",
+  "section_headers": [
+    {
+      "before_record": "P05-Q031",
+      "heading": "SECTION E",
+      "source_page": 113
+    }
+  ],
+  "notation_policy": "E_{cell}, E°_{couple} encode distinct source electrical/standard potentials; source positive Mg sign retained. Unicode indices/charges and literal decimal middle dots. Render content_blocks for scheme interleaving.",
+  "records": [
+    {
+      "record_id": "P05-Q031",
+      "source_pages": [
+        113
+      ],
+      "stem": "(a) (i) Calculate E_{cell} of a galvanic cell in which the following reaction takes place at 25°C :",
+      "body_text": "Zn(s) + Pb²⁺(0·02 M) ⟶ Zn²⁺(0·1 M) + Pb(s)\n[Given : E°_{Zn²⁺/Zn} = – 0·76 V, E°_{Pb²⁺/Pb} = – 0·13 V;\nlog 2 = 0·3010, log 4 = 0·6021, log 5 = 0·6990].\n(ii) State Faraday’s first law of electrolysis. How much electricity, in terms of Faraday, is required to reduce one mol of MnO₄⁻ to Mn²⁺ ion ?\nOR\n(b) (i) The resistance of a conductivity cell containing 0·001 M KCl solution at 298 K is 1000 ohm. What is the cell constant if conductivity of 0·001 M KCl solution at 298 K is 0·125 × 10⁻³ S cm⁻¹ ?\n(ii) Calculate the E_{Mg²⁺/Mg} potential for the following half cell at 25°C :\nMg/Mg²⁺ (1 × 10⁻⁴ M); E°_{Mg²⁺/Mg} = + 2·36 V\n[Given : log 10 = 1]\n(iii) What is the effect of temperature on the electrical conductance of metallic conductor ?",
+      "marks_source": "PDF113: a3+2=5; OR b2+2+1=5",
+      "marks_placements": [
+        {
+          "part": "a",
+          "value": "3+2=5"
+        },
+        {
+          "part": "b",
+          "value": "2+2+1=5"
+        }
+      ],
+      "review_notes": "All electrochemical data and both alternatives checked, including E versus Estandard distinction, source +2·36V Mg potential deliberately not chemistry-corrected, and all logs/concentrations. Complete Faraday/conductivity prompts and printed combined mark expressions preserved.",
+      "subquestion_labels": "(a)(i–ii); OR (b)(i–iii)"
+    },
+    {
+      "record_id": "P05-Q032",
+      "source_pages": [
+        115
+      ],
+      "stem": "(a) (i) Account for the following :",
+      "body_text": "(I) Orange colour of Cr₂O₇²⁻ ion changes to yellow when treated with an alkali.\n(II) Zn, Cd and Hg are non-transition elements.\n(III) E° value for Mn³⁺/Mn²⁺ couple is highly positive (+1·57 V) as compared to Cr³⁺/Cr²⁺.\n(ii) What happens when :\n(I) Manganate ion undergoes disproportionation reaction in acidic medium ?\n(II) KMnO₄ is heated ?\nOR\n(b) Answer the following questions :\n(i) What is ‘Misch metal’ ? Give its one use.\n(ii) Write the formula of an oxoanion of chromium in which it shows the oxidation state equal to its group number.\n(iii) Why does Vanadium pentoxide (V₂O₅) act as a catalyst ?\n(iv) Why do transition elements have high enthalpies of atomisation ?\n(v) How do you prepare Na₂Cr₂O₇ from Na₂CrO₄ ?",
+      "marks_source": "PDF115: a3+2=5; OR b5×1=5",
+      "marks_placements": [
+        {
+          "part": "a",
+          "value": "3+2=5"
+        },
+        {
+          "part": "b",
+          "value": "5×1=5"
+        }
+      ],
+      "review_notes": "Both complete source alternatives, all nested labels/formulas/charges/data/marks and page continuations compared directly with original source images. No inferred answer or correction.",
+      "subquestion_labels": "(a)(i)(I–III);(a)(ii)(I–II); OR (b)(i–v)"
+    },
+    {
+      "record_id": "P05-Q033",
+      "source_pages": [
+        115,
+        117
+      ],
+      "stem": "(a) (i) Identify A, B and C in the following reactions :",
+      "body_text": "(ii) Give reasons for the following :\n(I) Carboxylic acids do not give the characteristic reactions of carbonyl group.\n(II) Ethanoic acid is a stronger acid than ethanol.\nOR\n(b) (i) Write the product(s) in the following reactions :\n(ii) Write the reaction involved in the following reactions :\n(I) Wolff-Kishner Reduction\n(II) Decarboxylation Reaction",
+      "marks_source": "PDF[115, 117]: a3+2=5; OR b3+2=5",
+      "marks_placements": [
+        {
+          "part": "a",
+          "value": "3+2=5"
+        },
+        {
+          "part": "b",
+          "value": "3+2=5"
+        }
+      ],
+      "review_notes": "Full source wording/all alternatives and four reaction-scheme prompts compared on115/117. Both original-vector panels opened/inspected for all labels, temperatures273–283K, above/below conditions, right/down arrows, aromatic bonds/substituents, sodium benzoate, P4O10, dimethylcadmium and adjacent CONH2 groups. No products/identities/reagents or chemical corrections added. Source named-reaction capitalization and singular reaction in instruction retained.",
+      "subquestion_labels": "(a)(i);(a)(ii)(I–II); OR (b)(i)(I–III);(b)(ii)(I–II)",
+      "body_assets": [
+        "assets/P05-Q033_ai.svg",
+        "assets/P05-Q033_bi.svg"
+      ],
+      "extra_evidence": [
+        "assets/P05-Q033_ai_render.png",
+        "assets/P05-Q033_bi_render.png",
+        "assets/fallbacks/P05-Q033_ai_source.png",
+        "assets/fallbacks/P05-Q033_bi_source.png"
+      ],
+      "content_blocks": [
+        {
+          "type": "text",
+          "field": "stem"
+        },
+        {
+          "type": "asset",
+          "asset": "assets/P05-Q033_ai.svg"
+        },
+        {
+          "type": "text",
+          "text": "(ii) Give reasons for the following :\n(I) Carboxylic acids do not give the characteristic reactions of carbonyl group.\n(II) Ethanoic acid is a stronger acid than ethanol.\nOR\n(b) (i) Write the product(s) in the following reactions :"
+        },
+        {
+          "type": "asset",
+          "asset": "assets/P05-Q033_bi.svg"
+        },
+        {
+          "type": "text",
+          "text": "(ii) Write the reaction involved in the following reactions :\n(I) Wolff-Kishner Reduction\n(II) Decarboxylation Reaction"
+        }
+      ]
+    }
+  ]
+}
