@@ -11,8 +11,12 @@
   "questions_needing_review": 254,
   "unresolved_questions": 0,
   "last_successfully_saved_checkpoint": "checkpoint_paper01_questions_001-010",
-  "last_successful_backup": null,
-  "last_successful_git_commit": "0b281183d6b40e8c6289e1d9fe964ad97bb546a7",
+  "last_successful_backup": {
+    "external_backup": "CBSE_CHEMISTRY_RECOVERY_BACKUPS/checkpoint_paper01_questions_001-010.zip",
+    "project_backup": "CBSE_CHEMISTRY_REBUILD_2026-11-29/backups/checkpoint_paper01_questions_001-010.zip",
+    "sha256": "471f375f3eb61d75a437b1131c1f0e5f9dfa0b84bb9403bd9561594468b0b2a7"
+  },
+  "last_successful_git_commit": "77ac5124172be654fff783a390122c72074b8988",
   "final_docx": null,
   "final_pdf": null,
   "completion_claim": false,
