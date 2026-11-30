@@ -1,0 +1,32 @@
+{
+  "record_id": "P07-Q001",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper07_questions_001-010",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with English PDF143/145/147, all ten questions,40options and all data/chemical notation. Q10sp2 is below C with2above sp. Q8hydrate separation is baseline period. No question diagram/table present.",
+  "notes": "Entire prompt and all four options freshly compared against original PDF image: source values, units, capitalization, indices, negative exponents, inequality direction and source punctuation retained. No source correction or supplied answer.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "3c34808258f3596d641a355d5b46647969fef97334cd5a5227e3bc1877a98bbb",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P07_001-010.json",
+      "sha256": "1bd585ec0215fcc9d0ec0a29636f07ce2bcfc63af9c4a71aa50b8f51403a0481"
+    },
+    {
+      "path": "assets/source_evidence/page_143.png",
+      "sha256": "8b5ba879988f00a416631fc6cfec57f5e97563dc77fb26176136f3da5aaa0566"
+    }
+  ],
+  "batch_source": "extraction/batch_P07_001-010.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

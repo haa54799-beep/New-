@@ -4939,5 +4939,275 @@
     ],
     "subquestion_labels": "(a)(i–ii); OR (b)(i–iii)",
     "ledger_text_sha256": "6718c82992a8584d5029c448b9dee1476a0b8f66ab8d7a60f5ada84b24238dfc"
+  },
+  {
+    "record_id": "P07-Q001",
+    "source_pages": [
+      143
+    ],
+    "stem": "A conductivity cell contains electrodes made up of :",
+    "choices": [
+      [
+        "A",
+        "Silver"
+      ],
+      [
+        "B",
+        "Copper"
+      ],
+      [
+        "C",
+        "Platinum"
+      ],
+      [
+        "D",
+        "Zinc"
+      ]
+    ],
+    "review_notes": "Entire prompt and all four options freshly compared against original PDF image: source values, units, capitalization, indices, negative exponents, inequality direction and source punctuation retained. No source correction or supplied answer.",
+    "ledger_text_sha256": "3c34808258f3596d641a355d5b46647969fef97334cd5a5227e3bc1877a98bbb"
+  },
+  {
+    "record_id": "P07-Q002",
+    "source_pages": [
+      143
+    ],
+    "stem": "The value of K_H at 298 K for Ar(g), CO₂(g), HCHO(g) and CH₄(g) are 40·32, 1·68, 1·84 × 10⁻⁵ and 0·416 kbar respectively. When these gases are arranged in increasing order of solubility, the correct order is :",
+    "choices": [
+      [
+        "A",
+        "HCHO < CH₄ < CO₂ < Ar"
+      ],
+      [
+        "B",
+        "HCHO < CO₂ < CH₄ < Ar"
+      ],
+      [
+        "C",
+        "Ar < CO₂ < CH₄ < HCHO"
+      ],
+      [
+        "D",
+        "Ar < CH₄ < CO₂ < HCHO"
+      ]
+    ],
+    "review_notes": "Entire prompt and all four options freshly compared against original PDF image: source values, units, capitalization, indices, negative exponents, inequality direction and source punctuation retained. No source correction or supplied answer.",
+    "ledger_text_sha256": "d67906e17e475eb2da77369cb8828aacd3d913d4a7e149d16f6444ce5939c852"
+  },
+  {
+    "record_id": "P07-Q003",
+    "source_pages": [
+      145
+    ],
+    "stem": "Out of the following organic compounds, the one which will react with Lucas reagent at room temperature is :",
+    "choices": [
+      [
+        "A",
+        "CH₂ = CH – CH₂OH"
+      ],
+      [
+        "B",
+        "CH₃CH₂CH₂OH"
+      ],
+      [
+        "C",
+        "C₆H₅CH₂OH"
+      ],
+      [
+        "D",
+        "(CH₃)₃COH"
+      ]
+    ],
+    "review_notes": "Entire prompt and all four options freshly compared against original PDF image: source values, units, capitalization, indices, negative exponents, inequality direction and source punctuation retained. No source correction or supplied answer.",
+    "ledger_text_sha256": "0583bd121883030f4a626eb7ba756ba5b87b96e731ab5ec5b5e2263150e82173"
+  },
+  {
+    "record_id": "P07-Q004",
+    "source_pages": [
+      145
+    ],
+    "stem": "Identify the Freon from the following compounds :",
+    "choices": [
+      [
+        "A",
+        "CCl₂F₂"
+      ],
+      [
+        "B",
+        "CCl₂Br₂"
+      ],
+      [
+        "C",
+        "CH₂Cl – CHCl₂"
+      ],
+      [
+        "D",
+        "CHCl₂ – CHCl₂"
+      ]
+    ],
+    "review_notes": "Entire prompt and all four options freshly compared against original PDF image: source values, units, capitalization, indices, negative exponents, inequality direction and source punctuation retained. No source correction or supplied answer.",
+    "ledger_text_sha256": "3e395c546407fa0e3e451e7717ef84699bffe4d1cb393b701e2b5433e242608a"
+  },
+  {
+    "record_id": "P07-Q005",
+    "source_pages": [
+      145
+    ],
+    "stem": "If the half-life period of a first order reaction is 1386 s, then the rate constant of this reaction is :",
+    "choices": [
+      [
+        "A",
+        "0·5 × 10⁻² s⁻¹"
+      ],
+      [
+        "B",
+        "0·5 × 10⁻³ s⁻¹"
+      ],
+      [
+        "C",
+        "5 × 10⁻² s⁻¹"
+      ],
+      [
+        "D",
+        "5 × 10⁻³ s⁻¹"
+      ]
+    ],
+    "review_notes": "Entire prompt and all four options freshly compared against original PDF image: source values, units, capitalization, indices, negative exponents, inequality direction and source punctuation retained. No source correction or supplied answer.",
+    "ledger_text_sha256": "29b985ff0b0a15442c5c2ee6ea81cfd7be0b22dddce489bc9a1bc781a1a38473"
+  },
+  {
+    "record_id": "P07-Q006",
+    "source_pages": [
+      145
+    ],
+    "stem": "The standard electrode potential of ‘A’, ‘B’ and ‘C’ are + 0·68 V, – 2·54 V and – 0·50 V respectively. The order of their reducing power is :",
+    "choices": [
+      [
+        "A",
+        "A > B > C"
+      ],
+      [
+        "B",
+        "A > C > B"
+      ],
+      [
+        "C",
+        "B > C > A"
+      ],
+      [
+        "D",
+        "C > B > A"
+      ]
+    ],
+    "review_notes": "Entire prompt and all four options freshly compared against original PDF image: source values, units, capitalization, indices, negative exponents, inequality direction and source punctuation retained. No source correction or supplied answer.",
+    "ledger_text_sha256": "48e2465767b4d026fa3643d34b4ada9ad9548dbba5ab554f5c53360a3ff1f0c8"
+  },
+  {
+    "record_id": "P07-Q007",
+    "source_pages": [
+      145
+    ],
+    "stem": "Glucose on reaction with Br₂ water gives :",
+    "choices": [
+      [
+        "A",
+        "Gluconic acid"
+      ],
+      [
+        "B",
+        "Hexanoic acid"
+      ],
+      [
+        "C",
+        "Saccharic acid"
+      ],
+      [
+        "D",
+        "Glycolic acid"
+      ]
+    ],
+    "review_notes": "Entire prompt and all four options freshly compared against original PDF image: source values, units, capitalization, indices, negative exponents, inequality direction and source punctuation retained. No source correction or supplied answer.",
+    "ledger_text_sha256": "c2075c8905149841ef081b79bd9912c45720968d3ef0ee8e0ba3b8877eaca1a9"
+  },
+  {
+    "record_id": "P07-Q008",
+    "source_pages": [
+      147
+    ],
+    "stem": "A compound CaCl₂ . 6H₂O undergoes complete dissociation in water. The Van’t Hoff factor (i) is :",
+    "choices": [
+      [
+        "A",
+        "9"
+      ],
+      [
+        "B",
+        "6"
+      ],
+      [
+        "C",
+        "4"
+      ],
+      [
+        "D",
+        "3"
+      ]
+    ],
+    "review_notes": "Entire prompt and all four options freshly compared against original PDF image: source values, units, capitalization, indices, negative exponents, inequality direction and source punctuation retained. No source correction or supplied answer.",
+    "ledger_text_sha256": "99517a7584bf6308414f1ec02ed2cca980dcd63df4d0e1498d4208e635ff8013"
+  },
+  {
+    "record_id": "P07-Q009",
+    "source_pages": [
+      147
+    ],
+    "stem": "The transition element which shows both +1 and +2 oxidation states is :",
+    "choices": [
+      [
+        "A",
+        "Sc"
+      ],
+      [
+        "B",
+        "Mn"
+      ],
+      [
+        "C",
+        "Cu"
+      ],
+      [
+        "D",
+        "Zn"
+      ]
+    ],
+    "review_notes": "Entire prompt and all four options freshly compared against original PDF image: source values, units, capitalization, indices, negative exponents, inequality direction and source punctuation retained. No source correction or supplied answer.",
+    "ledger_text_sha256": "7c3082d18e63b95c06ce1646fd46898e512468c6b0e1dc9d389b3aa2e78a2c29"
+  },
+  {
+    "record_id": "P07-Q010",
+    "source_pages": [
+      147
+    ],
+    "stem": "Which one of the following halides contains C_{sp²} – X bond ?",
+    "choices": [
+      [
+        "A",
+        "Alkyl halide"
+      ],
+      [
+        "B",
+        "Allyl halide"
+      ],
+      [
+        "C",
+        "Benzyl halide"
+      ],
+      [
+        "D",
+        "Vinyl halide"
+      ]
+    ],
+    "review_notes": "Entire prompt and all four options freshly compared against original PDF image: source values, units, capitalization, indices, negative exponents, inequality direction and source punctuation retained. No source correction or supplied answer.",
+    "ledger_text_sha256": "5b79191f59ab8809ecb0097da86c23307f8d262f87793c771416a3e7a68f8fb7"
   }
 ]

@@ -1,0 +1,276 @@
+{
+  "checkpoint": "checkpoint_paper07_questions_001-010",
+  "review_basis": "Complete direct visual comparison with English PDF143/145/147, all ten questions,40options and all data/chemical notation. Q10sp2 is below C with2above sp. Q8hydrate separation is baseline period. No question diagram/table present.",
+  "extraction_method": "manual source-image transcription with auxiliary selectable text",
+  "default_marks_source": "PDF143 Section A descriptor:Q1–16 one mark each",
+  "section_header": {
+    "section": "A",
+    "printed_heading": "SECTION A",
+    "printed_total": "16×1=16",
+    "question_specific_descriptor": "Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each.",
+    "source_page": 143
+  },
+  "notation_policy": "K_H source H subscript; C_{sp²} whole sp²belowC with nested superscript2; Unicode chemical indices/charges/exponents. Q3source possibly multiple scientifically eligible options not changed.",
+  "records": [
+    {
+      "record_id": "P07-Q001",
+      "source_pages": [
+        143
+      ],
+      "stem": "A conductivity cell contains electrodes made up of :",
+      "choices": [
+        [
+          "A",
+          "Silver"
+        ],
+        [
+          "B",
+          "Copper"
+        ],
+        [
+          "C",
+          "Platinum"
+        ],
+        [
+          "D",
+          "Zinc"
+        ]
+      ],
+      "review_notes": "Entire prompt and all four options freshly compared against original PDF image: source values, units, capitalization, indices, negative exponents, inequality direction and source punctuation retained. No source correction or supplied answer."
+    },
+    {
+      "record_id": "P07-Q002",
+      "source_pages": [
+        143
+      ],
+      "stem": "The value of K_H at 298 K for Ar(g), CO₂(g), HCHO(g) and CH₄(g) are 40·32, 1·68, 1·84 × 10⁻⁵ and 0·416 kbar respectively. When these gases are arranged in increasing order of solubility, the correct order is :",
+      "choices": [
+        [
+          "A",
+          "HCHO < CH₄ < CO₂ < Ar"
+        ],
+        [
+          "B",
+          "HCHO < CO₂ < CH₄ < Ar"
+        ],
+        [
+          "C",
+          "Ar < CO₂ < CH₄ < HCHO"
+        ],
+        [
+          "D",
+          "Ar < CH₄ < CO₂ < HCHO"
+        ]
+      ],
+      "review_notes": "Entire prompt and all four options freshly compared against original PDF image: source values, units, capitalization, indices, negative exponents, inequality direction and source punctuation retained. No source correction or supplied answer."
+    },
+    {
+      "record_id": "P07-Q003",
+      "source_pages": [
+        145
+      ],
+      "stem": "Out of the following organic compounds, the one which will react with Lucas reagent at room temperature is :",
+      "choices": [
+        [
+          "A",
+          "CH₂ = CH – CH₂OH"
+        ],
+        [
+          "B",
+          "CH₃CH₂CH₂OH"
+        ],
+        [
+          "C",
+          "C₆H₅CH₂OH"
+        ],
+        [
+          "D",
+          "(CH₃)₃COH"
+        ]
+      ],
+      "review_notes": "Entire prompt and all four options freshly compared against original PDF image: source values, units, capitalization, indices, negative exponents, inequality direction and source punctuation retained. No source correction or supplied answer."
+    },
+    {
+      "record_id": "P07-Q004",
+      "source_pages": [
+        145
+      ],
+      "stem": "Identify the Freon from the following compounds :",
+      "choices": [
+        [
+          "A",
+          "CCl₂F₂"
+        ],
+        [
+          "B",
+          "CCl₂Br₂"
+        ],
+        [
+          "C",
+          "CH₂Cl – CHCl₂"
+        ],
+        [
+          "D",
+          "CHCl₂ – CHCl₂"
+        ]
+      ],
+      "review_notes": "Entire prompt and all four options freshly compared against original PDF image: source values, units, capitalization, indices, negative exponents, inequality direction and source punctuation retained. No source correction or supplied answer."
+    },
+    {
+      "record_id": "P07-Q005",
+      "source_pages": [
+        145
+      ],
+      "stem": "If the half-life period of a first order reaction is 1386 s, then the rate constant of this reaction is :",
+      "choices": [
+        [
+          "A",
+          "0·5 × 10⁻² s⁻¹"
+        ],
+        [
+          "B",
+          "0·5 × 10⁻³ s⁻¹"
+        ],
+        [
+          "C",
+          "5 × 10⁻² s⁻¹"
+        ],
+        [
+          "D",
+          "5 × 10⁻³ s⁻¹"
+        ]
+      ],
+      "review_notes": "Entire prompt and all four options freshly compared against original PDF image: source values, units, capitalization, indices, negative exponents, inequality direction and source punctuation retained. No source correction or supplied answer."
+    },
+    {
+      "record_id": "P07-Q006",
+      "source_pages": [
+        145
+      ],
+      "stem": "The standard electrode potential of ‘A’, ‘B’ and ‘C’ are + 0·68 V, – 2·54 V and – 0·50 V respectively. The order of their reducing power is :",
+      "choices": [
+        [
+          "A",
+          "A > B > C"
+        ],
+        [
+          "B",
+          "A > C > B"
+        ],
+        [
+          "C",
+          "B > C > A"
+        ],
+        [
+          "D",
+          "C > B > A"
+        ]
+      ],
+      "review_notes": "Entire prompt and all four options freshly compared against original PDF image: source values, units, capitalization, indices, negative exponents, inequality direction and source punctuation retained. No source correction or supplied answer."
+    },
+    {
+      "record_id": "P07-Q007",
+      "source_pages": [
+        145
+      ],
+      "stem": "Glucose on reaction with Br₂ water gives :",
+      "choices": [
+        [
+          "A",
+          "Gluconic acid"
+        ],
+        [
+          "B",
+          "Hexanoic acid"
+        ],
+        [
+          "C",
+          "Saccharic acid"
+        ],
+        [
+          "D",
+          "Glycolic acid"
+        ]
+      ],
+      "review_notes": "Entire prompt and all four options freshly compared against original PDF image: source values, units, capitalization, indices, negative exponents, inequality direction and source punctuation retained. No source correction or supplied answer."
+    },
+    {
+      "record_id": "P07-Q008",
+      "source_pages": [
+        147
+      ],
+      "stem": "A compound CaCl₂ . 6H₂O undergoes complete dissociation in water. The Van’t Hoff factor (i) is :",
+      "choices": [
+        [
+          "A",
+          "9"
+        ],
+        [
+          "B",
+          "6"
+        ],
+        [
+          "C",
+          "4"
+        ],
+        [
+          "D",
+          "3"
+        ]
+      ],
+      "review_notes": "Entire prompt and all four options freshly compared against original PDF image: source values, units, capitalization, indices, negative exponents, inequality direction and source punctuation retained. No source correction or supplied answer."
+    },
+    {
+      "record_id": "P07-Q009",
+      "source_pages": [
+        147
+      ],
+      "stem": "The transition element which shows both +1 and +2 oxidation states is :",
+      "choices": [
+        [
+          "A",
+          "Sc"
+        ],
+        [
+          "B",
+          "Mn"
+        ],
+        [
+          "C",
+          "Cu"
+        ],
+        [
+          "D",
+          "Zn"
+        ]
+      ],
+      "review_notes": "Entire prompt and all four options freshly compared against original PDF image: source values, units, capitalization, indices, negative exponents, inequality direction and source punctuation retained. No source correction or supplied answer."
+    },
+    {
+      "record_id": "P07-Q010",
+      "source_pages": [
+        147
+      ],
+      "stem": "Which one of the following halides contains C_{sp²} – X bond ?",
+      "choices": [
+        [
+          "A",
+          "Alkyl halide"
+        ],
+        [
+          "B",
+          "Allyl halide"
+        ],
+        [
+          "C",
+          "Benzyl halide"
+        ],
+        [
+          "D",
+          "Vinyl halide"
+        ]
+      ],
+      "review_notes": "Entire prompt and all four options freshly compared against original PDF image: source values, units, capitalization, indices, negative exponents, inequality direction and source punctuation retained. No source correction or supplied answer."
+    }
+  ]
+}
