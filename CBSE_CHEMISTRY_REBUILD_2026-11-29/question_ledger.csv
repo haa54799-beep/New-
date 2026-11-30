@@ -477,16 +477,54 @@ the proposed mechanism is as given below :
 (II) H₂O₂ + IO⁻ ⟶ H₂O + I⁻ + O₂ (fast)
 (1) Write rate law for the reaction.
 (2) Write the overall order and molecularity of the reaction.",manual transcription and complete original source-image comparison; source-vector figure preservation,,source_checked,verified,,,checkpoint_paper03_questions_031-033,ba68e1b86169ac0debb33b292d1a3b9bad11a1db,5,PDF69:a(i)3; PDF71:a(ii)I1/II1; b(i)3;b(ii)2
-P04-Q001,P04,74,A,1,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P04-Q002,P04,74,A,2,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P04-Q003,P04,74,A,3,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P04-Q004,P04,76,A,4,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P04-Q005,P04,76,A,5,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P04-Q006,P04,76,A,6,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P04-Q007,P04,76,A,7,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P04-Q008,P04,78,A,8,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P04-Q009,P04,78,A,9,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P04-Q010,P04,78,A,10,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
+P04-Q001,P04,74,A,1,,"The role of a catalyst is to change :
+(A) equilibrium constant
+(B) enthalpy of reaction
+(C) Gibbs energy of reaction
+(D) activation energy of reaction",manual source-image transcription with selectable-text draft; original-vector scientific panels,,source_checked,verified,,,checkpoint_paper04_questions_001-010,3541b0ad6f24ae641a4f3fc6cd69d680994104d0,1,"PDF74 Section A: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P04-Q002,P04,74,A,2,,"Which of the following molecules is chiral in nature ?
+(A) 1-chloropropane
+(B) 2-chloropropane
+(C) 1-chlorobutane
+(D) 2-chlorobutane",manual source-image transcription with selectable-text draft; original-vector scientific panels,,source_checked,verified,,,checkpoint_paper04_questions_001-010,3541b0ad6f24ae641a4f3fc6cd69d680994104d0,1,"PDF74 Section A: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P04-Q003,P04,74,A,3,,"CH₃CH₂OH can be converted to CH₃CHO by :
+(A) catalytic hydrogenation
+(B) treatment with LiAlH₄
+(C) treatment with PCC
+(D) treatment with KMnO₄",manual source-image transcription with selectable-text draft; original-vector scientific panels,,source_checked,verified,,,checkpoint_paper04_questions_001-010,3541b0ad6f24ae641a4f3fc6cd69d680994104d0,1,"PDF74 Section A: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P04-Q004,P04,76,A,4,,"The IUPAC name for CH₃ – CH₂ – N(CH₃) – CH₂ – CH₂ – CH₃ is :
+(A) N-methylpentan-2-amine
+(B) N-ethyl-N-methylpropan-1-amine
+(C) N,N-diethylpropan-1-amine
+(D) N,N-dimethylpropan-1-amine",manual source-image transcription with selectable-text draft; original-vector scientific panels,,source_checked,verified,,,checkpoint_paper04_questions_001-010,3541b0ad6f24ae641a4f3fc6cd69d680994104d0,1,"PDF74 Section A: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P04-Q005,P04,76,A,5,,"A plot between concentration of reactant [R] and time ‘t’ is shown below. Which of the given order of reaction is indicated by the graph ?
+(A) Third order
+(B) Second order
+(C) First order
+(D) Zero order",manual source-image transcription with selectable-text draft; original-vector scientific panels,assets/P04-Q005_graph.svg,source_checked,verified,,,checkpoint_paper04_questions_001-010,3541b0ad6f24ae641a4f3fc6cd69d680994104d0,1,"PDF74 Section A: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P04-Q006,P04,76,A,6,,"The treatment of ethyl bromide with alcoholic silver nitrite gives :
+(A) ethyl nitrite
+(B) nitroethane
+(C) nitromethane
+(D) ethene",manual source-image transcription with selectable-text draft; original-vector scientific panels,,source_checked,verified,,,checkpoint_paper04_questions_001-010,3541b0ad6f24ae641a4f3fc6cd69d680994104d0,1,"PDF74 Section A: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P04-Q007,P04,76,A,7,,"Which of the following aqueous solutions will have the highest freezing point ?
+(A) 1·0 M KCl
+(B) 1·0 M Na₂SO₄
+(C) 1·0 M Glucose
+(D) 1·0 M AlCl₃",manual source-image transcription with selectable-text draft; original-vector scientific panels,,source_checked,verified,,,checkpoint_paper04_questions_001-010,3541b0ad6f24ae641a4f3fc6cd69d680994104d0,1,"PDF74 Section A: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P04-Q008,P04,78,A,8,,Which of the following aldehydes will undergo Cannizzaro reaction ?,manual source-image transcription with selectable-text draft; original-vector scientific panels,assets/P04-Q008_choices.svg,source_checked,verified,,,checkpoint_paper04_questions_001-010,3541b0ad6f24ae641a4f3fc6cd69d680994104d0,1,"PDF74 Section A: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P04-Q009,P04,78,A,9,,"In which of the following groups are both ions coloured in aqueous solution ?
+I. Cu⁺    II. Ti⁴⁺    III. Co²⁺    IV. Fe²⁺
+[Atomic number : Cu = 29, Ti = 22, Co = 27, Fe = 26]
+(A) I and II
+(B) II and III
+(C) III and IV
+(D) I and IV",manual source-image transcription with selectable-text draft; original-vector scientific panels,,source_checked,verified,,,checkpoint_paper04_questions_001-010,3541b0ad6f24ae641a4f3fc6cd69d680994104d0,1,"PDF74 Section A: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P04-Q010,P04,78,A,10,,"CH₃CH₂CHO and CH₃CH₂COOH can be distinguished by :
+(A) Sodium bicarbonate test
+(B) Hinsberg test
+(C) Iodoform test
+(D) Lucas test",manual source-image transcription with selectable-text draft; original-vector scientific panels,,source_checked,verified,,,checkpoint_paper04_questions_001-010,3541b0ad6f24ae641a4f3fc6cd69d680994104d0,1,"PDF74 Section A: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
 P04-Q011,P04,78,A,11,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
 P04-Q012,P04,80,A,12,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
 P04-Q013,P04,80,A,13,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review

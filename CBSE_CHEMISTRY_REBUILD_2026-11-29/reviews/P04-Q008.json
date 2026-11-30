@@ -1,0 +1,44 @@
+{
+  "record_id": "P04-Q008",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper04_questions_001-010",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original English PDF74/76/78 of all ten questions, all options/data/scientific notation. Graph and structural-choice panels preserved as source vectors, opened and compared; original image fallbacks retained. General administrative instructions excluded; source-specific Section A descriptor retained.",
+  "notes": "Full source stem/all four labelled structural options checked. Original vector retains every branch/CH3 attachment in A/D and exact condensed B/C formulas. Expanded first crop bottom to include D methyl subscripts fully; corrected preview reopened and compared. Labels inside panel; do not duplicate as text choices. No structural names or reaction answer substituted.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "826f3f8e99a9fe735ef51dc6e9f1ba72208aaa84a3299956e1a4ae33cde737be",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P04_001-010.json",
+      "sha256": "0f1db32edfde934fa30260a4f5dbc4f971d9a1d0049a0bb021f2bf46bf2b03e7"
+    },
+    {
+      "path": "assets/source_evidence/page_078.png",
+      "sha256": "c78c3d11784547c1e8875d6749347f46dddfab10ce97a2841bc3c5d6f1a10d08"
+    },
+    {
+      "path": "assets/P04-Q008_choices.svg",
+      "sha256": "58f4be40a69c555ff17a9f6959f88584ca7f5764bb514bbd2357f8527dd2ba82"
+    },
+    {
+      "path": "assets/P04-Q008_choices_render.png",
+      "sha256": "77982c88502a73bf0445c8ebee470fee161c804e922d336d7f671bd7718d9089"
+    },
+    {
+      "path": "assets/fallbacks/P04-Q008_choices_source.png",
+      "sha256": "4b77f581122b28c629d2622c7e7fa6b6a3b842a05c8fe9ed25ff87356801cf36"
+    }
+  ],
+  "batch_source": "extraction/batch_P04_001-010.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

@@ -1,0 +1,277 @@
+{
+  "checkpoint": "checkpoint_paper04_questions_001-010",
+  "review_basis": "Complete direct visual comparison with original English PDF74/76/78 of all ten questions, all options/data/scientific notation. Graph and structural-choice panels preserved as source vectors, opened and compared; original image fallbacks retained. General administrative instructions excluded; source-specific Section A descriptor retained.",
+  "extraction_method": "manual source-image transcription with selectable-text draft; original-vector scientific panels",
+  "default_marks_source": "PDF74 Section A: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each.",
+  "section_header": {
+    "section": "A",
+    "printed_heading": "SECTION A",
+    "printed_total": "16×1=16",
+    "question_specific_descriptor": "Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each.",
+    "source_page": 74
+  },
+  "records": [
+    {
+      "record_id": "P04-Q001",
+      "source_pages": [
+        74
+      ],
+      "stem": "The role of a catalyst is to change :",
+      "review_notes": "Complete stem, every labelled option, scientific indices/charges, punctuation and source order compared directly with original page image; no answer or correction added.",
+      "choices": [
+        [
+          "A",
+          "equilibrium constant"
+        ],
+        [
+          "B",
+          "enthalpy of reaction"
+        ],
+        [
+          "C",
+          "Gibbs energy of reaction"
+        ],
+        [
+          "D",
+          "activation energy of reaction"
+        ]
+      ]
+    },
+    {
+      "record_id": "P04-Q002",
+      "source_pages": [
+        74
+      ],
+      "stem": "Which of the following molecules is chiral in nature ?",
+      "review_notes": "Complete stem, every labelled option, scientific indices/charges, punctuation and source order compared directly with original page image; no answer or correction added.",
+      "choices": [
+        [
+          "A",
+          "1-chloropropane"
+        ],
+        [
+          "B",
+          "2-chloropropane"
+        ],
+        [
+          "C",
+          "1-chlorobutane"
+        ],
+        [
+          "D",
+          "2-chlorobutane"
+        ]
+      ]
+    },
+    {
+      "record_id": "P04-Q003",
+      "source_pages": [
+        74
+      ],
+      "stem": "CH₃CH₂OH can be converted to CH₃CHO by :",
+      "review_notes": "Complete stem, every labelled option, scientific indices/charges, punctuation and source order compared directly with original page image; no answer or correction added.",
+      "choices": [
+        [
+          "A",
+          "catalytic hydrogenation"
+        ],
+        [
+          "B",
+          "treatment with LiAlH₄"
+        ],
+        [
+          "C",
+          "treatment with PCC"
+        ],
+        [
+          "D",
+          "treatment with KMnO₄"
+        ]
+      ]
+    },
+    {
+      "record_id": "P04-Q004",
+      "source_pages": [
+        76
+      ],
+      "stem": "The IUPAC name for CH₃ – CH₂ – N(CH₃) – CH₂ – CH₂ – CH₃ is :",
+      "review_notes": "Complete stem, every labelled option, scientific indices/charges, punctuation and source order compared directly with original page image; no answer or correction added.",
+      "choices": [
+        [
+          "A",
+          "N-methylpentan-2-amine"
+        ],
+        [
+          "B",
+          "N-ethyl-N-methylpropan-1-amine"
+        ],
+        [
+          "C",
+          "N,N-diethylpropan-1-amine"
+        ],
+        [
+          "D",
+          "N,N-dimethylpropan-1-amine"
+        ]
+      ]
+    },
+    {
+      "record_id": "P04-Q005",
+      "source_pages": [
+        76
+      ],
+      "stem": "A plot between concentration of reactant [R] and time ‘t’ is shown below. Which of the given order of reaction is indicated by the graph ?",
+      "review_notes": "Whole prompt, options and graph checked; original-vector preview opened and compared: R-axis/up arrow, [R]0 intercept, O origin, Time/right arrow, descending line and k = – slope. No intercept value, extension or answer inferred.",
+      "body_assets": [
+        "assets/P04-Q005_graph.svg"
+      ],
+      "extra_evidence": [
+        "assets/P04-Q005_graph_render.png",
+        "assets/fallbacks/P04-Q005_graph_source.png"
+      ],
+      "choices": [
+        [
+          "A",
+          "Third order"
+        ],
+        [
+          "B",
+          "Second order"
+        ],
+        [
+          "C",
+          "First order"
+        ],
+        [
+          "D",
+          "Zero order"
+        ]
+      ]
+    },
+    {
+      "record_id": "P04-Q006",
+      "source_pages": [
+        76
+      ],
+      "stem": "The treatment of ethyl bromide with alcoholic silver nitrite gives :",
+      "review_notes": "Complete stem, every labelled option, scientific indices/charges, punctuation and source order compared directly with original page image; no answer or correction added.",
+      "choices": [
+        [
+          "A",
+          "ethyl nitrite"
+        ],
+        [
+          "B",
+          "nitroethane"
+        ],
+        [
+          "C",
+          "nitromethane"
+        ],
+        [
+          "D",
+          "ethene"
+        ]
+      ]
+    },
+    {
+      "record_id": "P04-Q007",
+      "source_pages": [
+        76
+      ],
+      "stem": "Which of the following aqueous solutions will have the highest freezing point ?",
+      "review_notes": "Complete stem, every labelled option, scientific indices/charges, punctuation and source order compared directly with original page image; no answer or correction added.",
+      "choices": [
+        [
+          "A",
+          "1·0 M KCl"
+        ],
+        [
+          "B",
+          "1·0 M Na₂SO₄"
+        ],
+        [
+          "C",
+          "1·0 M Glucose"
+        ],
+        [
+          "D",
+          "1·0 M AlCl₃"
+        ]
+      ]
+    },
+    {
+      "record_id": "P04-Q008",
+      "source_pages": [
+        78
+      ],
+      "stem": "Which of the following aldehydes will undergo Cannizzaro reaction ?",
+      "review_notes": "Full source stem/all four labelled structural options checked. Original vector retains every branch/CH3 attachment in A/D and exact condensed B/C formulas. Expanded first crop bottom to include D methyl subscripts fully; corrected preview reopened and compared. Labels inside panel; do not duplicate as text choices. No structural names or reaction answer substituted.",
+      "body_assets": [
+        "assets/P04-Q008_choices.svg"
+      ],
+      "graphic_choice_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "extra_evidence": [
+        "assets/P04-Q008_choices_render.png",
+        "assets/fallbacks/P04-Q008_choices_source.png"
+      ]
+    },
+    {
+      "record_id": "P04-Q009",
+      "source_pages": [
+        78
+      ],
+      "stem": "In which of the following groups are both ions coloured in aqueous solution ?\nI. Cu⁺    II. Ti⁴⁺    III. Co²⁺    IV. Fe²⁺\n[Atomic number : Cu = 29, Ti = 22, Co = 27, Fe = 26]",
+      "review_notes": "Complete stem, every labelled option, scientific indices/charges, punctuation and source order compared directly with original page image; no answer or correction added.",
+      "choices": [
+        [
+          "A",
+          "I and II"
+        ],
+        [
+          "B",
+          "II and III"
+        ],
+        [
+          "C",
+          "III and IV"
+        ],
+        [
+          "D",
+          "I and IV"
+        ]
+      ]
+    },
+    {
+      "record_id": "P04-Q010",
+      "source_pages": [
+        78
+      ],
+      "stem": "CH₃CH₂CHO and CH₃CH₂COOH can be distinguished by :",
+      "review_notes": "Complete stem, every labelled option, scientific indices/charges, punctuation and source order compared directly with original page image; no answer or correction added.",
+      "choices": [
+        [
+          "A",
+          "Sodium bicarbonate test"
+        ],
+        [
+          "B",
+          "Hinsberg test"
+        ],
+        [
+          "C",
+          "Iodoform test"
+        ],
+        [
+          "D",
+          "Lucas test"
+        ]
+      ]
+    }
+  ]
+}

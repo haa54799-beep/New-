@@ -2416,5 +2416,277 @@
     ],
     "review_notes": "Both full alternatives across69/71 compared. Fraction half coefficient, 1·2/0·2×10−2, 60min/318K/log6, 10K/298K, Ea and complete given constants retained. Catalyst Iminus above main arrow explicitly encoded; both proposed steps, slow/fast labels, every charge/species and final two instructions checked. No balancing, kinetic answer or units added. End of English paper checked; no Q34.",
     "ledger_text_sha256": "367291db39d1346bde1423dd9f676ebc9e296c1acaf62e0898a2ee7a63230863"
+  },
+  {
+    "record_id": "P04-Q001",
+    "source_pages": [
+      74
+    ],
+    "stem": "The role of a catalyst is to change :",
+    "review_notes": "Complete stem, every labelled option, scientific indices/charges, punctuation and source order compared directly with original page image; no answer or correction added.",
+    "choices": [
+      [
+        "A",
+        "equilibrium constant"
+      ],
+      [
+        "B",
+        "enthalpy of reaction"
+      ],
+      [
+        "C",
+        "Gibbs energy of reaction"
+      ],
+      [
+        "D",
+        "activation energy of reaction"
+      ]
+    ],
+    "ledger_text_sha256": "856ace3a74342c508783177ea3683fd4320173f8fc2267a2189a9c678dbb88b2"
+  },
+  {
+    "record_id": "P04-Q002",
+    "source_pages": [
+      74
+    ],
+    "stem": "Which of the following molecules is chiral in nature ?",
+    "review_notes": "Complete stem, every labelled option, scientific indices/charges, punctuation and source order compared directly with original page image; no answer or correction added.",
+    "choices": [
+      [
+        "A",
+        "1-chloropropane"
+      ],
+      [
+        "B",
+        "2-chloropropane"
+      ],
+      [
+        "C",
+        "1-chlorobutane"
+      ],
+      [
+        "D",
+        "2-chlorobutane"
+      ]
+    ],
+    "ledger_text_sha256": "86cd743a8eb2cfd9828aa811afec177bfcfa545c3d2e22d5b87c35143d8edc23"
+  },
+  {
+    "record_id": "P04-Q003",
+    "source_pages": [
+      74
+    ],
+    "stem": "CH₃CH₂OH can be converted to CH₃CHO by :",
+    "review_notes": "Complete stem, every labelled option, scientific indices/charges, punctuation and source order compared directly with original page image; no answer or correction added.",
+    "choices": [
+      [
+        "A",
+        "catalytic hydrogenation"
+      ],
+      [
+        "B",
+        "treatment with LiAlH₄"
+      ],
+      [
+        "C",
+        "treatment with PCC"
+      ],
+      [
+        "D",
+        "treatment with KMnO₄"
+      ]
+    ],
+    "ledger_text_sha256": "80ff1e70816ef394f0ed56452139cd0bba7607c64fa9fec92b3ebd602fdb6353"
+  },
+  {
+    "record_id": "P04-Q004",
+    "source_pages": [
+      76
+    ],
+    "stem": "The IUPAC name for CH₃ – CH₂ – N(CH₃) – CH₂ – CH₂ – CH₃ is :",
+    "review_notes": "Complete stem, every labelled option, scientific indices/charges, punctuation and source order compared directly with original page image; no answer or correction added.",
+    "choices": [
+      [
+        "A",
+        "N-methylpentan-2-amine"
+      ],
+      [
+        "B",
+        "N-ethyl-N-methylpropan-1-amine"
+      ],
+      [
+        "C",
+        "N,N-diethylpropan-1-amine"
+      ],
+      [
+        "D",
+        "N,N-dimethylpropan-1-amine"
+      ]
+    ],
+    "ledger_text_sha256": "db144678e9ad2a39d352a9a7a9558c55a7947d6115b7f7bff420dca95bf2e5d4"
+  },
+  {
+    "record_id": "P04-Q005",
+    "source_pages": [
+      76
+    ],
+    "stem": "A plot between concentration of reactant [R] and time ‘t’ is shown below. Which of the given order of reaction is indicated by the graph ?",
+    "review_notes": "Whole prompt, options and graph checked; original-vector preview opened and compared: R-axis/up arrow, [R]0 intercept, O origin, Time/right arrow, descending line and k = – slope. No intercept value, extension or answer inferred.",
+    "body_assets": [
+      "assets/P04-Q005_graph.svg"
+    ],
+    "extra_evidence": [
+      "assets/P04-Q005_graph_render.png",
+      "assets/fallbacks/P04-Q005_graph_source.png"
+    ],
+    "choices": [
+      [
+        "A",
+        "Third order"
+      ],
+      [
+        "B",
+        "Second order"
+      ],
+      [
+        "C",
+        "First order"
+      ],
+      [
+        "D",
+        "Zero order"
+      ]
+    ],
+    "ledger_text_sha256": "3944c35027b066fe1dba5635b67eaf778457589f4c2770552bc1051475a4e9db"
+  },
+  {
+    "record_id": "P04-Q006",
+    "source_pages": [
+      76
+    ],
+    "stem": "The treatment of ethyl bromide with alcoholic silver nitrite gives :",
+    "review_notes": "Complete stem, every labelled option, scientific indices/charges, punctuation and source order compared directly with original page image; no answer or correction added.",
+    "choices": [
+      [
+        "A",
+        "ethyl nitrite"
+      ],
+      [
+        "B",
+        "nitroethane"
+      ],
+      [
+        "C",
+        "nitromethane"
+      ],
+      [
+        "D",
+        "ethene"
+      ]
+    ],
+    "ledger_text_sha256": "dbe9159bcf95aa1b3ba87e8e84c980f46f45c40dada713ce10a5122214cb8d4e"
+  },
+  {
+    "record_id": "P04-Q007",
+    "source_pages": [
+      76
+    ],
+    "stem": "Which of the following aqueous solutions will have the highest freezing point ?",
+    "review_notes": "Complete stem, every labelled option, scientific indices/charges, punctuation and source order compared directly with original page image; no answer or correction added.",
+    "choices": [
+      [
+        "A",
+        "1·0 M KCl"
+      ],
+      [
+        "B",
+        "1·0 M Na₂SO₄"
+      ],
+      [
+        "C",
+        "1·0 M Glucose"
+      ],
+      [
+        "D",
+        "1·0 M AlCl₃"
+      ]
+    ],
+    "ledger_text_sha256": "c8f565b8a4802d2806fade1d4a055c25d68893ea0d4ec3286ded53e74b712f5b"
+  },
+  {
+    "record_id": "P04-Q008",
+    "source_pages": [
+      78
+    ],
+    "stem": "Which of the following aldehydes will undergo Cannizzaro reaction ?",
+    "review_notes": "Full source stem/all four labelled structural options checked. Original vector retains every branch/CH3 attachment in A/D and exact condensed B/C formulas. Expanded first crop bottom to include D methyl subscripts fully; corrected preview reopened and compared. Labels inside panel; do not duplicate as text choices. No structural names or reaction answer substituted.",
+    "body_assets": [
+      "assets/P04-Q008_choices.svg"
+    ],
+    "graphic_choice_labels": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "extra_evidence": [
+      "assets/P04-Q008_choices_render.png",
+      "assets/fallbacks/P04-Q008_choices_source.png"
+    ],
+    "ledger_text_sha256": "826f3f8e99a9fe735ef51dc6e9f1ba72208aaa84a3299956e1a4ae33cde737be"
+  },
+  {
+    "record_id": "P04-Q009",
+    "source_pages": [
+      78
+    ],
+    "stem": "In which of the following groups are both ions coloured in aqueous solution ?\nI. Cu⁺    II. Ti⁴⁺    III. Co²⁺    IV. Fe²⁺\n[Atomic number : Cu = 29, Ti = 22, Co = 27, Fe = 26]",
+    "review_notes": "Complete stem, every labelled option, scientific indices/charges, punctuation and source order compared directly with original page image; no answer or correction added.",
+    "choices": [
+      [
+        "A",
+        "I and II"
+      ],
+      [
+        "B",
+        "II and III"
+      ],
+      [
+        "C",
+        "III and IV"
+      ],
+      [
+        "D",
+        "I and IV"
+      ]
+    ],
+    "ledger_text_sha256": "addca8bca36d7944915a03b19287f4ddbdc90728d04c72308f5f288148b3aa18"
+  },
+  {
+    "record_id": "P04-Q010",
+    "source_pages": [
+      78
+    ],
+    "stem": "CH₃CH₂CHO and CH₃CH₂COOH can be distinguished by :",
+    "review_notes": "Complete stem, every labelled option, scientific indices/charges, punctuation and source order compared directly with original page image; no answer or correction added.",
+    "choices": [
+      [
+        "A",
+        "Sodium bicarbonate test"
+      ],
+      [
+        "B",
+        "Hinsberg test"
+      ],
+      [
+        "C",
+        "Iodoform test"
+      ],
+      [
+        "D",
+        "Lucas test"
+      ]
+    ],
+    "ledger_text_sha256": "13a48c400e21e73c1abb3cde1e43d401ca175040c9d6dc03be0c414088c7c939"
   }
 ]

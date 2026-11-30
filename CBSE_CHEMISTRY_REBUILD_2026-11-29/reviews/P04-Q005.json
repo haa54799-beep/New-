@@ -1,0 +1,44 @@
+{
+  "record_id": "P04-Q005",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper04_questions_001-010",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original English PDF74/76/78 of all ten questions, all options/data/scientific notation. Graph and structural-choice panels preserved as source vectors, opened and compared; original image fallbacks retained. General administrative instructions excluded; source-specific Section A descriptor retained.",
+  "notes": "Whole prompt, options and graph checked; original-vector preview opened and compared: R-axis/up arrow, [R]0 intercept, O origin, Time/right arrow, descending line and k = – slope. No intercept value, extension or answer inferred.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "3944c35027b066fe1dba5635b67eaf778457589f4c2770552bc1051475a4e9db",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P04_001-010.json",
+      "sha256": "0f1db32edfde934fa30260a4f5dbc4f971d9a1d0049a0bb021f2bf46bf2b03e7"
+    },
+    {
+      "path": "assets/source_evidence/page_076.png",
+      "sha256": "7055c2a0935182c5da947c76d8f78da61af5defa6f7f966634adf35f7c5b64b6"
+    },
+    {
+      "path": "assets/P04-Q005_graph.svg",
+      "sha256": "5dc7f39466ea0bc546e599f86926bce6099d3af105e79dad40a054753f33e106"
+    },
+    {
+      "path": "assets/P04-Q005_graph_render.png",
+      "sha256": "10065051f8cf74be2c175df4f2ff12a4345a04e50350a5cd13b5afbe09102725"
+    },
+    {
+      "path": "assets/fallbacks/P04-Q005_graph_source.png",
+      "sha256": "da3831839ffafb04b85e598fc63e802de5580bc541a4de1c6d4c1ba3393235c4"
+    }
+  ],
+  "batch_source": "extraction/batch_P04_001-010.json",
+  "final_export_visual_check": "pending; no final export yet"
+}
