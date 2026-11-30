@@ -1,0 +1,15 @@
+{
+  "checkpoint": "checkpoint_paper07_questions_031-033",
+  "content_commit": "d885a6a3369e0b1b0c804fc08c1f61f06313b29b",
+  "external_backup": "CBSE_CHEMISTRY_RECOVERY_BACKUPS/checkpoint_paper07_questions_031-033.zip",
+  "project_backup": "CBSE_CHEMISTRY_REBUILD_2026-11-29/backups/checkpoint_paper07_questions_031-033.zip",
+  "sha256": "43728007aa29b3db2dcf676ab022f090b8077ebfc3c0c20ddfe09cf8af8d515d",
+  "size_bytes": 468875,
+  "archive_members": 942,
+  "format": "incremental_zip",
+  "parent_archive": "checkpoint_paper07_questions_021-030.zip",
+  "changed_member_count": 19,
+  "archive_reopened_and_all_members_compared": true,
+  "sources": "Originals remain in repository; identity manifest included. Archives omit caches/environments/recursive backups.",
+  "remote": "not yet attempted"
+}
