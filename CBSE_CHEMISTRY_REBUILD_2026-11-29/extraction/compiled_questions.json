@@ -1,0 +1,276 @@
+[
+  {
+    "record_id": "P01-Q001",
+    "source_pages": [
+      5
+    ],
+    "stem": "In case of association, abnormal molar mass of solute will",
+    "choices": [
+      [
+        "A",
+        "increase"
+      ],
+      [
+        "B",
+        "decrease"
+      ],
+      [
+        "C",
+        "remain same"
+      ],
+      [
+        "D",
+        "first increase and then decrease"
+      ]
+    ],
+    "review_notes": "Wording and all four options compared to source. No subparts, table, or diagram.",
+    "ledger_text_sha256": "923b43ef5ab161c6dc1ecce941f83c610593f8994d7f9a7e3aed6b2164925040"
+  },
+  {
+    "record_id": "P01-Q002",
+    "source_pages": [
+      5
+    ],
+    "stem": "Standard electrode potential for Sn⁴⁺/Sn²⁺ couple is +0.15 V and that for the Cr³⁺/Cr couple is –0.74 V. The two couples in their standard states are connected to make a cell. The cell potential will be",
+    "choices": [
+      [
+        "A",
+        "+1.19 V"
+      ],
+      [
+        "B",
+        "+0.89 V"
+      ],
+      [
+        "C",
+        "+0.18 V"
+      ],
+      [
+        "D",
+        "+1.83 V"
+      ]
+    ],
+    "review_notes": "Sn 4+/2+ and Cr 3+ charges, potential signs and all option decimals inspected visually. Superscripts encoded with Unicode as source semantics; use superscript runs in final typesetting.",
+    "ledger_text_sha256": "e2bb74df1003f721b9018a75548336e70bfc5cd3b5969332d2bae56ca5c1ccff"
+  },
+  {
+    "record_id": "P01-Q003",
+    "source_pages": [
+      5
+    ],
+    "stem": "The magnetic moment is associated with its spin angular momentum and orbital angular momentum. Spin only magnetic moment value of Cr³⁺ ion (Atomic no. : Cr = 24) is ________.",
+    "choices": [
+      [
+        "A",
+        "2.87 B.M."
+      ],
+      [
+        "B",
+        "3.87 B.M."
+      ],
+      [
+        "C",
+        "3.47 B.M."
+      ],
+      [
+        "D",
+        "3.57 B.M."
+      ]
+    ],
+    "review_notes": "Both complete stem sentences, charge, Cr atomic number and all B.M. values compared. Underscores encode the printed answer line; their count is not literal source text and must be typeset as a blank rule, not inferred missing words.",
+    "ledger_text_sha256": "b7a99328f5ecea89c596824b1a8f5bebb76a1daca3fbe64d4434ab3480627f85"
+  },
+  {
+    "record_id": "P01-Q004",
+    "source_pages": [
+      5
+    ],
+    "stem": "Acidified KMnO₄ oxidises sulphite to",
+    "choices": [
+      [
+        "A",
+        "S₂O₃²⁻"
+      ],
+      [
+        "B",
+        "S₂O₈²⁻"
+      ],
+      [
+        "C",
+        "SO₂(g)"
+      ],
+      [
+        "D",
+        "SO₄²⁻"
+      ]
+    ],
+    "review_notes": "Every O/S index and 2– superscript compared with page image. Raw OCR is corrupt for these choices and was not accepted. No chemical correction or answer added.",
+    "ledger_text_sha256": "c6e25b2e7b1f29c0bd533d0d1a87ffd8656840331c1482524d7f589473fb015d"
+  },
+  {
+    "record_id": "P01-Q005",
+    "source_pages": [
+      5
+    ],
+    "stem": "The correct IUPAC name of [Pt(NH₃)₂Cl₂]²⁺ is",
+    "choices": [
+      [
+        "A",
+        "Diamminedichloridoplatinum (II)"
+      ],
+      [
+        "B",
+        "Diamminedichloridoplatinum (IV)"
+      ],
+      [
+        "C",
+        "Diamminedichloridoplatinum (0)"
+      ],
+      [
+        "D",
+        "Diamminedichloridoplatinate (IV)"
+      ]
+    ],
+    "review_notes": "NH3 ligand multiplier 2, Cl2 and outside 2+ charge checked. Each printed name retained, including platinate in option D and (0) in C; no nomenclature correction.",
+    "ledger_text_sha256": "3cf78351db2ec8a7b8820e5d11b01d524946f1d91a18306f61e948665b5c58b6"
+  },
+  {
+    "record_id": "P01-Q006",
+    "source_pages": [
+      5
+    ],
+    "stem": "Arrange the following compounds in increasing order of their boiling points :",
+    "body_assets": [
+      "assets/P01-Q006_structures.svg"
+    ],
+    "after_asset_text": "The correct order is",
+    "choices": [
+      [
+        "A",
+        "(ii) < (i) < (iii)"
+      ],
+      [
+        "B",
+        "(i) < (ii) < (iii)"
+      ],
+      [
+        "C",
+        "(iii) < (i) < (ii)"
+      ],
+      [
+        "D",
+        "(iii) < (ii) < (i)"
+      ]
+    ],
+    "review_notes": "All three structure labels, atoms, branches and bond connections compared with enlarged p5 crop; SVG rendered and compared. Option C is (iii)<(i)<(ii), not the OCR's damaged order. Source fallback retained. Three structures are one grouped scientific figure.",
+    "ledger_text_sha256": "bd17ef8f5d4bdf8bf5bbf43ec1f8fa49af8a1cdfc7182a52398b9015baa02a74"
+  },
+  {
+    "record_id": "P01-Q007",
+    "source_pages": [
+      7
+    ],
+    "stem": "Alkyl halides undergoing nucleophilic bimolecular substitution reaction involve",
+    "choices": [
+      [
+        "A",
+        "retention of configuration"
+      ],
+      [
+        "B",
+        "formation of racemic mixture"
+      ],
+      [
+        "C",
+        "inversion of configuration"
+      ],
+      [
+        "D",
+        "formation of carbocation"
+      ]
+    ],
+    "review_notes": "Full two-line stem and option wording compared; no source subscripts or mechanism labels added.",
+    "ledger_text_sha256": "8799b21fc799bcfdc0f98bb5a7a5024624c4756fd1412b5b55e9d34507cffe99"
+  },
+  {
+    "record_id": "P01-Q008",
+    "source_pages": [
+      7
+    ],
+    "stem": "Which is the correct order of acid strength from the following ?",
+    "choices": [
+      [
+        "A",
+        "C₆H₅OH > H₂O > ROH"
+      ],
+      [
+        "B",
+        "C₆H₅OH > ROH > H₂O"
+      ],
+      [
+        "C",
+        "ROH > C₆H₅OH > H₂O"
+      ],
+      [
+        "D",
+        "H₂O > C₆H₅OH > ROH"
+      ]
+    ],
+    "review_notes": "All four ordering sequences and every phenol/water subscript compared visually. Inequalities retained exactly; no sorting by chemistry answer.",
+    "ledger_text_sha256": "8136b8485244fa8817a1cd2de7d05c52e53cd67a244678f2c9a9111618a21db6"
+  },
+  {
+    "record_id": "P01-Q009",
+    "source_pages": [
+      7
+    ],
+    "stem": "The acid formed when propyl magnesium bromide is treated with CO₂ followed by acid hydrolysis is :",
+    "choices": [
+      [
+        "A",
+        "C₃H₇COOH"
+      ],
+      [
+        "B",
+        "C₂H₅COOH"
+      ],
+      [
+        "C",
+        "CH₃COOH"
+      ],
+      [
+        "D",
+        "C₃H₇OH"
+      ]
+    ],
+    "review_notes": "Propyl wording and all formula indices compared. Alcohol distractor in D retained unchanged.",
+    "ledger_text_sha256": "9f69aea535c8b03d494c01288234252b70c1e991bf5ea8d49f072e93360dadc2"
+  },
+  {
+    "record_id": "P01-Q010",
+    "source_pages": [
+      7
+    ],
+    "stem": "The best reagent for converting propanamide into propanamine is ________.",
+    "choices": [
+      [
+        "A",
+        "excess H₂"
+      ],
+      [
+        "B",
+        "Br₂ in aqueous NaOH"
+      ],
+      [
+        "C",
+        "iodine in the presence of red phosphorus"
+      ],
+      [
+        "D",
+        "LiAlH₄ in ether"
+      ]
+    ],
+    "review_notes": "All reagent spellings, capitalization, H/Br indices and complete choices inspected. Underscores encode the printed blank rule, not invented source wording.",
+    "ledger_text_sha256": "4ff41e28844801ab420d87e3c760dc171a78e5a3d41df8f5bece8b4bfa41936e"
+  }
+]

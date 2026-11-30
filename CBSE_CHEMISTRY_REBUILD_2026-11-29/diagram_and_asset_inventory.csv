@@ -1,1 +1,2 @@
 asset_id,record_id,source_page,kind,filename,fallback_filename,comparison_status,notes
+P01-Q006-F01,P01-Q006,5,chemical_structures_group_3,assets/P01-Q006_structures.svg,assets/fallbacks/P01-Q006_structures_source.png,verified_against_source_image,"Three labelled structures, one grouped figure. All atoms/indices/branches/bonds compared with p5 enlarged crop. SVG render separately inspected. Render file: assets/P01-Q006_structures_render.png. Count is one figure / three chemical structures, not three unrelated question figures."

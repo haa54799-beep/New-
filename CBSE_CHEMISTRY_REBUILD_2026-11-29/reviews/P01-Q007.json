@@ -1,0 +1,28 @@
+{
+  "record_id": "P01-Q007",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper01_questions_001-010",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with rendered source PDF pages 5 and 7 in this execution; raw OCR used as a draft only. Q6 enlarged source crop and rendered SVG also inspected.",
+  "notes": "Full two-line stem and option wording compared; no source subscripts or mechanism labels added.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "8799b21fc799bcfdc0f98bb5a7a5024624c4756fd1412b5b55e9d34507cffe99",
+  "evidence_files": [
+    {
+      "path": "assets/source_evidence/page_007.png",
+      "sha256": "4917ce36b8ddc7b765ef0d5d02cb092bb35bf478586272aef84f657a37b65bc8"
+    }
+  ],
+  "batch_source": "extraction/batch_P01_001-010.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

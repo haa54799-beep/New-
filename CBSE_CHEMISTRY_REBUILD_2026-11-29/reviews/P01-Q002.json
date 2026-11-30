@@ -1,0 +1,28 @@
+{
+  "record_id": "P01-Q002",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper01_questions_001-010",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with rendered source PDF pages 5 and 7 in this execution; raw OCR used as a draft only. Q6 enlarged source crop and rendered SVG also inspected.",
+  "notes": "Sn 4+/2+ and Cr 3+ charges, potential signs and all option decimals inspected visually. Superscripts encoded with Unicode as source semantics; use superscript runs in final typesetting.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "e2bb74df1003f721b9018a75548336e70bfc5cd3b5969332d2bae56ca5c1ccff",
+  "evidence_files": [
+    {
+      "path": "assets/source_evidence/page_005.png",
+      "sha256": "addcbf96ba0d8ac295e9bfb1dc89237773ca3d52076389afe52e425e958ff142"
+    }
+  ],
+  "batch_source": "extraction/batch_P01_001-010.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

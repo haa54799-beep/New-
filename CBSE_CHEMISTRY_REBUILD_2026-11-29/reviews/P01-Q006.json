@@ -1,0 +1,32 @@
+{
+  "record_id": "P01-Q006",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper01_questions_001-010",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with rendered source PDF pages 5 and 7 in this execution; raw OCR used as a draft only. Q6 enlarged source crop and rendered SVG also inspected.",
+  "notes": "All three structure labels, atoms, branches and bond connections compared with enlarged p5 crop; SVG rendered and compared. Option C is (iii)<(i)<(ii), not the OCR's damaged order. Source fallback retained. Three structures are one grouped scientific figure.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "bd17ef8f5d4bdf8bf5bbf43ec1f8fa49af8a1cdfc7182a52398b9015baa02a74",
+  "evidence_files": [
+    {
+      "path": "assets/source_evidence/page_005.png",
+      "sha256": "addcbf96ba0d8ac295e9bfb1dc89237773ca3d52076389afe52e425e958ff142"
+    },
+    {
+      "path": "assets/P01-Q006_structures.svg",
+      "sha256": "dc4b0630e8b839525ba481fcf03aa40b2940c462c26127c0841bb4d37c818f28"
+    }
+  ],
+  "batch_source": "extraction/batch_P01_001-010.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

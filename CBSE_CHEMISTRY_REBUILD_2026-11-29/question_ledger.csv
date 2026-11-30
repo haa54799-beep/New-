@@ -1,14 +1,55 @@
 record_id,paper_id,source_pages,original_section,original_question_number,subquestion_labels,extracted_text,extraction_method,asset_references,source_comparison_status,reviewer_status,uncertainty_notes,final_document_location,checkpoint_id,commit_id,marks,marks_source
-P01-Q001,P01,5,A,1,,,OCR + source-image label confirmation,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P01-Q002,P01,5,A,2,,,OCR + source-image label confirmation,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P01-Q003,P01,5,A,3,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P01-Q004,P01,5,A,4,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P01-Q005,P01,5,A,5,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P01-Q006,P01,5,A,6,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P01-Q007,P01,7,A,7,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P01-Q008,P01,7,A,8,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P01-Q009,P01,7,A,9,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P01-Q010,P01,7,A,10,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
+P01-Q001,P01,5,A,1,,"In case of association, abnormal molar mass of solute will
+(A) increase
+(B) decrease
+(C) remain same
+(D) first increase and then decrease",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper01_questions_001-010,1237ad8273969cd12008d63cd1fc41399735f2aa,1,source p5 section A descriptor: each question carries 1 mark
+P01-Q002,P01,5,A,2,,"Standard electrode potential for Sn⁴⁺/Sn²⁺ couple is +0.15 V and that for the Cr³⁺/Cr couple is –0.74 V. The two couples in their standard states are connected to make a cell. The cell potential will be
+(A) +1.19 V
+(B) +0.89 V
+(C) +0.18 V
+(D) +1.83 V",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper01_questions_001-010,1237ad8273969cd12008d63cd1fc41399735f2aa,1,source p5 section A descriptor: each question carries 1 mark
+P01-Q003,P01,5,A,3,,"The magnetic moment is associated with its spin angular momentum and orbital angular momentum. Spin only magnetic moment value of Cr³⁺ ion (Atomic no. : Cr = 24) is ________.
+(A) 2.87 B.M.
+(B) 3.87 B.M.
+(C) 3.47 B.M.
+(D) 3.57 B.M.",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper01_questions_001-010,1237ad8273969cd12008d63cd1fc41399735f2aa,1,source p5 section A descriptor: each question carries 1 mark
+P01-Q004,P01,5,A,4,,"Acidified KMnO₄ oxidises sulphite to
+(A) S₂O₃²⁻
+(B) S₂O₈²⁻
+(C) SO₂(g)
+(D) SO₄²⁻",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper01_questions_001-010,1237ad8273969cd12008d63cd1fc41399735f2aa,1,source p5 section A descriptor: each question carries 1 mark
+P01-Q005,P01,5,A,5,,"The correct IUPAC name of [Pt(NH₃)₂Cl₂]²⁺ is
+(A) Diamminedichloridoplatinum (II)
+(B) Diamminedichloridoplatinum (IV)
+(C) Diamminedichloridoplatinum (0)
+(D) Diamminedichloridoplatinate (IV)",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper01_questions_001-010,1237ad8273969cd12008d63cd1fc41399735f2aa,1,source p5 section A descriptor: each question carries 1 mark
+P01-Q006,P01,5,A,6,,"Arrange the following compounds in increasing order of their boiling points :
+The correct order is
+(A) (ii) < (i) < (iii)
+(B) (i) < (ii) < (iii)
+(C) (iii) < (i) < (ii)
+(D) (iii) < (ii) < (i)",raw OCR draft + manual source-image transcription and complete visual comparison,assets/P01-Q006_structures.svg,source_checked,verified,,,checkpoint_paper01_questions_001-010,1237ad8273969cd12008d63cd1fc41399735f2aa,1,source p5 section A descriptor: each question carries 1 mark
+P01-Q007,P01,7,A,7,,"Alkyl halides undergoing nucleophilic bimolecular substitution reaction involve
+(A) retention of configuration
+(B) formation of racemic mixture
+(C) inversion of configuration
+(D) formation of carbocation",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper01_questions_001-010,1237ad8273969cd12008d63cd1fc41399735f2aa,1,source p5 section A descriptor: each question carries 1 mark
+P01-Q008,P01,7,A,8,,"Which is the correct order of acid strength from the following ?
+(A) C₆H₅OH > H₂O > ROH
+(B) C₆H₅OH > ROH > H₂O
+(C) ROH > C₆H₅OH > H₂O
+(D) H₂O > C₆H₅OH > ROH",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper01_questions_001-010,1237ad8273969cd12008d63cd1fc41399735f2aa,1,source p5 section A descriptor: each question carries 1 mark
+P01-Q009,P01,7,A,9,,"The acid formed when propyl magnesium bromide is treated with CO₂ followed by acid hydrolysis is :
+(A) C₃H₇COOH
+(B) C₂H₅COOH
+(C) CH₃COOH
+(D) C₃H₇OH",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper01_questions_001-010,1237ad8273969cd12008d63cd1fc41399735f2aa,1,source p5 section A descriptor: each question carries 1 mark
+P01-Q010,P01,7,A,10,,"The best reagent for converting propanamide into propanamine is ________.
+(A) excess H₂
+(B) Br₂ in aqueous NaOH
+(C) iodine in the presence of red phosphorus
+(D) LiAlH₄ in ether",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper01_questions_001-010,1237ad8273969cd12008d63cd1fc41399735f2aa,1,source p5 section A descriptor: each question carries 1 mark
 P01-Q011,P01,7,A,11,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
 P01-Q012,P01,7,A,12,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
 P01-Q013,P01,9,A,13,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
