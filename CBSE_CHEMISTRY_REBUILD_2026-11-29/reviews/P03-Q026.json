@@ -1,0 +1,32 @@
+{
+  "record_id": "P03-Q026",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper03_questions_021-030",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison of all ten questions with original English PDF59/61/63/65. All text/subparts/ORs/marks and both entire case passages compared, including question-specific case-section instructions. Q22 three reaction sequences rendered/opened against separately opened original crop; condensed-chain spacing/Cl attachment refined and corrected preview reopened. PDF67 inspected for end boundary: Q31 starts there, not part of this batch.",
+  "notes": "All three criteria and complete ordered source formula lists compared. a says decreasing pKb, not increasing basicity; b/c source omit in and are retained. Ten listed formula occurrences checked individually for C2/C6, NHCH3 vs NH2, parentheses/multiplier2 and OH. Source order retained, not solved.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "bc9cf1d32b10576ad5f181f12023dc103409ed80d1f288abd0c6d54b6f07b647",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P03_021-030.json",
+      "sha256": "6b514bffd142f5420411cd5daa787a8220414da1b29a9b79c9b7faab968c56dc"
+    },
+    {
+      "path": "assets/source_evidence/page_063.png",
+      "sha256": "c1885766cbcea5c2003bed843657069d78d89a84c750ff24e6c9916d6fa249bc"
+    }
+  ],
+  "batch_source": "extraction/batch_P03_021-030.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

@@ -1,0 +1,32 @@
+{
+  "record_id": "P03-Q025",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper03_questions_021-030",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison of all ten questions with original English PDF59/61/63/65. All text/subparts/ORs/marks and both entire case passages compared, including question-specific case-section instructions. Q22 three reaction sequences rendered/opened against separately opened original crop; condensed-chain spacing/Cl attachment refined and corrected preview reopened. PDF67 inspected for end boundary: Q31 starts there, not part of this batch.",
+  "notes": "Entire problem and atomic-mass bracket checked, including27°C,25 g mol inverse and u after each of23/16/1. Apparent molar mass not silently replaced by40. No dissociation percentage, van't Hoff factor or extra data supplied.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "86e678c1fb87f042def6b549c9baf61bf9d7b72eebfe771d8a746340f7be7986",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P03_021-030.json",
+      "sha256": "6b514bffd142f5420411cd5daa787a8220414da1b29a9b79c9b7faab968c56dc"
+    },
+    {
+      "path": "assets/source_evidence/page_063.png",
+      "sha256": "c1885766cbcea5c2003bed843657069d78d89a84c750ff24e6c9916d6fa249bc"
+    }
+  ],
+  "batch_source": "extraction/batch_P03_021-030.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

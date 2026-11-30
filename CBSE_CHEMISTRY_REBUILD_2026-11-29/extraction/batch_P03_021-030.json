@@ -1,0 +1,89 @@
+{
+  "checkpoint":"checkpoint_paper03_questions_021-030",
+  "review_basis":"Complete direct visual comparison of all ten questions with original English PDF59/61/63/65. All text/subparts/ORs/marks and both entire case passages compared, including question-specific case-section instructions. Q22 three reaction sequences rendered/opened against separately opened original crop; condensed-chain spacing/Cl attachment refined and corrected preview reopened. PDF67 inspected for end boundary: Q31 starts there, not part of this batch.",
+  "extraction_method":"manual source-image transcription and complete visual comparison of selectable PDF pages",
+  "section_headers":[{"before_record":"P03-Q022","heading":"SECTION C","source_page":61},{"before_record":"P03-Q029","heading":"SECTION D","source_page":65}],
+  "shared_instructions":[{"id":"P03-CASE29-30","before_record":"P03-Q029","applies_to":["P03-Q029","P03-Q030"],"source_page":65,"text":"The following questions are case-based questions. Read the case carefully and answer the questions that follow.","style":"italic"}],
+  "notation_policy":"Unicode scientific indices/charges and printed middle-dot decimals are retained. S_N2 encodes subscript N with following baseline2. Q22 source hydroxide minus lies above OH: \\overset{−}{OH} retains this typesetting position rather than silently relocating it. E°_{couple} and pK_b are explicit editable math subscript markup. Source grammatical/chemical anomalies and punctuation are not repaired.",
+  "records":[
+    {
+      "record_id":"P03-Q021","source_pages":[59],
+      "stem":"What is meant by essential amino acids ? Why are amino acids amphoteric in nature ?",
+      "marks_source":"PDF p59: printed 2","marks_placements":[{"part":"whole","value":"2"}],
+      "review_notes":"Both complete questions and two terminal question marks checked at bottom of p59. Source essential and amphoteric wording retained. No definitions, amino-acid structures or explanation supplied."
+    },
+    {
+      "record_id":"P03-Q022","source_pages":[61],
+      "stem":"(a) Account for the following :",
+      "body_text":"(i) Allyl chloride is hydrolysed more readily than n-propyl chloride.\n(ii) Isocyanides are formed when alkyl halides are treated with silver cyanide.\n(iii) Methyl chloride reacts faster with \\overset{−}{OH} ion in S_N2 reaction than t-butyl chloride.\nOR\n(b) Complete the following reactions by writing the structural formulae of ‘A’ and ‘B’ :",
+      "body_assets":["assets/P03-Q022_sequences.svg"],
+      "asset_placements":[{"asset":"assets/P03-Q022_sequences.svg","after":"OR branch b prompt"}],
+      "subquestion_labels":"(a)(i);(a)(ii);(a)(iii); OR (b)(i);(b)(ii);(b)(iii)",
+      "marks_source":"PDF p61: a 3; OR b 3","marks_placements":[{"part":"a","value":"3"},{"part":"b","value":"3"}],
+      "extra_evidence":["assets/P03-Q022_sequences_render.png","assets/fallbacks/P03-Q022_sequences_source.png"],
+      "review_notes":"Full a three observations and b three sequences compared. Hydrolysed spelling, allyl/n-propyl, silver cyanide, source hydroxide charge-above placement and subscript N checked. B has propene/HBr above Peroxide below to quoted A then aq.KOH to quotedB; CH3CH2CH(Cl)CH3/alc.KOH above delta below to A then HBr toB; quotedA with Mg to CH3CH2MgCl then H2O above/Hplus below to quotedB with (Main product) caption. Condensed-chain spacing/third-carbon Cl attachment refined, rerendered and corrected preview reopened versus source. All six arrows and printed3/3 retained; no product/reagent inferred."
+    },
+    {
+      "record_id":"P03-Q023","source_pages":[61],
+      "stem":"Calculate the cell voltage of the voltaic cell which is set up by joining following half-cells at 25°C :",
+      "body_text":"Al/Al³⁺ (0·001 M) and Ni/Ni²⁺ (0·1 M)\nGiven : E°_{Ni²⁺/Ni} = – 0·25 V, E°_{Al³⁺/Al} = – 1·66 V",
+      "marks_source":"PDF p61: printed 3","marks_placements":[{"part":"whole","value":"3"}],
+      "review_notes":"Full prompt and both half-cell data lines checked. Al3plus/Ni2plus, 0·001 and 0·1 M, source middle-dot decimals and minus potentials0·25/1·66 retained. Standard couple subscripts explicitly encoded; no F/R/log constants or Nernst calculation added."
+    },
+    {
+      "record_id":"P03-Q024","source_pages":[61],
+      "stem":"Give explanation for each of the following observations :",
+      "body_text":"(a) With the same d-orbital configuration (d⁴), Mn³⁺ ion is an oxidising agent whereas Cr²⁺ ion is a reducing agent.\n(b) Actinoid contraction is greater from element to element than that among lanthanoids.\n(c) Transition metals form large number of interstitial compounds with H, B, C and N.",
+      "subquestion_labels":"(a);(b);(c)",
+      "marks_source":"PDF p61: printed 3","marks_placements":[{"part":"whole","value":"3"}],
+      "review_notes":"All three complete observations compared, including source d4/Mn3plus/Cr2plus, oxidising/reducing distinction, Actinoid vs lanthanoids and complete H/B/C/N list. Source large number without inserted a retained. No configuration corrections or explanatory answers."
+    },
+    {
+      "record_id":"P03-Q025","source_pages":[63],
+      "stem":"An aqueous solution of NaOH was made and its molar mass from the measurement of osmotic pressure at 27°C was found to be 25 g mol⁻¹. Calculate the percentage dissociation of NaOH in this solution.",
+      "body_text":"[Atomic mass : Na = 23 u, O = 16 u, H = 1 u]",
+      "marks_source":"PDF p63: printed 3","marks_placements":[{"part":"whole","value":"3"}],
+      "review_notes":"Entire problem and atomic-mass bracket checked, including27°C,25 g mol inverse and u after each of23/16/1. Apparent molar mass not silently replaced by40. No dissociation percentage, van't Hoff factor or extra data supplied."
+    },
+    {
+      "record_id":"P03-Q026","source_pages":[63],
+      "stem":"Arrange the following compounds as asked :",
+      "body_text":"(a) in decreasing order of pK_b values\nC₂H₅NH₂, (C₂H₅)₂NH, C₆H₅NHCH₃, C₆H₅NH₂\n(b) increasing order of boiling point\nC₂H₅OH, C₂H₅NH₂, (CH₃)₂NH\n(c) increasing order of solubility in water\nC₆H₅NH₂, (C₂H₅)₂NH, C₂H₅NH₂",
+      "subquestion_labels":"(a);(b);(c)",
+      "marks_source":"PDF p63: printed 3","marks_placements":[{"part":"whole","value":"3"}],
+      "review_notes":"All three criteria and complete ordered source formula lists compared. a says decreasing pKb, not increasing basicity; b/c source omit in and are retained. Ten listed formula occurrences checked individually for C2/C6, NHCH3 vs NH2, parentheses/multiplier2 and OH. Source order retained, not solved."
+    },
+    {
+      "record_id":"P03-Q027","source_pages":[63],
+      "stem":"An aromatic compound ‘A’ with molecular formula C₈H₈O gives positive 2,4-DNP test. It gives yellow precipitate. of compound ‘B’ on treatment with sodium hypoiodite. Compound ‘A’ does not react with Tollen’s or Fehling’s reagent; on drastic oxidation with KMnO₄ it forms a carboxylic acid ‘C’. Elucidate the structures of A, B and C. Also give their IUPAC names.",
+      "marks_source":"PDF p63: printed 3","marks_placements":[{"part":"whole","value":"3"}],
+      "review_notes":"Entire six-line identification prompt compared. Preserve source anomalous period after precipitate before of, source Tollen’s spelling and semicolon after reagent. C8H8O,2,4-DNP,sodium hypoiodite,KMnO4 and all labels/name request retained. No inferred compound structures/names or punctuation repair."
+    },
+    {
+      "record_id":"P03-Q028","source_pages":[63],
+      "stem":"(a) Can sodium ethoxide and t-butyl chloride be used for the preparation of t-butyl ethyl ether ? Give suitable explanation. Justify your answer by suggesting the appropriate starting material required for preparation of t-butyl ethyl ether.",
+      "body_text":"(b) Give the IUPAC name of above mentioned ether.",
+      "subquestion_labels":"(a);(b)",
+      "marks_source":"PDF p63: a 2; b 1","marks_placements":[{"part":"a","value":"2"},{"part":"b","value":"1"}],
+      "review_notes":"Full multi-sentence a and b compared. Both appearances of t-butyl ethyl ether and t-butyl chloride, source starting material singular and above mentioned without inserted hyphen retained. Keep printed2/1 marks separate. No Williamson reagent swap or ether name supplied."
+    },
+    {
+      "record_id":"P03-Q029","source_pages":[65],
+      "stem":"According to the generally accepted definition of the ideal solution there are equal interaction forces acting between molecules belonging to the same or different species. (This is equivalent to the statement that the activity of the components equals the concentration.) Strictly speaking, this condition is fulfilled only in exceptional cases for mixtures (optical isomers, isotopic mixtures of an element, hydrocarbon mixtures). It is still usual to talk about ideal solutions as limiting cases in reality since very dilute solutions behave ideally with respect to the solvent. This view is further supported by the fact that Raoult’s law empirically found for describing the behaviour of the solvent in dilute solutions can be deduced thermodynamically via the assumption of ideal behaviour of the solvent.",
+      "body_text":"Answer the following questions :\n(a) Give one example of miscible liquid pair which shows negative deviation from Raoult’s law. What is the reason for such deviation ?\n(b) (i) State Raoult’s law for a solution containing volatile components.\nOR\n(b) (ii) Raoult’s law is a special case of Henry’s law. Comment.\n(c) Write two characteristics of an ideal solution.",
+      "shared_instruction_id":"P03-CASE29-30",
+      "subquestion_labels":"(a);(b)(i); OR (b)(ii);(c)",
+      "marks_source":"PDF p65: a 2; b(i) 1; OR b(ii) 1; c 1","marks_placements":[{"part":"a","value":"2"},{"part":"b(i)","value":"1"},{"part":"b(ii)","value":"1"},{"part":"c","value":"1"}],
+      "review_notes":"Entire ideal-solution case paragraph compared sentence by sentence, both full parentheses retained, including optical/isotopic/hydrocarbon mixtures and limiting-case rationale. Question-specific Answer line and shared case-section descriptor retained. Every subpart/one example/two characteristics request and exact2/1/1/1 marks checked. OR applies only to b. No example, law or explanation added; no wording simplified."
+    },
+    {
+      "record_id":"P03-Q030","source_pages":[65],
+      "stem":"Ribose and 2-deoxyribose have an important role in biology. Among the most important derivatives are those with phosphate groups attached at the 5 position. Mono-, di- and tri-phosphate forms are important, as well as 3·5 cyclic monophosphates. Purines and pyrimidines form an important class of compounds with ribose and deoxyribose. When these purine and pyrimidine derivatives are coupled to a ribose sugar, they are called nucleosides.",
+      "body_text":"Answer the following questions :\n(a) What products would be formed when DNA is hydrolysed ? How is DNA different from RNA with reference to a structure ?\n(b) Differentiate between nucleotide and nucleoside.\n(c) (i) Mention two important functions of nucleic acid.\nOR\n(c) (ii) Name the linkage which joins two nucleotides. Name the base that is found in nucleotide of RNA but not in DNA.",
+      "shared_instruction_id":"P03-CASE29-30",
+      "subquestion_labels":"(a);(b);(c)(i); OR (c)(ii)",
+      "marks_source":"PDF p65: a 2; b 1; c(i) 1; OR c(ii) 1","marks_placements":[{"part":"a","value":"2"},{"part":"b","value":"1"},{"part":"c(i)","value":"1"},{"part":"c(ii)","value":"1"}],
+      "review_notes":"Entire nucleoside case paragraph and all subparts compared. Source prints 5 position without prime and 3·5 with middle dot; neither silently repaired to5-prime or3-prime,5-prime. Preserve source definitions and mono-/di-/tri-phosphate hyphens, a structure wording and singular nucleotide/nucleic acid. OR only for c; both alternatives and2/1/1/1 marks retained. No bases, bond type, hydrolysis products or scientific correction supplied."
+    }
+  ]
+}

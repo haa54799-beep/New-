@@ -1,0 +1,32 @@
+{
+  "record_id": "P03-Q024",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper03_questions_021-030",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison of all ten questions with original English PDF59/61/63/65. All text/subparts/ORs/marks and both entire case passages compared, including question-specific case-section instructions. Q22 three reaction sequences rendered/opened against separately opened original crop; condensed-chain spacing/Cl attachment refined and corrected preview reopened. PDF67 inspected for end boundary: Q31 starts there, not part of this batch.",
+  "notes": "All three complete observations compared, including source d4/Mn3plus/Cr2plus, oxidising/reducing distinction, Actinoid vs lanthanoids and complete H/B/C/N list. Source large number without inserted a retained. No configuration corrections or explanatory answers.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "49d1e17eb2b05e91e580a3cb1a65872c09f4c4f39c9dec05ea0a88ac62a0a21c",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P03_021-030.json",
+      "sha256": "6b514bffd142f5420411cd5daa787a8220414da1b29a9b79c9b7faab968c56dc"
+    },
+    {
+      "path": "assets/source_evidence/page_061.png",
+      "sha256": "25cb32efa77d50b36d1f5e94ca66324764a18805fb1c8c7b096bf9ae2205671d"
+    }
+  ],
+  "batch_source": "extraction/batch_P03_021-030.json",
+  "final_export_visual_check": "pending; no final export yet"
+}
