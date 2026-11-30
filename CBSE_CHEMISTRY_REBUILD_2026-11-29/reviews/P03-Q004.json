@@ -1,0 +1,44 @@
+{
+  "record_id": "P03-Q004",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper03_questions_001-010",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original PDF English pages 51,53,55. Haworth projection and reaction/structural-choice group hand reconstructed, rendered, opened and compared with separately opened original source crops. Haworth initial path closure defect fixed and corrected preview reopened. Selectable source text used as auxiliary spelling/decimal check, not verification substitute.",
+  "notes": "Full two-line prompt and all four numerical options checked. Every ring connection, ring O, numbered carbon1–5 and each up/down CH2OH/H/OH/HO attachment compared against opened original crop. Initial SVG closed a subpath to O instead of C5, creating an incorrect cross-ring bond; path changed to explicit C4→C5 endpoint, rerendered, corrected preview reopened and compared. No carbon6 label, bold wedge or sugar name invented. Figure remains between stem and choices.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "37143de3135d69e418315725e44d6d9ca37f5f6ece713483f8d5b29d00a3d4ca",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P03_001-010.json",
+      "sha256": "11eb03e748ba187c44ea6716bf411b14574f64daab507d1871ddecf737ea5861"
+    },
+    {
+      "path": "assets/source_evidence/page_053.png",
+      "sha256": "36f3a27f9f45a568d95af1bca6728c5aa67de6c8a10cf11c3ef6fe1d5ecea113"
+    },
+    {
+      "path": "assets/P03-Q004_haworth.svg",
+      "sha256": "3d1012dc6f7c12c13930d22ad80176aa6947121ba78cfabf5da4103f18b70cc1"
+    },
+    {
+      "path": "assets/P03-Q004_haworth_render.png",
+      "sha256": "970c474444f7016627eae95ec04fa57dd13d84566a3c3cf211a3dc5cef3e32c6"
+    },
+    {
+      "path": "assets/fallbacks/P03-Q004_haworth_source.png",
+      "sha256": "e3ae1e17f25b38ed2b3983d3d8f758f26520d2bcd6fbd6ef309daa6719c78e97"
+    }
+  ],
+  "batch_source": "extraction/batch_P03_001-010.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

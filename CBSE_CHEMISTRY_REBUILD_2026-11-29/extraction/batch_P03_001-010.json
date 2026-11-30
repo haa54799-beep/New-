@@ -1,0 +1,77 @@
+{
+  "checkpoint":"checkpoint_paper03_questions_001-010",
+  "review_basis":"Complete direct visual comparison with original PDF English pages 51,53,55. Haworth projection and reaction/structural-choice group hand reconstructed, rendered, opened and compared with separately opened original source crops. Haworth initial path closure defect fixed and corrected preview reopened. Selectable source text used as auxiliary spelling/decimal check, not verification substitute.",
+  "extraction_method":"selectable PDF text auxiliary check + manual source-image transcription and complete visual comparison",
+  "default_marks_source":"PDF p51 Section A descriptor: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each.",
+  "section_header":{"section":"A","printed_heading":"SECTION A","printed_total":"16×1=16","question_specific_descriptor":"Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each.","source_page":51},
+  "notation_policy":"Unicode indices/charges encode source scientific typography. E°_{cell} and K_H explicitly encode subscript labels for later editable math rendering. Middle dot in source 1·28 is a printed decimal mark, not multiplication. Graphic choice labels for Q8 appear once inside its SVG panel and must not be replaced by invented chemical-name text.",
+  "records":[
+    {
+      "record_id":"P03-Q001","source_pages":[51],
+      "stem":"In an electrochemical cell, the following reaction takes place :\n2Cu⁺ (aq) + Zn (s) → 2Cu (s) + Zn²⁺ (aq)\nE°_{cell} = 1·28 V\nAs the reaction progresses, what will happen to the overall voltage of the cell ?",
+      "choices":[["A","Voltage will remain constant."],["B","It will decrease as [Zn²⁺] increases."],["C","It will increase as [Cu⁺] increases."],["D","It will increase as [Zn²⁺] increases."]],
+      "review_notes":"Complete prompt/reaction/standard cell data and four options compared. Cu+ is singly charged as printed; Zn2plus and square concentration brackets retained. Source decimal 1·28 middle dot checked with both image and selectable text. Equation and E data must precede the As question, not follow choices. No cell-voltage trend answer added."
+    },
+    {
+      "record_id":"P03-Q002","source_pages":[51],
+      "stem":"Out of Fe³⁺, Sc³⁺, Cr³⁺ and Co³⁺ ions, the one which is colourless in aqueous solution is :",
+      "choices":[["A","Sc³⁺"],["B","Fe³⁺"],["C","Cr³⁺"],["D","Co³⁺"]],
+      "body_text":"[Atomic number : Fe = 26, Sc = 21, Cr = 24, Co = 27]",
+      "review_notes":"All four ions and identical 3plus charges checked. Source options in two columns transcribed in labelled A/B/C/D order, not physical row concatenation. Full atomic-number bracket retained as question-specific data. Colourless spelling and prompt colon preserved."
+    },
+    {
+      "record_id":"P03-Q003","source_pages":[53],
+      "stem":"Hoffmann Bromamide degradation reaction is given by :",
+      "choices":[["A","ArNO₂"],["B","ArNH₂"],["C","ArCONH₂"],["D","ArCH₂NH₂"]],
+      "review_notes":"Source spells Hoffmann with double f and double n, confirmed by image and selectable text; not silently standardized to Hofmann. Four distinct aryl formulas and every subscript checked. No reaction or amide answer supplied."
+    },
+    {
+      "record_id":"P03-Q004","source_pages":[53],
+      "stem":"In the Haworth structure of the following carbohydrate, various carbon atoms have been numbered. The anomeric carbon is numbered as :",
+      "body_assets":["assets/P03-Q004_haworth.svg"],
+      "choices":[["A","1"],["B","2"],["C","3"],["D","5"]],
+      "extra_evidence":["assets/P03-Q004_haworth_render.png","assets/fallbacks/P03-Q004_haworth_source.png"],
+      "review_notes":"Full two-line prompt and all four numerical options checked. Every ring connection, ring O, numbered carbon1–5 and each up/down CH2OH/H/OH/HO attachment compared against opened original crop. Initial SVG closed a subpath to O instead of C5, creating an incorrect cross-ring bond; path changed to explicit C4→C5 endpoint, rerendered, corrected preview reopened and compared. No carbon6 label, bold wedge or sugar name invented. Figure remains between stem and choices."
+    },
+    {
+      "record_id":"P03-Q005","source_pages":[53],
+      "stem":"The value of Henry’s constant K_H is :",
+      "choices":[["A","greater for gases with higher solubility"],["B","greater for gases with lower solubility"],["C","constant for all gases"],["D","not related to the solubility of gases"]],
+      "review_notes":"Henry’s possessive, uppercase H subscript and all four complete solubility/constant statements compared, including higher/lower distinction. No conclusion or definition added."
+    },
+    {
+      "record_id":"P03-Q006","source_pages":[53],
+      "stem":"Out of the following statements, the incorrect statement is :",
+      "emphasis_spans":[{"text":"incorrect","style":"bold_italic"}],
+      "choices":[["A","La is actually an element of transition series."],["B","Zr and Hf have almost identical atomic radii because of lanthanoid contraction."],["C","Ionic radius decreases from La³⁺ to Lu³⁺ ion."],["D","Lanthanoids are radioactive in nature."]],
+      "review_notes":"Negative incorrect emphasis explicitly retained for later styling. All full option statements checked, including lanthanoid contraction line continuation, La/Lu3plus and the source scientifically false distractor. No answer, correction or inserted quantifier."
+    },
+    {
+      "record_id":"P03-Q007","source_pages":[55],
+      "stem":"Out of 2-Bromobutane, 1-Bromobutane, 2-Bromopropane and 1-Bromopropane, the molecule which is chiral in nature is :",
+      "choices":[["A","2-Bromobutane"],["B","1-Bromobutane"],["C","2-Bromopropane"],["D","1-Bromopropane"]],
+      "review_notes":"Complete two-line compound list and repeated four options compared. Source hyphen glyphs rather than P02's en dashes retained. Chiral, not achiral, and all locants checked. Distinct repeated question occurrence preserved."
+    },
+    {
+      "record_id":"P03-Q008","source_pages":[55],
+      "stem":"In the given reaction sequence, the structure of Y would be :",
+      "body_assets":["assets/P03-Q008_sequence_choices.svg"],
+      "graphic_choice_labels":["A","B","C","D"],
+      "graphic_choice_policy":"All four labelled structural choices are printed within the SVG after the reaction sequence. Render them once, not empty text choices or substituted chemical names.",
+      "extra_evidence":["assets/P03-Q008_sequence_choices_render.png","assets/fallbacks/P03-Q008_sequence_choices_source.png"],
+      "review_notes":"Source sequence and all structural options checked as one panel: aniline ring/NH2 and (Aniline) caption; NaNO2 above/HCl and 0–5°C below first right arrow to X; C2H5OH above second right arrow to Y. Choices A OH-substituted benzene, B benzene, C NO2-substituted benzene, D N2plus/Clminus-substituted benzene, all with original alternating double-bond orientation, attachment site and charge placement. SVG rendered/opened and compared against separately opened original crop. Names in this review note are descriptive only, not replacements for source diagrams. No intermediate/product inferred."
+    },
+    {
+      "record_id":"P03-Q009","source_pages":[55],
+      "stem":"The product of the oxidation of I⁻ with MnO₄⁻ in alkaline medium is :",
+      "choices":[["A","IO₄⁻"],["B","I₂"],["C","IO⁻"],["D","IO₃⁻"]],
+      "review_notes":"Iodide capital I, MnO4 minus, alkaline medium and four iodine options checked, including unsubscripted IOminus vs IO3minus/IO4minus and neutral I2. No oxidation product selected or chemistry-based repair."
+    },
+    {
+      "record_id":"P03-Q010","source_pages":[55],
+      "stem":"Polyhalogen compounds have wide application in industries and agriculture. DDT is also a very important polyhalogen compound. It is a :",
+      "choices":[["A","greenhouse gas"],["B","fertilizer"],["C","biodegradable insecticide"],["D","non-biodegradable insecticide"]],
+      "review_notes":"Full two-line prompt, DDT capitals and all four options compared. Preserve singular application, fertilizer spelling and D non-biodegradable hyphen. No pesticide facts or answer appended."
+    }
+  ]
+}

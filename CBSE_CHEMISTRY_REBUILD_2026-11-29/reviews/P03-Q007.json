@@ -1,0 +1,32 @@
+{
+  "record_id": "P03-Q007",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper03_questions_001-010",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original PDF English pages 51,53,55. Haworth projection and reaction/structural-choice group hand reconstructed, rendered, opened and compared with separately opened original source crops. Haworth initial path closure defect fixed and corrected preview reopened. Selectable source text used as auxiliary spelling/decimal check, not verification substitute.",
+  "notes": "Complete two-line compound list and repeated four options compared. Source hyphen glyphs rather than P02's en dashes retained. Chiral, not achiral, and all locants checked. Distinct repeated question occurrence preserved.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "9fa37639bbbbf143382f66ac4086563d45959bef7614578190cb770ad40c56d8",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P03_001-010.json",
+      "sha256": "11eb03e748ba187c44ea6716bf411b14574f64daab507d1871ddecf737ea5861"
+    },
+    {
+      "path": "assets/source_evidence/page_055.png",
+      "sha256": "86316cefaef1f33dd476f39251e5dc8d13ae8c4a28c3323e925e0c01f5f6b177"
+    }
+  ],
+  "batch_source": "extraction/batch_P03_001-010.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

@@ -1,0 +1,32 @@
+{
+  "record_id": "P03-Q001",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper03_questions_001-010",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original PDF English pages 51,53,55. Haworth projection and reaction/structural-choice group hand reconstructed, rendered, opened and compared with separately opened original source crops. Haworth initial path closure defect fixed and corrected preview reopened. Selectable source text used as auxiliary spelling/decimal check, not verification substitute.",
+  "notes": "Complete prompt/reaction/standard cell data and four options compared. Cu+ is singly charged as printed; Zn2plus and square concentration brackets retained. Source decimal 1·28 middle dot checked with both image and selectable text. Equation and E data must precede the As question, not follow choices. No cell-voltage trend answer added.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "1091f97ae10b5170fd8bef89768a6b7f0812e13cd0da270f2f8e52a6447aaf4e",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P03_001-010.json",
+      "sha256": "11eb03e748ba187c44ea6716bf411b14574f64daab507d1871ddecf737ea5861"
+    },
+    {
+      "path": "assets/source_evidence/page_051.png",
+      "sha256": "01b340c9a34c373b30303723b0a7950110db72776d687716df731c2eb6502cc0"
+    }
+  ],
+  "batch_source": "extraction/batch_P03_001-010.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

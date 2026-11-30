@@ -1,0 +1,44 @@
+{
+  "record_id": "P03-Q008",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper03_questions_001-010",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original PDF English pages 51,53,55. Haworth projection and reaction/structural-choice group hand reconstructed, rendered, opened and compared with separately opened original source crops. Haworth initial path closure defect fixed and corrected preview reopened. Selectable source text used as auxiliary spelling/decimal check, not verification substitute.",
+  "notes": "Source sequence and all structural options checked as one panel: aniline ring/NH2 and (Aniline) caption; NaNO2 above/HCl and 0–5°C below first right arrow to X; C2H5OH above second right arrow to Y. Choices A OH-substituted benzene, B benzene, C NO2-substituted benzene, D N2plus/Clminus-substituted benzene, all with original alternating double-bond orientation, attachment site and charge placement. SVG rendered/opened and compared against separately opened original crop. Names in this review note are descriptive only, not replacements for source diagrams. No intermediate/product inferred.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "0e7b2da97ffd0d271a82aaa253d508f07af855d62ac4b18742f080d046635db9",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P03_001-010.json",
+      "sha256": "11eb03e748ba187c44ea6716bf411b14574f64daab507d1871ddecf737ea5861"
+    },
+    {
+      "path": "assets/source_evidence/page_055.png",
+      "sha256": "86316cefaef1f33dd476f39251e5dc8d13ae8c4a28c3323e925e0c01f5f6b177"
+    },
+    {
+      "path": "assets/P03-Q008_sequence_choices.svg",
+      "sha256": "7d8cf866b4cbd193d239e45fb2efa5ef481b67e35925af8b8ec6c4a6e7556ba8"
+    },
+    {
+      "path": "assets/P03-Q008_sequence_choices_render.png",
+      "sha256": "4d81d18ec5ab524b4ab21f5c5b4c3ff3c85faf43487d4eccc785f62eceba9593"
+    },
+    {
+      "path": "assets/fallbacks/P03-Q008_sequence_choices_source.png",
+      "sha256": "61c84b29006499f12c6f70a4b0d3f449feddb18c21ceb6ff364a28b46c37126b"
+    }
+  ],
+  "batch_source": "extraction/batch_P03_001-010.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

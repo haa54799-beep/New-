@@ -315,16 +315,56 @@ OR
 (b) Give a simple chemical test to distinguish between butan–1–ol and butan–2–ol.
 (c) Arrange the following in increasing order of acid strength :
 phenol, ethanol, water",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_031-033,c0b8a846ce593b8e5c77e0ef760e4ccb97e92c09,5,PDF p47: A 5; B 3 + 1 + 1 = 5
-P03-Q001,P03,51,A,1,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P03-Q002,P03,51,A,2,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P03-Q003,P03,53,A,3,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P03-Q004,P03,53,A,4,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P03-Q005,P03,53,A,5,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P03-Q006,P03,53,A,6,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P03-Q007,P03,55,A,7,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P03-Q008,P03,55,A,8,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P03-Q009,P03,55,A,9,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P03-Q010,P03,55,A,10,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
+P03-Q001,P03,51,A,1,,"In an electrochemical cell, the following reaction takes place :
+2Cu⁺ (aq) + Zn (s) → 2Cu (s) + Zn²⁺ (aq)
+E°_{cell} = 1·28 V
+As the reaction progresses, what will happen to the overall voltage of the cell ?
+(A) Voltage will remain constant.
+(B) It will decrease as [Zn²⁺] increases.
+(C) It will increase as [Cu⁺] increases.
+(D) It will increase as [Zn²⁺] increases.",selectable PDF text auxiliary check + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper03_questions_001-010,d33a8804e5b32f5cae1d7648eef650dc3f095358,1,"PDF p51 Section A descriptor: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P03-Q002,P03,51,A,2,,"Out of Fe³⁺, Sc³⁺, Cr³⁺ and Co³⁺ ions, the one which is colourless in aqueous solution is :
+(A) Sc³⁺
+(B) Fe³⁺
+(C) Cr³⁺
+(D) Co³⁺
+[Atomic number : Fe = 26, Sc = 21, Cr = 24, Co = 27]",selectable PDF text auxiliary check + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper03_questions_001-010,d33a8804e5b32f5cae1d7648eef650dc3f095358,1,"PDF p51 Section A descriptor: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P03-Q003,P03,53,A,3,,"Hoffmann Bromamide degradation reaction is given by :
+(A) ArNO₂
+(B) ArNH₂
+(C) ArCONH₂
+(D) ArCH₂NH₂",selectable PDF text auxiliary check + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper03_questions_001-010,d33a8804e5b32f5cae1d7648eef650dc3f095358,1,"PDF p51 Section A descriptor: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P03-Q004,P03,53,A,4,,"In the Haworth structure of the following carbohydrate, various carbon atoms have been numbered. The anomeric carbon is numbered as :
+(A) 1
+(B) 2
+(C) 3
+(D) 5",selectable PDF text auxiliary check + manual source-image transcription and complete visual comparison,assets/P03-Q004_haworth.svg,source_checked,verified,,,checkpoint_paper03_questions_001-010,d33a8804e5b32f5cae1d7648eef650dc3f095358,1,"PDF p51 Section A descriptor: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P03-Q005,P03,53,A,5,,"The value of Henry’s constant K_H is :
+(A) greater for gases with higher solubility
+(B) greater for gases with lower solubility
+(C) constant for all gases
+(D) not related to the solubility of gases",selectable PDF text auxiliary check + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper03_questions_001-010,d33a8804e5b32f5cae1d7648eef650dc3f095358,1,"PDF p51 Section A descriptor: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P03-Q006,P03,53,A,6,,"Out of the following statements, the incorrect statement is :
+(A) La is actually an element of transition series.
+(B) Zr and Hf have almost identical atomic radii because of lanthanoid contraction.
+(C) Ionic radius decreases from La³⁺ to Lu³⁺ ion.
+(D) Lanthanoids are radioactive in nature.",selectable PDF text auxiliary check + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper03_questions_001-010,d33a8804e5b32f5cae1d7648eef650dc3f095358,1,"PDF p51 Section A descriptor: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P03-Q007,P03,55,A,7,,"Out of 2-Bromobutane, 1-Bromobutane, 2-Bromopropane and 1-Bromopropane, the molecule which is chiral in nature is :
+(A) 2-Bromobutane
+(B) 1-Bromobutane
+(C) 2-Bromopropane
+(D) 1-Bromopropane",selectable PDF text auxiliary check + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper03_questions_001-010,d33a8804e5b32f5cae1d7648eef650dc3f095358,1,"PDF p51 Section A descriptor: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P03-Q008,P03,55,A,8,,"In the given reaction sequence, the structure of Y would be :",selectable PDF text auxiliary check + manual source-image transcription and complete visual comparison,assets/P03-Q008_sequence_choices.svg,source_checked,verified,,,checkpoint_paper03_questions_001-010,d33a8804e5b32f5cae1d7648eef650dc3f095358,1,"PDF p51 Section A descriptor: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P03-Q009,P03,55,A,9,,"The product of the oxidation of I⁻ with MnO₄⁻ in alkaline medium is :
+(A) IO₄⁻
+(B) I₂
+(C) IO⁻
+(D) IO₃⁻",selectable PDF text auxiliary check + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper03_questions_001-010,d33a8804e5b32f5cae1d7648eef650dc3f095358,1,"PDF p51 Section A descriptor: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
+P03-Q010,P03,55,A,10,,"Polyhalogen compounds have wide application in industries and agriculture. DDT is also a very important polyhalogen compound. It is a :
+(A) greenhouse gas
+(B) fertilizer
+(C) biodegradable insecticide
+(D) non-biodegradable insecticide",selectable PDF text auxiliary check + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper03_questions_001-010,d33a8804e5b32f5cae1d7648eef650dc3f095358,1,"PDF p51 Section A descriptor: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
 P03-Q011,P03,57,A,11,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
 P03-Q012,P03,57,A,12,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
 P03-Q013,P03,57,A,13,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review

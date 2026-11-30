@@ -1548,5 +1548,285 @@
     ],
     "review_notes": "Full organic identification passage checked, including C2H6O, CrO3, iodine/aqueous NaOH, yellow precipitate, 413 K, conc H2SO4, excess HI and all five quoted labels. Complete OR branch with repeated 33 copied; all three reaction subparts, H2O2/OHminus slash, B2H6, t-butoxide and CH3Cl checked. Both alcohol names and ordered phenol/ethanol/water list retained with no final period inserted. No identification, structures, reactions, test or ordering solution supplied. Full English end-of-paper inspected; no additional question after c.",
     "ledger_text_sha256": "71962da20b5b33be8b5b703e3da9f0ebd4c2af7448157b4443127a038078fe0b"
+  },
+  {
+    "record_id": "P03-Q001",
+    "source_pages": [
+      51
+    ],
+    "stem": "In an electrochemical cell, the following reaction takes place :\n2Cu⁺ (aq) + Zn (s) → 2Cu (s) + Zn²⁺ (aq)\nE°_{cell} = 1·28 V\nAs the reaction progresses, what will happen to the overall voltage of the cell ?",
+    "choices": [
+      [
+        "A",
+        "Voltage will remain constant."
+      ],
+      [
+        "B",
+        "It will decrease as [Zn²⁺] increases."
+      ],
+      [
+        "C",
+        "It will increase as [Cu⁺] increases."
+      ],
+      [
+        "D",
+        "It will increase as [Zn²⁺] increases."
+      ]
+    ],
+    "review_notes": "Complete prompt/reaction/standard cell data and four options compared. Cu+ is singly charged as printed; Zn2plus and square concentration brackets retained. Source decimal 1·28 middle dot checked with both image and selectable text. Equation and E data must precede the As question, not follow choices. No cell-voltage trend answer added.",
+    "ledger_text_sha256": "1091f97ae10b5170fd8bef89768a6b7f0812e13cd0da270f2f8e52a6447aaf4e"
+  },
+  {
+    "record_id": "P03-Q002",
+    "source_pages": [
+      51
+    ],
+    "stem": "Out of Fe³⁺, Sc³⁺, Cr³⁺ and Co³⁺ ions, the one which is colourless in aqueous solution is :",
+    "choices": [
+      [
+        "A",
+        "Sc³⁺"
+      ],
+      [
+        "B",
+        "Fe³⁺"
+      ],
+      [
+        "C",
+        "Cr³⁺"
+      ],
+      [
+        "D",
+        "Co³⁺"
+      ]
+    ],
+    "body_text": "[Atomic number : Fe = 26, Sc = 21, Cr = 24, Co = 27]",
+    "review_notes": "All four ions and identical 3plus charges checked. Source options in two columns transcribed in labelled A/B/C/D order, not physical row concatenation. Full atomic-number bracket retained as question-specific data. Colourless spelling and prompt colon preserved.",
+    "ledger_text_sha256": "ddb46b514aa85bbd8da54b798de2cec2020233951b5427d371d31028cfd0462e"
+  },
+  {
+    "record_id": "P03-Q003",
+    "source_pages": [
+      53
+    ],
+    "stem": "Hoffmann Bromamide degradation reaction is given by :",
+    "choices": [
+      [
+        "A",
+        "ArNO₂"
+      ],
+      [
+        "B",
+        "ArNH₂"
+      ],
+      [
+        "C",
+        "ArCONH₂"
+      ],
+      [
+        "D",
+        "ArCH₂NH₂"
+      ]
+    ],
+    "review_notes": "Source spells Hoffmann with double f and double n, confirmed by image and selectable text; not silently standardized to Hofmann. Four distinct aryl formulas and every subscript checked. No reaction or amide answer supplied.",
+    "ledger_text_sha256": "6bca01e8e1826c0cc2066e1e67c0ba683885201434239b72c3615600c3247f08"
+  },
+  {
+    "record_id": "P03-Q004",
+    "source_pages": [
+      53
+    ],
+    "stem": "In the Haworth structure of the following carbohydrate, various carbon atoms have been numbered. The anomeric carbon is numbered as :",
+    "body_assets": [
+      "assets/P03-Q004_haworth.svg"
+    ],
+    "choices": [
+      [
+        "A",
+        "1"
+      ],
+      [
+        "B",
+        "2"
+      ],
+      [
+        "C",
+        "3"
+      ],
+      [
+        "D",
+        "5"
+      ]
+    ],
+    "extra_evidence": [
+      "assets/P03-Q004_haworth_render.png",
+      "assets/fallbacks/P03-Q004_haworth_source.png"
+    ],
+    "review_notes": "Full two-line prompt and all four numerical options checked. Every ring connection, ring O, numbered carbon1–5 and each up/down CH2OH/H/OH/HO attachment compared against opened original crop. Initial SVG closed a subpath to O instead of C5, creating an incorrect cross-ring bond; path changed to explicit C4→C5 endpoint, rerendered, corrected preview reopened and compared. No carbon6 label, bold wedge or sugar name invented. Figure remains between stem and choices.",
+    "ledger_text_sha256": "37143de3135d69e418315725e44d6d9ca37f5f6ece713483f8d5b29d00a3d4ca"
+  },
+  {
+    "record_id": "P03-Q005",
+    "source_pages": [
+      53
+    ],
+    "stem": "The value of Henry’s constant K_H is :",
+    "choices": [
+      [
+        "A",
+        "greater for gases with higher solubility"
+      ],
+      [
+        "B",
+        "greater for gases with lower solubility"
+      ],
+      [
+        "C",
+        "constant for all gases"
+      ],
+      [
+        "D",
+        "not related to the solubility of gases"
+      ]
+    ],
+    "review_notes": "Henry’s possessive, uppercase H subscript and all four complete solubility/constant statements compared, including higher/lower distinction. No conclusion or definition added.",
+    "ledger_text_sha256": "97e2df0819ccb7bd1933193fb164920280e22e4e833b6ea7ac151b1423ccb965"
+  },
+  {
+    "record_id": "P03-Q006",
+    "source_pages": [
+      53
+    ],
+    "stem": "Out of the following statements, the incorrect statement is :",
+    "emphasis_spans": [
+      {
+        "text": "incorrect",
+        "style": "bold_italic"
+      }
+    ],
+    "choices": [
+      [
+        "A",
+        "La is actually an element of transition series."
+      ],
+      [
+        "B",
+        "Zr and Hf have almost identical atomic radii because of lanthanoid contraction."
+      ],
+      [
+        "C",
+        "Ionic radius decreases from La³⁺ to Lu³⁺ ion."
+      ],
+      [
+        "D",
+        "Lanthanoids are radioactive in nature."
+      ]
+    ],
+    "review_notes": "Negative incorrect emphasis explicitly retained for later styling. All full option statements checked, including lanthanoid contraction line continuation, La/Lu3plus and the source scientifically false distractor. No answer, correction or inserted quantifier.",
+    "ledger_text_sha256": "bb64d1c60a7af3fe8e4b6e204b0d8d81240dfa4e308196e6569a1a3121d49004"
+  },
+  {
+    "record_id": "P03-Q007",
+    "source_pages": [
+      55
+    ],
+    "stem": "Out of 2-Bromobutane, 1-Bromobutane, 2-Bromopropane and 1-Bromopropane, the molecule which is chiral in nature is :",
+    "choices": [
+      [
+        "A",
+        "2-Bromobutane"
+      ],
+      [
+        "B",
+        "1-Bromobutane"
+      ],
+      [
+        "C",
+        "2-Bromopropane"
+      ],
+      [
+        "D",
+        "1-Bromopropane"
+      ]
+    ],
+    "review_notes": "Complete two-line compound list and repeated four options compared. Source hyphen glyphs rather than P02's en dashes retained. Chiral, not achiral, and all locants checked. Distinct repeated question occurrence preserved.",
+    "ledger_text_sha256": "9fa37639bbbbf143382f66ac4086563d45959bef7614578190cb770ad40c56d8"
+  },
+  {
+    "record_id": "P03-Q008",
+    "source_pages": [
+      55
+    ],
+    "stem": "In the given reaction sequence, the structure of Y would be :",
+    "body_assets": [
+      "assets/P03-Q008_sequence_choices.svg"
+    ],
+    "graphic_choice_labels": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "graphic_choice_policy": "All four labelled structural choices are printed within the SVG after the reaction sequence. Render them once, not empty text choices or substituted chemical names.",
+    "extra_evidence": [
+      "assets/P03-Q008_sequence_choices_render.png",
+      "assets/fallbacks/P03-Q008_sequence_choices_source.png"
+    ],
+    "review_notes": "Source sequence and all structural options checked as one panel: aniline ring/NH2 and (Aniline) caption; NaNO2 above/HCl and 0–5°C below first right arrow to X; C2H5OH above second right arrow to Y. Choices A OH-substituted benzene, B benzene, C NO2-substituted benzene, D N2plus/Clminus-substituted benzene, all with original alternating double-bond orientation, attachment site and charge placement. SVG rendered/opened and compared against separately opened original crop. Names in this review note are descriptive only, not replacements for source diagrams. No intermediate/product inferred.",
+    "ledger_text_sha256": "0e7b2da97ffd0d271a82aaa253d508f07af855d62ac4b18742f080d046635db9"
+  },
+  {
+    "record_id": "P03-Q009",
+    "source_pages": [
+      55
+    ],
+    "stem": "The product of the oxidation of I⁻ with MnO₄⁻ in alkaline medium is :",
+    "choices": [
+      [
+        "A",
+        "IO₄⁻"
+      ],
+      [
+        "B",
+        "I₂"
+      ],
+      [
+        "C",
+        "IO⁻"
+      ],
+      [
+        "D",
+        "IO₃⁻"
+      ]
+    ],
+    "review_notes": "Iodide capital I, MnO4 minus, alkaline medium and four iodine options checked, including unsubscripted IOminus vs IO3minus/IO4minus and neutral I2. No oxidation product selected or chemistry-based repair.",
+    "ledger_text_sha256": "546de70d33b104e2c8e01d5a6156a5c753a00a089ef9bd7f7d05c502511bc506"
+  },
+  {
+    "record_id": "P03-Q010",
+    "source_pages": [
+      55
+    ],
+    "stem": "Polyhalogen compounds have wide application in industries and agriculture. DDT is also a very important polyhalogen compound. It is a :",
+    "choices": [
+      [
+        "A",
+        "greenhouse gas"
+      ],
+      [
+        "B",
+        "fertilizer"
+      ],
+      [
+        "C",
+        "biodegradable insecticide"
+      ],
+      [
+        "D",
+        "non-biodegradable insecticide"
+      ]
+    ],
+    "review_notes": "Full two-line prompt, DDT capitals and all four options compared. Preserve singular application, fertilizer spelling and D non-biodegradable hyphen. No pesticide facts or answer appended.",
+    "ledger_text_sha256": "4e09ffd9fb82bbf69202293cf1af98cf63ed93db4ffd5eda3544fddc1a766a38"
   }
 ]

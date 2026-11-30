@@ -1,0 +1,32 @@
+{
+  "record_id": "P03-Q003",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper03_questions_001-010",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original PDF English pages 51,53,55. Haworth projection and reaction/structural-choice group hand reconstructed, rendered, opened and compared with separately opened original source crops. Haworth initial path closure defect fixed and corrected preview reopened. Selectable source text used as auxiliary spelling/decimal check, not verification substitute.",
+  "notes": "Source spells Hoffmann with double f and double n, confirmed by image and selectable text; not silently standardized to Hofmann. Four distinct aryl formulas and every subscript checked. No reaction or amide answer supplied.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "6bca01e8e1826c0cc2066e1e67c0ba683885201434239b72c3615600c3247f08",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P03_001-010.json",
+      "sha256": "11eb03e748ba187c44ea6716bf411b14574f64daab507d1871ddecf737ea5861"
+    },
+    {
+      "path": "assets/source_evidence/page_053.png",
+      "sha256": "36f3a27f9f45a568d95af1bca6728c5aa67de6c8a10cf11c3ef6fe1d5ecea113"
+    }
+  ],
+  "batch_source": "extraction/batch_P03_001-010.json",
+  "final_export_visual_check": "pending; no final export yet"
+}
