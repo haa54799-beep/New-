@@ -1,0 +1,56 @@
+{
+  "record_id": "P03-Q031",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper03_questions_031-033",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with source English PDF67/69/71. All three parents, lower-case OR branches, nested labels, data, formulas, marks and continuation pages compared. Q31 six source reaction diagrams preserved in two clipped original-vector panels, rendered/opened and compared with full source image. Source-vector preservation is not claimed as a hand redraw.",
+  "notes": "Both full alternatives and all ten one-mark placements compared. Six reaction prompts retain original paths/glyphs: semicarbazide cyclohexanone; dimethylcadmium/acetyl chloride; benzoyl chloride/H2/Pd–BaSO4; ethylbenzene/oxidation/acid; exocyclic CH2 to CHO ring; ring ketone+CHO/Tollens reagent. All unknowns remain unknown; no product/reagent supplied. Source-vector panels directly rendered and inspected, not synthesized/chemistry-repaired. Full conversion/test wording and original capitalization retained.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "30054c7866470c88dd11d1955b0881cb0609a4fc30fd5f8bcf62420be1fba12b",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P03_031-033.json",
+      "sha256": "cf023ec19ee1ac51727cb1be6f833d09e7a8e4e1db792c44686bbcab3e562e8f"
+    },
+    {
+      "path": "assets/source_evidence/page_067.png",
+      "sha256": "91862462c974351552a6de3983c88e4f2f52befb1702d4e06da918fd27075279"
+    },
+    {
+      "path": "assets/P03-Q031_ai.svg",
+      "sha256": "a3fdb356e53a8e8c805358471121ca8e95df3ca0f121c18a700f57b608396517"
+    },
+    {
+      "path": "assets/P03-Q031_bi.svg",
+      "sha256": "fa6a2580f33cd3499232879209ca6937bfe6fb7ccd6bf5b42e7dded249ca84e2"
+    },
+    {
+      "path": "assets/P03-Q031_ai_render.png",
+      "sha256": "d81988d2a06f5f6eaea23b0c2df4009a62544fd9ce81ab81b41e38f3c6559454"
+    },
+    {
+      "path": "assets/P03-Q031_bi_render.png",
+      "sha256": "a52a1973b36156055d966165628cb69cdaca48702d329161a79ab55008773be4"
+    },
+    {
+      "path": "assets/fallbacks/P03-Q031_ai_source.png",
+      "sha256": "4cc09201ab41cad7f9591dd2ce1115e28924a39373619652af439930a1145d4a"
+    },
+    {
+      "path": "assets/fallbacks/P03-Q031_bi_source.png",
+      "sha256": "cb88b9efd4bb13d181212f8861a08af89cb5fc9ca963398a7adee37c39a8ec54"
+    }
+  ],
+  "batch_source": "extraction/batch_P03_031-033.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

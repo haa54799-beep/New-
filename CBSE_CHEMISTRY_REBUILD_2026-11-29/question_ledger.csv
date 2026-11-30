@@ -437,9 +437,46 @@ Answer the following questions :
 (c) (i) Mention two important functions of nucleic acid.
 OR
 (c) (ii) Name the linkage which joins two nucleotides. Name the base that is found in nucleotide of RNA but not in DNA.",manual source-image transcription and complete visual comparison of selectable PDF pages,,source_checked,verified,,,checkpoint_paper03_questions_021-030,029d7b21e79343e13b6f3a8719ad09f45da35da3,4,PDF p65: a 2; b 1; c(i) 1; OR c(ii) 1
-P03-Q031,P03,67,E,31,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review
-P03-Q032,P03,69,E,32,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review
-P03-Q033,P03,69,E,33,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review
+P03-Q031,P03,67,E,31,(a)(i)(I–III);(a)(ii)(I–II); OR (b)(i)(I–III);(b)(ii)(I–II),"(a) (i) Complete the following reactions by writing the structure of the main products :
+(ii) Give simple chemical test to distinguish between the following pairs of compounds :
+(I) Ethyl benzoate and benzoic acid
+(II) Propanal and propanone
+OR
+(b) (i) Complete each synthesis by giving missing starting material, reagent or products :
+(ii) Carry out the following conversions :
+(I) Benzaldehyde to Benzophenone
+(II) Benzaldehyde to 3-phenyl propanol",manual transcription and complete original source-image comparison; source-vector figure preservation,assets/P03-Q031_ai.svg;assets/P03-Q031_bi.svg,source_checked,verified,,,checkpoint_paper03_questions_031-033,ba68e1b86169ac0debb33b292d1a3b9bad11a1db,5,"PDF67: each a(i)I/II/III, a(ii)I/II, b(i)I/II/III, b(ii)I/II prints 1"
+P03-Q032,P03,69,E,32,(a)(i)(I–III);(a)(ii)(I–II); OR (b)(i)(I–III);(b)(ii),"(a) (i) Give reasons :
+(I) [Ni(CO)₄] is diamagnetic whereas [NiCl₄]²⁻ is paramagnetic. [Atomic number : Ni = 28]
+(II) CO is a stronger complexing agent than NH₃.
+(III) The trans isomer of complex [Co(en)₂Cl₂]⁺ is optically inactive.
+(ii) Using Crystal Field theory, write the number of unpaired electrons in octahedral complexes of Fe³⁺ in the presence of :
+(I) Strong field ligand
+(II) Weak field ligand
+[Atomic number : Fe = 26]
+OR
+(b) (i) Name the type of isomerism exhibited by the following compounds. Also draw their corresponding isomers.
+(I) [Co(NH₃)₆] [Cr(CN)₆]
+(II) [Co(en)₃]³⁺
+(III) [Co(NH₃)₃(NO₂)₃]
+(ii) Differentiate between weak field and strong field ligands. How does the strength of the ligand influence the spin of the complex ?",manual transcription and complete original source-image comparison; source-vector figure preservation,,source_checked,verified,,,checkpoint_paper03_questions_031-033,ba68e1b86169ac0debb33b292d1a3b9bad11a1db,5,PDF69: a(i)I/II/III 1 each; a(ii)2; b(i)I/II/III1 each; b(ii)2
+P03-Q033,P03,69;71,E,33,(a)(i);(a)(ii)(I–II); OR (b)(i);(b)(ii)(I–II)(1–2),"(a) (i) The initial concentration of N₂O₅ in the first order reaction :
+N₂O₅ (g) → 2NO₂ (g) + ½O₂ (g)
+was 1·2 × 10⁻² mol L⁻¹. The concentration of N₂O₅ after 60 minutes was 0·2 × 10⁻² mol L⁻¹. Calculate the rate constant of the reaction at 318 K.
+[log 6 = 0·778]
+(ii) Account for the following :
+(I) We cannot determine the order of a reaction by taking into consideration the balanced chemical equation.
+(II) A bimolecular reaction may become kinetically of first order under a specified condition.
+OR
+(b) (i) The rate of the chemical reaction doubles for an increase of 10 K in absolute temperature from 298 K. Calculate activation energy (E_a).
+[2·303 R = 19·15 JK⁻¹ mol⁻¹, log 2 = 0·3]
+(ii) For a reaction :
+2H₂O₂ \xrightarrow{I⁻} 2H₂O + O₂
+the proposed mechanism is as given below :
+(I) H₂O₂ + I⁻ ⟶ H₂O + IO⁻ (slow)
+(II) H₂O₂ + IO⁻ ⟶ H₂O + I⁻ + O₂ (fast)
+(1) Write rate law for the reaction.
+(2) Write the overall order and molecularity of the reaction.",manual transcription and complete original source-image comparison; source-vector figure preservation,,source_checked,verified,,,checkpoint_paper03_questions_031-033,ba68e1b86169ac0debb33b292d1a3b9bad11a1db,5,PDF69:a(i)3; PDF71:a(ii)I1/II1; b(i)3;b(ii)2
 P04-Q001,P04,74,A,1,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
 P04-Q002,P04,74,A,2,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
 P04-Q003,P04,74,A,3,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review

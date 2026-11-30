@@ -1,0 +1,36 @@
+{
+  "record_id": "P03-Q033",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper03_questions_031-033",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with source English PDF67/69/71. All three parents, lower-case OR branches, nested labels, data, formulas, marks and continuation pages compared. Q31 six source reaction diagrams preserved in two clipped original-vector panels, rendered/opened and compared with full source image. Source-vector preservation is not claimed as a hand redraw.",
+  "notes": "Both full alternatives across69/71 compared. Fraction half coefficient, 1·2/0·2×10−2, 60min/318K/log6, 10K/298K, Ea and complete given constants retained. Catalyst Iminus above main arrow explicitly encoded; both proposed steps, slow/fast labels, every charge/species and final two instructions checked. No balancing, kinetic answer or units added. End of English paper checked; no Q34.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "367291db39d1346bde1423dd9f676ebc9e296c1acaf62e0898a2ee7a63230863",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P03_031-033.json",
+      "sha256": "cf023ec19ee1ac51727cb1be6f833d09e7a8e4e1db792c44686bbcab3e562e8f"
+    },
+    {
+      "path": "assets/source_evidence/page_069.png",
+      "sha256": "65deffe1441534e9f9df2d6fa4a3f2c384897e14bf551a048c078c3b77c2ac7a"
+    },
+    {
+      "path": "assets/source_evidence/page_071.png",
+      "sha256": "820b9d6a3c9304b077ddcfaf9dcc12f21f22878bbb89c12159474278913633fc"
+    }
+  ],
+  "batch_source": "extraction/batch_P03_031-033.json",
+  "final_export_visual_check": "pending; no final export yet"
+}
