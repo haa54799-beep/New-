@@ -1,0 +1,44 @@
+{
+  "record_id": "P05-Q018",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper05_questions_011-020",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison of English PDF103/105/107: all ten complete questions, all shared assertion/reason instructions/codes/emphasis, full Q19 alternatives and marks. Q18 graph/Q20 two schemes preserved as original vectors, previews opened and compared.",
+  "notes": "Full prompt/two questions/printed1+1=2 compared. Source-vector graph preview opened and checked for log[R]0/[R] ordinate, upward arrows, Time axis and rising straight line. No order/slope answer or intercept value supplied.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "7e1d686d711ea633fd3e02cf21065d3524045bb391a40c8e189fae38e7e5b851",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P05_011-020.json",
+      "sha256": "ab9d23134ef590c0454724305ba6b5de1ac5f25c57096adfd0c01d6774f712bd"
+    },
+    {
+      "path": "assets/source_evidence/page_105.png",
+      "sha256": "cf22001ebdc3bc578c0b9ab58f240acaad80d496fb0523a209bb27664a581a02"
+    },
+    {
+      "path": "assets/P05-Q018_graph.svg",
+      "sha256": "2bf41f8159b4e77458d77957a89e5e2307214a0e319a6b258e41a66396eda86e"
+    },
+    {
+      "path": "assets/P05-Q018_graph_render.png",
+      "sha256": "cd2f8f5294d5b4864837c9cc5ff36ef80629309af310ee8bc560d2ef6689a5cb"
+    },
+    {
+      "path": "assets/fallbacks/P05-Q018_graph_source.png",
+      "sha256": "febf398b99ef915fcf74183d5b2fa99bd45efd9a1900828504287395862afe58"
+    }
+  ],
+  "batch_source": "extraction/batch_P05_011-020.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

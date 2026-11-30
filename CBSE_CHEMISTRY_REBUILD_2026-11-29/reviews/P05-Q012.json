@@ -1,0 +1,32 @@
+{
+  "record_id": "P05-Q012",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper05_questions_011-020",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison of English PDF103/105/107: all ten complete questions, all shared assertion/reason instructions/codes/emphasis, full Q19 alternatives and marks. Q18 graph/Q20 two schemes preserved as original vectors, previews opened and compared.",
+  "notes": "Complete source wording, all parts/options/OR branches if present, scientific symbols/indices/charges and printed marks compared directly to source page image; no inferred answer or repair.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "52d3047776d2f12c4ee0d73448e4a048c65ddf36202a9ffacd462efe54e6dffe",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P05_011-020.json",
+      "sha256": "ab9d23134ef590c0454724305ba6b5de1ac5f25c57096adfd0c01d6774f712bd"
+    },
+    {
+      "path": "assets/source_evidence/page_103.png",
+      "sha256": "f9b11cab52624b14efc5bdfcfb3a71d752971fe48b8544d5c66adda1d6a1514e"
+    }
+  ],
+  "batch_source": "extraction/batch_P05_011-020.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

@@ -687,16 +687,36 @@ P05-Q010,P05,103,A,10,,"Which of the following cell converts the energy of combu
 (B) Fuel cell
 (C) Dry cell
 (D) Lead storage cell",manual source-image transcription; original-vector scientific structures,,source_checked,verified,,,checkpoint_paper05_questions_001-010,7e2663abb1bc4d2a3ed102f3db74f443d469915c,1,PDF97 Section A descriptor:Q1–16 one mark each
-P05-Q011,P05,103,A,11,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P05-Q012,P05,103,A,12,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P05-Q013,P05,105,A,13,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P05-Q014,P05,105,A,14,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P05-Q015,P05,105,A,15,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P05-Q016,P05,105,A,16,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P05-Q017,P05,105,B,17,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
-P05-Q018,P05,105,B,18,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
-P05-Q019,P05,107,B,19,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
-P05-Q020,P05,107,B,20,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
+P05-Q011,P05,103,A,11,,"The unit of rate and rate constant are same for a :
+(A) First order reaction
+(B) Second order reaction
+(C) Zero order reaction
+(D) Third order reaction",manual source-image transcription; original-vector scientific figures,,source_checked,verified,,,checkpoint_paper05_questions_011-020,45df3fc1cde3a7eb07a1235e598ff7fd84d92b3d,1,PDF97 Section A descriptor:Q1–16 one mark each
+P05-Q012,P05,103,A,12,,"Pyranose ring of glucose is formed due to the reaction between :
+(A) C₁ and C₃
+(B) C₁ and C₅
+(C) C₁ and C₄
+(D) C₁ and C₂",manual source-image transcription; original-vector scientific figures,,source_checked,verified,,,checkpoint_paper05_questions_011-020,45df3fc1cde3a7eb07a1235e598ff7fd84d92b3d,1,PDF97 Section A descriptor:Q1–16 one mark each
+P05-Q013,P05,105,A,13,,"Assertion (A) : Actinoids show wide range of oxidation states.
+Reason (R) : Actinoids are radioactive in nature.",manual source-image transcription; original-vector scientific figures,,source_checked,verified,,,checkpoint_paper05_questions_011-020,45df3fc1cde3a7eb07a1235e598ff7fd84d92b3d,1,PDF97 Section A descriptor:Q1–16 one mark each
+P05-Q014,P05,105,A,14,,"Assertion (A) : Hydrolysis of an ester follows first order kinetics.
+Reason (R) : The concentration of water does not get altered much during the reaction.",manual source-image transcription; original-vector scientific figures,,source_checked,verified,,,checkpoint_paper05_questions_011-020,45df3fc1cde3a7eb07a1235e598ff7fd84d92b3d,1,PDF97 Section A descriptor:Q1–16 one mark each
+P05-Q015,P05,105,A,15,,"Assertion(A): Boiling point of (CH₃)₃N is higher than that of CH₃CH₂CH₂NH₂.
+Reason (R) : Hydrogen bonding is more extensive in CH₃CH₂CH₂NH₂.",manual source-image transcription; original-vector scientific figures,,source_checked,verified,,,checkpoint_paper05_questions_011-020,45df3fc1cde3a7eb07a1235e598ff7fd84d92b3d,1,PDF97 Section A descriptor:Q1–16 one mark each
+P05-Q016,P05,105,A,16,,"Assertion (A) : Phenol is strongly acidic as compared to ethanol.
+Reason (R) : Phenoxide ion is more stable than ethoxide ion.",manual source-image transcription; original-vector scientific figures,,source_checked,verified,,,checkpoint_paper05_questions_011-020,45df3fc1cde3a7eb07a1235e598ff7fd84d92b3d,1,PDF97 Section A descriptor:Q1–16 one mark each
+P05-Q017,P05,105,B,17,,State Henry’s law. Why are aquatic species more comfortable in cold water as compared to warm water ?,manual source-image transcription; original-vector scientific figures,,source_checked,verified,,,checkpoint_paper05_questions_011-020,45df3fc1cde3a7eb07a1235e598ff7fd84d92b3d,2,PDF105:printed2
+P05-Q018,P05,105,B,18,(a);(b),"Observe the graph in the given figure and answer the following questions :
+(a) Predict the order of reaction.
+(b) What is the slope of the curve ?",manual source-image transcription; original-vector scientific figures,assets/P05-Q018_graph.svg,source_checked,verified,,,checkpoint_paper05_questions_011-020,45df3fc1cde3a7eb07a1235e598ff7fd84d92b3d,2,PDF105:printed1+1=2
+P05-Q019,P05,107,B,19,(a)(i–ii); OR (b)(i–ii),"(a) Write IUPAC names of the following coordination compounds :
+(i) [CoCl₂(en)₂]SO₄
+(ii) K₃[Fe(C₂O₄)₃]
+OR
+(b) Differentiate between :
+(i) Double salt and Complex compound
+(ii) Didentate ligand and Ambidentate ligand",manual source-image transcription; original-vector scientific figures,,source_checked,verified,,,checkpoint_paper05_questions_011-020,45df3fc1cde3a7eb07a1235e598ff7fd84d92b3d,2,PDF107:a1+1=2; OR b1+1=2
+P05-Q020,P05,107,B,20,(a);(b),Draw the structures of major monohalo products in each of the following reactions :,manual source-image transcription; original-vector scientific figures,assets/P05-Q020_reactions.svg,source_checked,verified,,,checkpoint_paper05_questions_011-020,45df3fc1cde3a7eb07a1235e598ff7fd84d92b3d,2,PDF107:printed1+1=2
 P05-Q021,P05,107,B,21,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
 P05-Q022,P05,107,C,22,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
 P05-Q023,P05,109,C,23,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review

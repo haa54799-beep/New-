@@ -1,0 +1,151 @@
+{
+  "scope": "Mechanical source/persistence/record consistency only; not independent content or output audit",
+  "branch": "arena/c2c6fc2d-new",
+  "ledger_rows": 264,
+  "compiled_records": 152,
+  "verified": 151,
+  "needs_review": 112,
+  "unresolved": 1,
+  "scientific_figure_groups": 23,
+  "tables_handled": 4,
+  "verified_backup_pairs": [
+    {
+      "checkpoint": "checkpoint_initial_before_extraction",
+      "logical_members": 12,
+      "both_copies_and_parent_chains_valid": true,
+      "sha256": "9ac5d60bf2ef1b2e9ac6a2ccfcf807bfba9eac789ddd9af16f240a6f69cafcf4"
+    },
+    {
+      "checkpoint": "checkpoint_inventory_source_labels",
+      "logical_members": 320,
+      "both_copies_and_parent_chains_valid": true,
+      "sha256": "3e7b3dbf76116e0d1f7a8cfc06e0179e7e0e6877387c7c8dfdde6bc03589265e"
+    },
+    {
+      "checkpoint": "checkpoint_paper01_questions_001-010",
+      "logical_members": 336,
+      "both_copies_and_parent_chains_valid": true,
+      "sha256": "471f375f3eb61d75a437b1131c1f0e5f9dfa0b84bb9403bd9561594468b0b2a7"
+    },
+    {
+      "checkpoint": "checkpoint_paper01_questions_011-020",
+      "logical_members": 357,
+      "both_copies_and_parent_chains_valid": true,
+      "sha256": "06cb56c7a4e4c89fee700dc49b1f42eabb063c0cd49402000136fcb122428982"
+    },
+    {
+      "checkpoint": "checkpoint_paper01_questions_021-030",
+      "logical_members": 379,
+      "both_copies_and_parent_chains_valid": true,
+      "sha256": "15f4ab94733f9613da37f75e40ed056c910556a0dfa5651d11cb64a03707b626"
+    },
+    {
+      "checkpoint": "checkpoint_paper01_questions_031-033",
+      "logical_members": 388,
+      "both_copies_and_parent_chains_valid": true,
+      "sha256": "dafd6d79ac6d0fcd07fc1546b81f2e8bd1785c6a8d77d6cc8fc251ea135fa622"
+    },
+    {
+      "checkpoint": "checkpoint_paper02_questions_001-010",
+      "logical_members": 407,
+      "both_copies_and_parent_chains_valid": true,
+      "sha256": "cc9a3144067a26740439593882a61a569aac66ddcc0b483437b41c464911db52"
+    },
+    {
+      "checkpoint": "checkpoint_paper02_questions_011-020",
+      "logical_members": 437,
+      "both_copies_and_parent_chains_valid": true,
+      "sha256": "fe16b93e6e20535de27717a17e37ac8d032e39ad0e7b387dd7b100313d0bd5cb"
+    },
+    {
+      "checkpoint": "checkpoint_paper02_questions_021-030",
+      "logical_members": 469,
+      "both_copies_and_parent_chains_valid": true,
+      "sha256": "7e67e90d7c7242f96cfdf761bef5330f22c15834a5583627eee4f8342c1e7c0e"
+    },
+    {
+      "checkpoint": "checkpoint_paper02_questions_031-033",
+      "logical_members": 490,
+      "both_copies_and_parent_chains_valid": true,
+      "sha256": "ce8abb763be2a268c8e4f67daae16928370a8c4b09dd96074a094f0fef94fc97"
+    },
+    {
+      "checkpoint": "checkpoint_paper03_questions_001-010",
+      "logical_members": 517,
+      "both_copies_and_parent_chains_valid": true,
+      "sha256": "6c0792087c7342f42612715e0cce83a4778868f72f2ae3d7ba61bb089051e8f9"
+    },
+    {
+      "checkpoint": "checkpoint_paper03_questions_011-020",
+      "logical_members": 542,
+      "both_copies_and_parent_chains_valid": true,
+      "sha256": "dacc6e7e1005e4a93a7a70412e8cb4bb407bf0021fae620106d4e7555db2b4f4"
+    },
+    {
+      "checkpoint": "checkpoint_paper03_questions_021-030",
+      "logical_members": 567,
+      "both_copies_and_parent_chains_valid": true,
+      "sha256": "d64e67a161ad4d4d4782cc2a24034ef368e13e7cb356d4103e3bdbeae5ae92c4"
+    },
+    {
+      "checkpoint": "checkpoint_paper03_questions_031-033",
+      "logical_members": 594,
+      "both_copies_and_parent_chains_valid": true,
+      "sha256": "65f08342e5683427d886920916e2313b23befef64e7f99974da5952014b5bdf0"
+    },
+    {
+      "checkpoint": "checkpoint_paper04_questions_001-010",
+      "logical_members": 620,
+      "both_copies_and_parent_chains_valid": true,
+      "sha256": "a50309ff6ce72ffa3dc21c67b861ee7623e0f41ad872dbfeec309626c6f6e5d1"
+    },
+    {
+      "checkpoint": "checkpoint_paper04_questions_011-020",
+      "logical_members": 644,
+      "both_copies_and_parent_chains_valid": true,
+      "sha256": "55a2406ce7e56528330d60b3224022ba047172a73456c5eb7a9b7de5ef67662c"
+    },
+    {
+      "checkpoint": "checkpoint_paper04_questions_021-030",
+      "logical_members": 667,
+      "both_copies_and_parent_chains_valid": true,
+      "sha256": "668862a7ccdaec763d94ad53cb51783cb1696b147b146de5cb19fde28cbef37a"
+    },
+    {
+      "checkpoint": "checkpoint_paper04_questions_031-033",
+      "logical_members": 682,
+      "both_copies_and_parent_chains_valid": true,
+      "sha256": "a41bc6a3867b1ab368f56c177fce8b9197ceff85387c31623ec3bf8fc2452c51"
+    },
+    {
+      "checkpoint": "checkpoint_paper05_questions_001-010",
+      "logical_members": 712,
+      "both_copies_and_parent_chains_valid": true,
+      "sha256": "d875aad015dc8d793b7daf49391d56edb1d610cef1247238555792cd82371e00"
+    },
+    {
+      "checkpoint": "checkpoint_resume_ready_after_paper02_q010",
+      "logical_members": 417,
+      "both_copies_and_parent_chains_valid": true,
+      "sha256": "4525e1fcc8b6e1fe22b268857870dffe507e0cadf2760e66834e00655bd02ee9"
+    },
+    {
+      "checkpoint": "checkpoint_resume_ready_after_paper03_q030",
+      "logical_members": 574,
+      "both_copies_and_parent_chains_valid": true,
+      "sha256": "1be7e5dd9a74a77c75ddca9f2fdf4756162e05df03137f8b1e7611885bd99b8b"
+    }
+  ],
+  "next_unextracted_record": "P05-Q021",
+  "unresolved_ids": [
+    "P01-Q033"
+  ],
+  "source_hashes_rechecked": true,
+  "compiled_text_matches_ledger": true,
+  "all_review_evidence_hashes_match": true,
+  "final_files_present": {
+    "final_question_collection.docx": false,
+    "final_question_collection.pdf": false
+  },
+  "P01_Q033_unchanged": true
+}

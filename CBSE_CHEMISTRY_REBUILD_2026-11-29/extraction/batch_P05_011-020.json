@@ -1,0 +1,238 @@
+{
+  "checkpoint": "checkpoint_paper05_questions_011-020",
+  "review_basis": "Complete direct visual comparison of English PDF103/105/107: all ten complete questions, all shared assertion/reason instructions/codes/emphasis, full Q19 alternatives and marks. Q18 graph/Q20 two schemes preserved as original vectors, previews opened and compared.",
+  "extraction_method": "manual source-image transcription; original-vector scientific figures",
+  "default_marks_source": "PDF97 Section A descriptor:Q1–16 one mark each",
+  "shared_instructions": [
+    {
+      "id": "P05-AR13-16",
+      "before_record": "P05-Q013",
+      "applies_to": [
+        "P05-Q013",
+        "P05-Q014",
+        "P05-Q015",
+        "P05-Q016"
+      ],
+      "source_page": 105,
+      "text": "For Questions number 13 to 16, two statements are given — one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (A), (B), (C) and (D) as given below.",
+      "style": "bold_italic",
+      "codes": [
+        [
+          "A",
+          "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A)."
+        ],
+        [
+          "B",
+          "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A)."
+        ],
+        [
+          "C",
+          "Assertion (A) is true, but Reason (R) is false."
+        ],
+        [
+          "D",
+          "Assertion (A) is false, but Reason (R) is true."
+        ]
+      ],
+      "code_emphasis": [
+        {
+          "code": "B",
+          "text": "not",
+          "style": "bold_italic"
+        }
+      ]
+    }
+  ],
+  "section_headers": [
+    {
+      "before_record": "P05-Q017",
+      "heading": "SECTION B",
+      "source_page": 105
+    }
+  ],
+  "notation_policy": "Unicode indices/charges; source-specific Assertion(A): spacing in Q15 retained; source printed false assertions/distractors not repaired.",
+  "records": [
+    {
+      "record_id": "P05-Q011",
+      "source_pages": [
+        103
+      ],
+      "stem": "The unit of rate and rate constant are same for a :",
+      "review_notes": "Complete source wording, all parts/options/OR branches if present, scientific symbols/indices/charges and printed marks compared directly to source page image; no inferred answer or repair.",
+      "choices": [
+        [
+          "A",
+          "First order reaction"
+        ],
+        [
+          "B",
+          "Second order reaction"
+        ],
+        [
+          "C",
+          "Zero order reaction"
+        ],
+        [
+          "D",
+          "Third order reaction"
+        ]
+      ]
+    },
+    {
+      "record_id": "P05-Q012",
+      "source_pages": [
+        103
+      ],
+      "stem": "Pyranose ring of glucose is formed due to the reaction between :",
+      "review_notes": "Complete source wording, all parts/options/OR branches if present, scientific symbols/indices/charges and printed marks compared directly to source page image; no inferred answer or repair.",
+      "choices": [
+        [
+          "A",
+          "C₁ and C₃"
+        ],
+        [
+          "B",
+          "C₁ and C₅"
+        ],
+        [
+          "C",
+          "C₁ and C₄"
+        ],
+        [
+          "D",
+          "C₁ and C₂"
+        ]
+      ]
+    },
+    {
+      "record_id": "P05-Q013",
+      "source_pages": [
+        105
+      ],
+      "stem": "Assertion (A) : Actinoids show wide range of oxidation states.",
+      "review_notes": "Complete source wording, all parts/options/OR branches if present, scientific symbols/indices/charges and printed marks compared directly to source page image; no inferred answer or repair.",
+      "body_text": "Reason (R) : Actinoids are radioactive in nature.",
+      "shared_instruction_id": "P05-AR13-16"
+    },
+    {
+      "record_id": "P05-Q014",
+      "source_pages": [
+        105
+      ],
+      "stem": "Assertion (A) : Hydrolysis of an ester follows first order kinetics.",
+      "review_notes": "Complete source wording, all parts/options/OR branches if present, scientific symbols/indices/charges and printed marks compared directly to source page image; no inferred answer or repair.",
+      "body_text": "Reason (R) : The concentration of water does not get altered much during the reaction.",
+      "shared_instruction_id": "P05-AR13-16"
+    },
+    {
+      "record_id": "P05-Q015",
+      "source_pages": [
+        105
+      ],
+      "stem": "Assertion(A): Boiling point of (CH₃)₃N is higher than that of CH₃CH₂CH₂NH₂.",
+      "review_notes": "Complete source wording, all parts/options/OR branches if present, scientific symbols/indices/charges and printed marks compared directly to source page image; no inferred answer or repair.",
+      "body_text": "Reason (R) : Hydrogen bonding is more extensive in CH₃CH₂CH₂NH₂.",
+      "shared_instruction_id": "P05-AR13-16"
+    },
+    {
+      "record_id": "P05-Q016",
+      "source_pages": [
+        105
+      ],
+      "stem": "Assertion (A) : Phenol is strongly acidic as compared to ethanol.",
+      "review_notes": "Complete source wording, all parts/options/OR branches if present, scientific symbols/indices/charges and printed marks compared directly to source page image; no inferred answer or repair.",
+      "body_text": "Reason (R) : Phenoxide ion is more stable than ethoxide ion.",
+      "shared_instruction_id": "P05-AR13-16"
+    },
+    {
+      "record_id": "P05-Q017",
+      "source_pages": [
+        105
+      ],
+      "stem": "State Henry’s law. Why are aquatic species more comfortable in cold water as compared to warm water ?",
+      "review_notes": "Complete source wording, all parts/options/OR branches if present, scientific symbols/indices/charges and printed marks compared directly to source page image; no inferred answer or repair.",
+      "marks_source": "PDF105:printed2",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "record_id": "P05-Q018",
+      "source_pages": [
+        105
+      ],
+      "stem": "Observe the graph in the given figure and answer the following questions :",
+      "review_notes": "Full prompt/two questions/printed1+1=2 compared. Source-vector graph preview opened and checked for log[R]0/[R] ordinate, upward arrows, Time axis and rising straight line. No order/slope answer or intercept value supplied.",
+      "body_text": "(a) Predict the order of reaction.\n(b) What is the slope of the curve ?",
+      "body_assets": [
+        "assets/P05-Q018_graph.svg"
+      ],
+      "asset_placements": [
+        {
+          "asset": "assets/P05-Q018_graph.svg",
+          "after": "stem",
+          "before": "body_text"
+        }
+      ],
+      "extra_evidence": [
+        "assets/P05-Q018_graph_render.png",
+        "assets/fallbacks/P05-Q018_graph_source.png"
+      ],
+      "subquestion_labels": "(a);(b)",
+      "marks_source": "PDF105:printed1+1=2",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "1+1=2"
+        }
+      ]
+    },
+    {
+      "record_id": "P05-Q019",
+      "source_pages": [
+        107
+      ],
+      "stem": "(a) Write IUPAC names of the following coordination compounds :",
+      "review_notes": "Complete source wording, all parts/options/OR branches if present, scientific symbols/indices/charges and printed marks compared directly to source page image; no inferred answer or repair.",
+      "body_text": "(i) [CoCl₂(en)₂]SO₄\n(ii) K₃[Fe(C₂O₄)₃]\nOR\n(b) Differentiate between :\n(i) Double salt and Complex compound\n(ii) Didentate ligand and Ambidentate ligand",
+      "subquestion_labels": "(a)(i–ii); OR (b)(i–ii)",
+      "marks_source": "PDF107:a1+1=2; OR b1+1=2",
+      "marks_placements": [
+        {
+          "part": "a",
+          "value": "1+1=2"
+        },
+        {
+          "part": "b",
+          "value": "1+1=2"
+        }
+      ]
+    },
+    {
+      "record_id": "P05-Q020",
+      "source_pages": [
+        107
+      ],
+      "stem": "Draw the structures of major monohalo products in each of the following reactions :",
+      "review_notes": "Complete prompt, both labels, original reactant structures/reagents/conditions/product question marks compared to opened source-vector preview: methylcyclohexene/HI; cyclohexene/Br2 with Heat or above and UV light below arrow. Original bonds retained, no halo products solved.",
+      "body_assets": [
+        "assets/P05-Q020_reactions.svg"
+      ],
+      "extra_evidence": [
+        "assets/P05-Q020_reactions_render.png",
+        "assets/fallbacks/P05-Q020_reactions_source.png"
+      ],
+      "subquestion_labels": "(a);(b)",
+      "marks_source": "PDF107:printed1+1=2",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "1+1=2"
+        }
+      ]
+    }
+  ]
+}

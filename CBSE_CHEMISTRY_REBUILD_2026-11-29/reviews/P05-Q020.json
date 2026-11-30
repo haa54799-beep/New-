@@ -1,0 +1,44 @@
+{
+  "record_id": "P05-Q020",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper05_questions_011-020",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison of English PDF103/105/107: all ten complete questions, all shared assertion/reason instructions/codes/emphasis, full Q19 alternatives and marks. Q18 graph/Q20 two schemes preserved as original vectors, previews opened and compared.",
+  "notes": "Complete prompt, both labels, original reactant structures/reagents/conditions/product question marks compared to opened source-vector preview: methylcyclohexene/HI; cyclohexene/Br2 with Heat or above and UV light below arrow. Original bonds retained, no halo products solved.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "19adbeb00471379ce9d03b9f3d0cbcc8d112dde7e29d370e0d136133a6bd13ce",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P05_011-020.json",
+      "sha256": "ab9d23134ef590c0454724305ba6b5de1ac5f25c57096adfd0c01d6774f712bd"
+    },
+    {
+      "path": "assets/source_evidence/page_107.png",
+      "sha256": "7ee8769930b8f869bc957207d34637512070be4d437d0c295f6e8c752a42bc86"
+    },
+    {
+      "path": "assets/P05-Q020_reactions.svg",
+      "sha256": "b748fb8a98bd81e1a3af4b44a70012c367b73ed7615f243eb669b7df9bc537ea"
+    },
+    {
+      "path": "assets/P05-Q020_reactions_render.png",
+      "sha256": "b6cb2c53614d25ce58a183d6b7c5df0619e4899b9647cdedc85933ff7f8bfd19"
+    },
+    {
+      "path": "assets/fallbacks/P05-Q020_reactions_source.png",
+      "sha256": "9ccec94cfc7ee286ff23d2ab7a3a5fe39cc5bb45a4e1080c3d56407cd2e0085c"
+    }
+  ],
+  "batch_source": "extraction/batch_P05_011-020.json",
+  "final_export_visual_check": "pending; no final export yet"
+}
