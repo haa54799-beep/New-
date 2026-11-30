@@ -1,0 +1,134 @@
+{
+  "published_checkpoint_commit": "785c1be5b16991440c5ebe19a15b5bce7fae39ec",
+  "remote_ref": "refs/heads/arena/c2c6fc2d-new",
+  "observed_remote_sha": "785c1be5b16991440c5ebe19a15b5bce7fae39ec",
+  "ref_equality_verified": true,
+  "checkpoint_receipts_in_published_history": [
+    {
+      "checkpoint": "checkpoint_initial_before_extraction",
+      "receipt_commit": "637ce82a64017d9da53931eaca226fd7b7e51e23",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_inventory_source_labels",
+      "receipt_commit": "1237ad8273969cd12008d63cd1fc41399735f2aa",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_paper01_questions_001-010",
+      "receipt_commit": "450dfb2e2b40e843a6e1625baa0a409a52886ac8",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_paper01_questions_011-020",
+      "receipt_commit": "710a9bce4add28376106e86dbd1d385aa8fc6e2a",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_paper01_questions_021-030",
+      "receipt_commit": "55d45d3c4b864d38bbf59e0a4fc8490549dbaabc",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_paper01_questions_031-033",
+      "receipt_commit": "fa34b47ea4beb6fcdd5c1a1d7fb3469b2b44610f",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_paper02_questions_001-010",
+      "receipt_commit": "d5352796c4db1e5e49fc0be2de01d8c435d49b2b",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_paper02_questions_011-020",
+      "receipt_commit": "0a49ce890ee2e81101a315bfa7fa8d93bd346f8b",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_paper02_questions_021-030",
+      "receipt_commit": "1c8fa180bf2ace0a4df3b74f3fc9da0778fdfba6",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_paper02_questions_031-033",
+      "receipt_commit": "abb9259a21e16b8e3f5ebb00c1d5ff9082e50087",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_paper03_questions_001-010",
+      "receipt_commit": "ea2cf38df7e6bb9eb6611d1d3fc0e0fdde1e781b",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_paper03_questions_011-020",
+      "receipt_commit": "441fe82eeb69a76c9d34121d61ba8593535f610c",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_paper03_questions_021-030",
+      "receipt_commit": "7fb895363dfa77a08cf4fa3dff869297d5b95fc0",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_paper03_questions_031-033",
+      "receipt_commit": "4f91ebf9400f460e0b13bbc9ad3187ecdd92ea43",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_paper04_questions_001-010",
+      "receipt_commit": "fb9f0118ad1f6afa3a76a0fb42bce6bed6f024c5",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_paper04_questions_011-020",
+      "receipt_commit": "9d18adaba9c9d57393ce02afc28f5ac44d120c42",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_paper04_questions_021-030",
+      "receipt_commit": "a5122a4b42b6f6d7db3fb27ccd19b5d11a9e6181",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_paper04_questions_031-033",
+      "receipt_commit": "560e384b5713633c026076c0dbec22be2964ba8c",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_paper05_questions_001-010",
+      "receipt_commit": "e16e312b2cc2e8f865a4debc4a619dfb8134bfae",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_paper05_questions_011-020",
+      "receipt_commit": "0d7cc77d7c272fa842ec33b3fa976f1f2a37b44e",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_paper05_questions_021-030",
+      "receipt_commit": "bd1e37957653b11d9d5a9abf96de177ebfd29003",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_paper05_questions_031-033",
+      "receipt_commit": "a18ca06777f392e3306414cda18808d33184f1fc",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_paper06_questions_001-010",
+      "receipt_commit": "785c1be5b16991440c5ebe19a15b5bce7fae39ec",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_resume_ready_after_paper02_q010",
+      "receipt_commit": "8b55102ce60cec70f80f7be14d6f62e38a156955",
+      "is_ancestor_of_verified_remote_head": true
+    },
+    {
+      "checkpoint": "checkpoint_resume_ready_after_paper03_q030",
+      "receipt_commit": "44e8a990bdf47eca7cc28c7610748fdb20953d74",
+      "is_ancestor_of_verified_remote_head": true
+    }
+  ],
+  "note": "This receipt is committed and pushed next; published_checkpoint_commit denotes the validated content/persistence state, not its own self-referential receipt."
+}
