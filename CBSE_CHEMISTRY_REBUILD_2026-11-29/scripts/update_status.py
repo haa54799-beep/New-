@@ -6,6 +6,8 @@ D=Path(__file__).resolve().parents[1]
 rows=list(csv.DictReader((D/'question_ledger.csv').open()));assets=list(csv.DictReader((D/'diagram_and_asset_inventory.csv').open()));m=json.loads((D/'progress_manifest.json').read_text())
 v=sum(r['reviewer_status']=='verified' for r in rows);pending=[r['record_id'] for r in rows if r['reviewer_status']=='needs_review'];unres=[r['record_id'] for r in rows if r['reviewer_status']=='unresolved'];n=sum(bool(r['extracted_text']) for r in rows);checked=sum(r['source_comparison_status']=='source_checked' for r in rows)
 m.update(questions_extracted=n,questions_source_checked=checked,questions_fully_verified=v,questions_needing_review=len(pending),unresolved_questions=len(unres),scientific_figure_groups_handled=len(assets),tables_handled=sum(r['kind']=='table' for r in assets),next_record=next((r['record_id'] for r in rows if r['reviewer_status']!='verified'),None),completion_claim=False)
+m['next_unextracted_record']=next((r['record_id'] for r in rows if not r['extracted_text']),None)
+m['unresolved_record_ids']=unres
 (D/'progress_manifest.json').write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')
 (D/'README.md').write_text(f'''# CBSE Class 12 Chemistry — fresh reconstruction
 
@@ -26,7 +28,7 @@ No final DOCX or PDF has been published. Final export and independent audit phas
 
 ## Resume without repeating reviewed work
 1. Read `progress_manifest.json` and the latest checkpoint receipt. Validate source hashes and reopen the ledger. Do not rerun the occurrence-index initializer: it refuses to overwrite extracted content.
-2. Start at **{m['next_record']}** and process at most 10 parent occurrences. Render source pages using PyMuPDF; compare complete wording and all parts/ORs/marks/notation/assets directly. Raw OCR is only a draft.
+2. Earliest nonverified record: **{m['next_record']}**. Keep unresolved items explicitly queued; next new extraction is **{m['next_unextracted_record']}**. Process at most 10 parent occurrences per batch. Render source pages using PyMuPDF; compare complete wording and all parts/ORs/marks/notation/assets directly. Raw OCR is only a draft.
 3. Save structured batch JSON with source-comparison notes; use `scripts/apply_reviewed_batch.py extraction/BATCH.json` only AFTER actual image review. It does not perform review and must never be used to auto-certify OCR. Preserve shared instructions in batch JSON.
 4. Run `scripts/update_status.py`, then `scripts/persist.py UNIQUE_CHECKPOINT_NAME`. The latter validates sources/review evidence, commits, writes two ZIP copies, reopens and compares every archive member, then commits receipts.
 5. Push ONLY current branch `arena/c2c6fc2d-new` and confirm its remote ref. Record successful remote checkpoint details in logs. The ledger commit_id is review-base context; checkpoint receipts record the later content commit.
@@ -73,4 +75,9 @@ Each Verified record has exact text hash and source evidence hashes with a recor
 
 Persistence validates unique IDs, supported statuses, source identities, review references, reopenable CSV/JSON, and every ZIP member. These are mechanical checks, not proof of unreviewed scientific fidelity. Source wording/subparts/choices/ORs/repeats are audited only for reviewed records. Final DOCX/PDF agreement, full collection completeness, reference-layout conformity and every output page remain unaudited. No final files have been created or published.
 ''')
-print(json.dumps({k:m[k] for k in ['questions_extracted','questions_fully_verified','questions_needing_review','unresolved_questions','next_record']},indent=2))
+with (D/'uncertainty_report.md').open('a') as f:
+    f.write('\n## Specific saved source uncertainties\n\n')
+    for r in rows:
+        if r['extracted_text'] and r['uncertainty_notes']:
+            f.write('### '+r['record_id']+'\n\n'+r['uncertainty_notes']+'\n\n')
+print(json.dumps({k:m[k] for k in ['questions_extracted','questions_fully_verified','questions_needing_review','unresolved_questions','next_record','next_unextracted_record']},indent=2))

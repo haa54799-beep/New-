@@ -1,0 +1,36 @@
+{
+  "record_id": "P02-Q007",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper02_questions_001-010",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original source PDF English pages 29 and 31 in this execution. All ten stems, choices, symbols, indices, charges and Q7 ring figure compared. Q7 SVG rendered and visually compared with source; fallback retained.",
+  "notes": "Source has no question mark after for. Para CH3 and Cl attachments, three drawn double-bond positions and all option numbering/capitalization checked. SVG render compared; original crop retained. Keep ring between stem and options.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "6c31f6b552190bddf784e217dc3d04e51cd12e0d109feb7d1b351dc2a73e33c4",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P02_001-010.json",
+      "sha256": "a049c24111c89dff373138717f8d936669de525926add29132ae932768cae0d0"
+    },
+    {
+      "path": "assets/source_evidence/page_031.png",
+      "sha256": "2e73a38b3ca1608f0b18b8f8e52c63db2c2b241f6596e578db78a0b036c72f81"
+    },
+    {
+      "path": "assets/P02-Q007_structure.svg",
+      "sha256": "d20a0ad15d1287206ac6b0e7a91fa0a808092f9e2742ad5e83ed6652db7354a0"
+    }
+  ],
+  "batch_source": "extraction/batch_P02_001-010.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

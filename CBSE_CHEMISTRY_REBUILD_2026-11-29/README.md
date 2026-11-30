@@ -1,7 +1,7 @@
 # CBSE Class 12 Chemistry — fresh reconstruction
 
 ## Current status (interim; not final)
-Eight source papers; 264 parent occurrences in a fresh source-label inventory. Extracted: 33. Source-checked: 33. Verified: 32. Needs review: 231. Specific unresolved records: 1. Next record: **P01-Q033**.
+Eight source papers; 264 parent occurrences in a fresh source-label inventory. Extracted: 43. Source-checked: 43. Verified: 42. Needs review: 221. Specific unresolved records: 1. Next record: **P01-Q033**.
 
 No final DOCX or PDF has been published. Final export and independent audit phases are pending; an incomplete proof must never be named final_question_collection.docx/pdf. The historical reconstruction was not recovered; none of its claims were imported as verification evidence.
 
@@ -17,7 +17,7 @@ No final DOCX or PDF has been published. Final export and independent audit phas
 
 ## Resume without repeating reviewed work
 1. Read `progress_manifest.json` and the latest checkpoint receipt. Validate source hashes and reopen the ledger. Do not rerun the occurrence-index initializer: it refuses to overwrite extracted content.
-2. Start at **P01-Q033** and process at most 10 parent occurrences. Render source pages using PyMuPDF; compare complete wording and all parts/ORs/marks/notation/assets directly. Raw OCR is only a draft.
+2. Earliest nonverified record: **P01-Q033**. Keep unresolved items explicitly queued; next new extraction is **P02-Q011**. Process at most 10 parent occurrences per batch. Render source pages using PyMuPDF; compare complete wording and all parts/ORs/marks/notation/assets directly. Raw OCR is only a draft.
 3. Save structured batch JSON with source-comparison notes; use `scripts/apply_reviewed_batch.py extraction/BATCH.json` only AFTER actual image review. It does not perform review and must never be used to auto-certify OCR. Preserve shared instructions in batch JSON.
 4. Run `scripts/update_status.py`, then `scripts/persist.py UNIQUE_CHECKPOINT_NAME`. The latter validates sources/review evidence, commits, writes two ZIP copies, reopens and compares every archive member, then commits receipts.
 5. Push ONLY current branch `arena/c2c6fc2d-new` and confirm its remote ref. Record successful remote checkpoint details in logs. The ledger commit_id is review-base context; checkpoint receipts record the later content commit.

@@ -160,16 +160,57 @@ P01-Q033,P01,23,E,33,(A)/(a)/(i)/(ii)/(b); OR printed 33.(B),"(A) (a) Carry out 
 (b) An alkene A with molecular formula C₅H₁₀ on ozonolysis gives a mixture of two compounds B and C. Compound B gives positive Fehling test and also reacts with iodine and NaOH solution. Compound C does not give Fehling solution test but forms iodoform. Identify the compounds A, B and C.
 OR
 33. (B) An organic compound (A) (molecular formula C₈H₁₆O₂) was hydrolysed with dilute sulphuric acid to get a carboxylic acid (B) and an alcohol (C). Oxidation of (C) with chromic acid produced (B). (C) on dehydration gives But-l-ene. Identify (A), (B) and (C) and write chemical equations for the reactions involved.",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,unresolved,The glyph after But- in OR B visually resembles lowercase l and both full-page OCR and 3.5-scale crop OCR read But-l-ene. It may be source typography/typo rather than numeral 1. Provisional literal l retained; do not silently replace with 1 based on chemistry. Need glyph-level adjudication against same-page digit/letter exemplars or another independent recognizer before Verified. Complete other wording and both alternatives are source-checked.,,checkpoint_paper01_questions_031-033,55d45d3c4b864d38bbf59e0a4fc8490549dbaabc,5,PDF p23: A (2 + 3 = 5); B 5
-P02-Q001,P02,29,A,1,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P02-Q002,P02,29,A,2,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P02-Q003,P02,29,A,3,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P02-Q004,P02,29,A,4,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P02-Q005,P02,29,A,5,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P02-Q006,P02,29,A,6,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P02-Q007,P02,31,A,7,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P02-Q008,P02,31,A,8,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P02-Q009,P02,31,A,9,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P02-Q010,P02,31,A,10,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
+P02-Q001,P02,29,A,1,,"The charge required for the reduction of 1 mol of MnO₄⁻ to MnO₂ is
+(A) 1 F
+(B) 3 F
+(C) 5 F
+(D) 6 F",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_001-010,fa34b47ea4beb6fcdd5c1a1d7fb3469b2b44610f,1,PDF p29 section A descriptor: Question No. 1 to 16 are Multiple Choice type questions carrying 1 mark each.
+P02-Q002,P02,29,A,2,,"Which among the following is a false statement ?
+(A) Rate of zero order reaction is independent of initial concentration of reactant.
+(B) Half-life of a zero order reaction is inversely proportional to the rate constant.
+(C) Molecularity of a reaction may be zero.
+(D) For a first order reaction, t_{1/2} = 0.693/k.",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_001-010,fa34b47ea4beb6fcdd5c1a1d7fb3469b2b44610f,1,PDF p29 section A descriptor: Question No. 1 to 16 are Multiple Choice type questions carrying 1 mark each.
+P02-Q003,P02,29,A,3,,"The number of molecules that react with each other in an elementary reaction is a measure of the :
+(A) activation energy of the reaction
+(B) stoichiometry of the reaction
+(C) molecularity of the reaction
+(D) order of the reaction",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_001-010,fa34b47ea4beb6fcdd5c1a1d7fb3469b2b44610f,1,PDF p29 section A descriptor: Question No. 1 to 16 are Multiple Choice type questions carrying 1 mark each.
+P02-Q004,P02,29,A,4,,"The element having [Ar]3d¹⁰4s¹ electronic configuration is
+(A) Cu
+(B) Zn
+(C) Cr
+(D) Mn",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_001-010,fa34b47ea4beb6fcdd5c1a1d7fb3469b2b44610f,1,PDF p29 section A descriptor: Question No. 1 to 16 are Multiple Choice type questions carrying 1 mark each.
+P02-Q005,P02,29,A,5,,"The complex ions [Co(NH₃)₅ (NO₂)]²⁺ and [Co(NH₃)₅(ONO)]²⁺ are called
+(A) Ionization isomers
+(B) Linkage isomers
+(C) Co-ordination isomers
+(D) Geometrical isomers",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_001-010,fa34b47ea4beb6fcdd5c1a1d7fb3469b2b44610f,1,PDF p29 section A descriptor: Question No. 1 to 16 are Multiple Choice type questions carrying 1 mark each.
+P02-Q006,P02,29,A,6,,"The diamagnetic species is :
+(A) [Ni(CN)₄]²⁻
+(B) [NiCl₄]²⁻
+(C) [Fe(CN)₆]³⁻
+(D) [CoF₆]³⁻
+[At. No. Co = 27, Fe = 26, Ni = 28]",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_001-010,fa34b47ea4beb6fcdd5c1a1d7fb3469b2b44610f,1,PDF p29 section A descriptor: Question No. 1 to 16 are Multiple Choice type questions carrying 1 mark each.
+P02-Q007,P02,31,A,7,,"Which is the correct IUPAC name for
+(A) Methylchlorobenzene
+(B) Toluene
+(C) 1–Chloro–4–Methylbenzene
+(D) 1–Methyl–4–Chlorobenzene",raw OCR draft + manual source-image transcription and complete visual comparison,assets/P02-Q007_structure.svg,source_checked,verified,,,checkpoint_paper02_questions_001-010,fa34b47ea4beb6fcdd5c1a1d7fb3469b2b44610f,1,PDF p29 section A descriptor: Question No. 1 to 16 are Multiple Choice type questions carrying 1 mark each.
+P02-Q008,P02,31,A,8,,"What will be formed after oxidation reaction of secondary alcohol with chromic anhydride (CrO₃) ?
+(A) Aldehyde
+(B) Ketone
+(C) Carboxylic acid
+(D) Ester",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_001-010,fa34b47ea4beb6fcdd5c1a1d7fb3469b2b44610f,1,PDF p29 section A descriptor: Question No. 1 to 16 are Multiple Choice type questions carrying 1 mark each.
+P02-Q009,P02,31,A,9,,"The conversion of phenol to salicylic acid can be accomplished by
+(A) Reimer-Tiemann reaction
+(B) Friedel-Crafts reaction
+(C) Kolbe reaction
+(D) Coupling reaction",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_001-010,fa34b47ea4beb6fcdd5c1a1d7fb3469b2b44610f,1,PDF p29 section A descriptor: Question No. 1 to 16 are Multiple Choice type questions carrying 1 mark each.
+P02-Q010,P02,31,A,10,,"Which of the following is/are examples of denaturation of protein ?
+(A) Coagulation of egg white
+(B) Curdling of milk
+(C) Clotting of blood
+(D) Both (A) and (B)",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_001-010,fa34b47ea4beb6fcdd5c1a1d7fb3469b2b44610f,1,PDF p29 section A descriptor: Question No. 1 to 16 are Multiple Choice type questions carrying 1 mark each.
 P02-Q011,P02,31,A,11,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
 P02-Q012,P02,31,A,12,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
 P02-Q013,P02,33,A,13,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review

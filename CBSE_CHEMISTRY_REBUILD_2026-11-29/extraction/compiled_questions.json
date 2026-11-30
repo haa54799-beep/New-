@@ -730,5 +730,279 @@
     ],
     "review_notes": "Complete A conversions and ozonolysis narrative, and entire B hydrolysis/oxidation/dehydration narrative compared. Fehling test / Fehling solution test kept as printed, including missing possessives. C5H10/C8H16O2, dilute sulphuric/chromic wording, repeated printed 33 and both identify/write imperatives retained. Single glyph remains unresolved; OCR confidence is not treated as proof. No structures or answers invented.",
     "ledger_text_sha256": "b3e28629b7d4b724e4650146b659d6f105c11f2245746d909b622ee6fd49d876"
+  },
+  {
+    "record_id": "P02-Q001",
+    "source_pages": [
+      29
+    ],
+    "stem": "The charge required for the reduction of 1 mol of MnO₄⁻ to MnO₂ is",
+    "choices": [
+      [
+        "A",
+        "1 F"
+      ],
+      [
+        "B",
+        "3 F"
+      ],
+      [
+        "C",
+        "5 F"
+      ],
+      [
+        "D",
+        "6 F"
+      ]
+    ],
+    "review_notes": "1 mol, MnO4 minus and neutral MnO2, all four Faraday options checked. No electron count/answer inferred.",
+    "ledger_text_sha256": "c30b1e3963c9a4186f33e47280e4fbef16f46913ffb75d2c89ab6f0ddc8f1c25"
+  },
+  {
+    "record_id": "P02-Q002",
+    "source_pages": [
+      29
+    ],
+    "stem": "Which among the following is a false statement ?",
+    "choices": [
+      [
+        "A",
+        "Rate of zero order reaction is independent of initial concentration of reactant."
+      ],
+      [
+        "B",
+        "Half-life of a zero order reaction is inversely proportional to the rate constant."
+      ],
+      [
+        "C",
+        "Molecularity of a reaction may be zero."
+      ],
+      [
+        "D",
+        "For a first order reaction, t_{1/2} = 0.693/k."
+      ]
+    ],
+    "review_notes": "Negative false prompt and all complete option statements checked. Source subscript 1/2 on t retained as explicit typesetting markup. No scientific distractor corrected.",
+    "ledger_text_sha256": "5ded6005cb3ebb31b34c48955bde2a1693b76144eb477d169a1c5c84ba913f89"
+  },
+  {
+    "record_id": "P02-Q003",
+    "source_pages": [
+      29
+    ],
+    "stem": "The number of molecules that react with each other in an elementary reaction is a measure of the :",
+    "choices": [
+      [
+        "A",
+        "activation energy of the reaction"
+      ],
+      [
+        "B",
+        "stoichiometry of the reaction"
+      ],
+      [
+        "C",
+        "molecularity of the reaction"
+      ],
+      [
+        "D",
+        "order of the reaction"
+      ]
+    ],
+    "review_notes": "Complete two-line stem, four option terms and source colon compared.",
+    "ledger_text_sha256": "80577bab7ced3303b9d6a75fe723eedff05ac95e9e28a8c145166f1091b7688d"
+  },
+  {
+    "record_id": "P02-Q004",
+    "source_pages": [
+      29
+    ],
+    "stem": "The element having [Ar]3d¹⁰4s¹ electronic configuration is",
+    "choices": [
+      [
+        "A",
+        "Cu"
+      ],
+      [
+        "B",
+        "Zn"
+      ],
+      [
+        "C",
+        "Cr"
+      ],
+      [
+        "D",
+        "Mn"
+      ]
+    ],
+    "review_notes": "Argon bracket, 3d10/4s1 superscripts and all element labels/source order checked. No electron configuration normalized or answer chosen.",
+    "ledger_text_sha256": "75bfda85c12491607a79e9d66ad68da8e5f722956ecf640927f38ade3ca8d21c"
+  },
+  {
+    "record_id": "P02-Q005",
+    "source_pages": [
+      29
+    ],
+    "stem": "The complex ions [Co(NH₃)₅ (NO₂)]²⁺ and [Co(NH₃)₅(ONO)]²⁺ are called",
+    "choices": [
+      [
+        "A",
+        "Ionization isomers"
+      ],
+      [
+        "B",
+        "Linkage isomers"
+      ],
+      [
+        "C",
+        "Co-ordination isomers"
+      ],
+      [
+        "D",
+        "Geometrical isomers"
+      ]
+    ],
+    "review_notes": "Both full ions including 5 multiplier, NO2 versus ONO, outside 2+ charges and all capitalized option names compared. Co-ordination hyphen retained.",
+    "ledger_text_sha256": "d4874598e86bf4e4ea9da4605efd22e6ceb9dc4f409c1e5f70a3d3867c560b8c"
+  },
+  {
+    "record_id": "P02-Q006",
+    "source_pages": [
+      29
+    ],
+    "stem": "The diamagnetic species is :",
+    "choices": [
+      [
+        "A",
+        "[Ni(CN)₄]²⁻"
+      ],
+      [
+        "B",
+        "[NiCl₄]²⁻"
+      ],
+      [
+        "C",
+        "[Fe(CN)₆]³⁻"
+      ],
+      [
+        "D",
+        "[CoF₆]³⁻"
+      ]
+    ],
+    "body_text": "[At. No. Co = 27, Fe = 26, Ni = 28]",
+    "review_notes": "All ligand indices and 2-/3- charges checked directly, including Cl rather than CI and CoF6. Complete atomic-number bracket retained after choices; it is question-specific data.",
+    "ledger_text_sha256": "6c71cfddae4e4a68677b399f7b73bf33b46f5b41aa068c1a982b0d14f7b0e4e8"
+  },
+  {
+    "record_id": "P02-Q007",
+    "source_pages": [
+      31
+    ],
+    "stem": "Which is the correct IUPAC name for",
+    "body_assets": [
+      "assets/P02-Q007_structure.svg"
+    ],
+    "choices": [
+      [
+        "A",
+        "Methylchlorobenzene"
+      ],
+      [
+        "B",
+        "Toluene"
+      ],
+      [
+        "C",
+        "1–Chloro–4–Methylbenzene"
+      ],
+      [
+        "D",
+        "1–Methyl–4–Chlorobenzene"
+      ]
+    ],
+    "review_notes": "Source has no question mark after for. Para CH3 and Cl attachments, three drawn double-bond positions and all option numbering/capitalization checked. SVG render compared; original crop retained. Keep ring between stem and options.",
+    "ledger_text_sha256": "6c31f6b552190bddf784e217dc3d04e51cd12e0d109feb7d1b351dc2a73e33c4"
+  },
+  {
+    "record_id": "P02-Q008",
+    "source_pages": [
+      31
+    ],
+    "stem": "What will be formed after oxidation reaction of secondary alcohol with chromic anhydride (CrO₃) ?",
+    "choices": [
+      [
+        "A",
+        "Aldehyde"
+      ],
+      [
+        "B",
+        "Ketone"
+      ],
+      [
+        "C",
+        "Carboxylic acid"
+      ],
+      [
+        "D",
+        "Ester"
+      ]
+    ],
+    "review_notes": "Complete two-line stem, CrO3 index and all choices compared; no product selected.",
+    "ledger_text_sha256": "1da389fa21b72452f711534e5f52292d4ef48a2de9e10dc35a0fe0717e888627"
+  },
+  {
+    "record_id": "P02-Q009",
+    "source_pages": [
+      31
+    ],
+    "stem": "The conversion of phenol to salicylic acid can be accomplished by",
+    "choices": [
+      [
+        "A",
+        "Reimer-Tiemann reaction"
+      ],
+      [
+        "B",
+        "Friedel-Crafts reaction"
+      ],
+      [
+        "C",
+        "Kolbe reaction"
+      ],
+      [
+        "D",
+        "Coupling reaction"
+      ]
+    ],
+    "review_notes": "All reaction names, order, capitalization and hyphens checked against image. No apostrophe or modernized name added.",
+    "ledger_text_sha256": "f5f6e0931fbf40c41f03c1c12268a03f493f783a8f928a2faab0f8212bd77c15"
+  },
+  {
+    "record_id": "P02-Q010",
+    "source_pages": [
+      31
+    ],
+    "stem": "Which of the following is/are examples of denaturation of protein ?",
+    "choices": [
+      [
+        "A",
+        "Coagulation of egg white"
+      ],
+      [
+        "B",
+        "Curdling of milk"
+      ],
+      [
+        "C",
+        "Clotting of blood"
+      ],
+      [
+        "D",
+        "Both (A) and (B)"
+      ]
+    ],
+    "review_notes": "is/are slash wording and singular protein retained. All option wording and cross-reference D compared. Repeated material across papers remains a distinct record.",
+    "ledger_text_sha256": "de18220b52a10b669e27b74db6ebac06d71d5b4aa466d232c4e112be97cde18a"
   }
 ]
