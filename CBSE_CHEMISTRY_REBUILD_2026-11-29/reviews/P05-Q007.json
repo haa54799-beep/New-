@@ -1,0 +1,44 @@
+{
+  "record_id": "P05-Q007",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper05_questions_001-010",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with English PDF97/99/101/103, all ten complete stems/choices/formulas/source emphasis/marks descriptor. Three original-vector structural assets rendered/opened and compared with source pages. All source scientific distractors preserved.",
+  "notes": "Full stem and all four options compared. A is source aniline structure, preserved as vector, preview opened and ring/NH2 bonds inspected. Render within A option; empty A textual string is intentional graphic content. B/C/D full ethylamine formulas retained, not named.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "a334d1c21e2ff6309e589d18427f75c08b08832f7c33285cb61521df664c77de",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P05_001-010.json",
+      "sha256": "a613dcdcf2ba2a92dc18e56a8ccf21e105b83d83dc762a5d518708bf068270f0"
+    },
+    {
+      "path": "assets/source_evidence/page_101.png",
+      "sha256": "623c31a509faf8357ee9ddde4d547e6f6a8e8343f9cdbcfa284924b53effb565"
+    },
+    {
+      "path": "assets/P05-Q007_A.svg",
+      "sha256": "1ff08ae8b8f7ede60d56512925cdd70bf976517dd519fe56123881d67cc42c9f"
+    },
+    {
+      "path": "assets/P05-Q007_A_render.png",
+      "sha256": "b5317c3ee98166a2dca9c590341d20751d3f1fb2596ac6143b9017d0baf8714f"
+    },
+    {
+      "path": "assets/fallbacks/P05-Q007_A_source.png",
+      "sha256": "608e1babac1b8dc609edbce3fead1950dfdc39c7b32de855a18cf88a27c0104f"
+    }
+  ],
+  "batch_source": "extraction/batch_P05_001-010.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

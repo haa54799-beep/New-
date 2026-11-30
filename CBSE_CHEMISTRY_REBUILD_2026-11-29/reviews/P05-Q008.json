@@ -1,0 +1,32 @@
+{
+  "record_id": "P05-Q008",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper05_questions_001-010",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with English PDF97/99/101/103, all ten complete stems/choices/formulas/source emphasis/marks descriptor. Three original-vector structural assets rendered/opened and compared with source pages. All source scientific distractors preserved.",
+  "notes": "Complete stem and all four source alternatives, every scientific index/charge, source punctuation and capitalization compared directly to original page image; no answer or correction supplied.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "61b20d77a02d0c83e0a684c35de7f55b356299c98a5558f91bd272c7161d6a9b",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P05_001-010.json",
+      "sha256": "a613dcdcf2ba2a92dc18e56a8ccf21e105b83d83dc762a5d518708bf068270f0"
+    },
+    {
+      "path": "assets/source_evidence/page_101.png",
+      "sha256": "623c31a509faf8357ee9ddde4d547e6f6a8e8343f9cdbcfa284924b53effb565"
+    }
+  ],
+  "batch_source": "extraction/batch_P05_001-010.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

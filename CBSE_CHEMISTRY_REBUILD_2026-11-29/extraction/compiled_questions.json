@@ -3288,5 +3288,316 @@
       }
     ],
     "ledger_text_sha256": "56a20a6a9f154129930dd6d8c554950d8317267146bf0f8e4f973bc69de72c30"
+  },
+  {
+    "record_id": "P05-Q001",
+    "source_pages": [
+      97
+    ],
+    "stem": "Williamson synthesis of preparing unsymmetrical ether is :",
+    "review_notes": "Complete stem and all four source alternatives, every scientific index/charge, source punctuation and capitalization compared directly to original page image; no answer or correction supplied.",
+    "choices": [
+      [
+        "A",
+        "S_N1 reaction"
+      ],
+      [
+        "B",
+        "S_N2 reaction"
+      ],
+      [
+        "C",
+        "Electrophilic addition reaction"
+      ],
+      [
+        "D",
+        "Elimination reaction"
+      ]
+    ],
+    "ledger_text_sha256": "88f29a79ca77a2517735e45839404c48d39dd13a01e12b0a9703f02ffd5adeb1"
+  },
+  {
+    "record_id": "P05-Q002",
+    "source_pages": [
+      97
+    ],
+    "stem": "Which of the following compounds would be hydrolysed by aqueous KOH most easily ?",
+    "review_notes": "All four original labelled structural choices compared in opened source-vector preview: vinyl/ethyl/isopropyl/allyl Br formulas and branch position retained. No compound names substituted for drawn source structures.",
+    "body_assets": [
+      "assets/P05-Q002_choices.svg"
+    ],
+    "graphic_choice_labels": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "extra_evidence": [
+      "assets/P05-Q002_choices_render.png",
+      "assets/fallbacks/P05-Q002_choices_source.png"
+    ],
+    "ledger_text_sha256": "e1102dcee6ebfa19d0e4b9afe719ef22c4f28d3c6e24da0e5e73341c430ba409"
+  },
+  {
+    "record_id": "P05-Q003",
+    "source_pages": [
+      99
+    ],
+    "stem": "According to Werner’s theory of coordination compounds :",
+    "review_notes": "Complete stem and all four source alternatives, every scientific index/charge, source punctuation and capitalization compared directly to original page image; no answer or correction supplied.",
+    "choices": [
+      [
+        "A",
+        "Primary valences are ionisable."
+      ],
+      [
+        "B",
+        "Secondary valences are ionisable."
+      ],
+      [
+        "C",
+        "Both primary and secondary valences are non-ionisable."
+      ],
+      [
+        "D",
+        "Both primary and secondary valences are ionisable."
+      ]
+    ],
+    "ledger_text_sha256": "5a68a6916b3ad8d51664d71b6db6b48cc73b2a30cd3fcfb596dbee5b52484796"
+  },
+  {
+    "record_id": "P05-Q004",
+    "source_pages": [
+      99
+    ],
+    "stem": "Which of the following complex ion is not optically active ?",
+    "review_notes": "Complete stem and all four source alternatives, every scientific index/charge, source punctuation and capitalization compared directly to original page image; no answer or correction supplied.",
+    "emphasis_spans": [
+      {
+        "text": "not",
+        "style": "bold_italic"
+      },
+      {
+        "text": "cis",
+        "style": "italic"
+      },
+      {
+        "text": "trans",
+        "style": "italic"
+      }
+    ],
+    "choices": [
+      [
+        "A",
+        "[Co(ox)₃]³⁻"
+      ],
+      [
+        "B",
+        "cis-[Co(en)₂Cl₂]⁺"
+      ],
+      [
+        "C",
+        "trans-[Co(en)₂Cl₂]⁺"
+      ],
+      [
+        "D",
+        "[Co(en)₃]³⁺"
+      ]
+    ],
+    "ledger_text_sha256": "ffe64b42a1f6e8028a644f93b7d59f266e59bdd53733530c405ad079549c9716"
+  },
+  {
+    "record_id": "P05-Q005",
+    "source_pages": [
+      99
+    ],
+    "stem": "Which of the following is the softest metal ?",
+    "review_notes": "Complete stem and all four source alternatives, every scientific index/charge, source punctuation and capitalization compared directly to original page image; no answer or correction supplied.",
+    "choices": [
+      [
+        "A",
+        "Zn"
+      ],
+      [
+        "B",
+        "Sc"
+      ],
+      [
+        "C",
+        "Cu"
+      ],
+      [
+        "D",
+        "Fe"
+      ]
+    ],
+    "ledger_text_sha256": "0e0e83f963ac57921fd93763837b5963f159ee8d0fc336e5f27af9cf03620886"
+  },
+  {
+    "record_id": "P05-Q006",
+    "source_pages": [
+      101
+    ],
+    "stem": "In the Hinsberg’s method for separation of primary, secondary and tertiary amines, the reagent used is :",
+    "review_notes": "Complete prompt and all four options checked. C is graphical benzene–SO2Cl, preserved as original vector and opened/compared; C text empty intentionally because its source content is the graphic, not an omission. Render structure inside C option rather than as a stem image; other options remain editable text.",
+    "body_assets": [
+      "assets/P05-Q006_C.svg"
+    ],
+    "choice_assets": {
+      "C": "assets/P05-Q006_C.svg"
+    },
+    "asset_placements": [
+      {
+        "asset": "assets/P05-Q006_C.svg",
+        "choice": "C"
+      }
+    ],
+    "extra_evidence": [
+      "assets/P05-Q006_C_render.png",
+      "assets/fallbacks/P05-Q006_C_source.png"
+    ],
+    "choices": [
+      [
+        "A",
+        "Nitrous acid"
+      ],
+      [
+        "B",
+        "CHCl₃ + aq. NaOH"
+      ],
+      [
+        "C",
+        ""
+      ],
+      [
+        "D",
+        "HCl / ZnCl₂"
+      ]
+    ],
+    "ledger_text_sha256": "e7d6ee54bafac9257e91ab02016e3c53e445900df995e628370d1ab7a82903c8"
+  },
+  {
+    "record_id": "P05-Q007",
+    "source_pages": [
+      101
+    ],
+    "stem": "Which one of the following amines gives an alcohol on reaction with HNO₂ ?",
+    "review_notes": "Full stem and all four options compared. A is source aniline structure, preserved as vector, preview opened and ring/NH2 bonds inspected. Render within A option; empty A textual string is intentional graphic content. B/C/D full ethylamine formulas retained, not named.",
+    "body_assets": [
+      "assets/P05-Q007_A.svg"
+    ],
+    "choice_assets": {
+      "A": "assets/P05-Q007_A.svg"
+    },
+    "asset_placements": [
+      {
+        "asset": "assets/P05-Q007_A.svg",
+        "choice": "A"
+      }
+    ],
+    "extra_evidence": [
+      "assets/P05-Q007_A_render.png",
+      "assets/fallbacks/P05-Q007_A_source.png"
+    ],
+    "choices": [
+      [
+        "A",
+        ""
+      ],
+      [
+        "B",
+        "C₂H₅NH₂"
+      ],
+      [
+        "C",
+        "(C₂H₅)₂NH"
+      ],
+      [
+        "D",
+        "(C₂H₅)₃N"
+      ]
+    ],
+    "ledger_text_sha256": "a334d1c21e2ff6309e589d18427f75c08b08832f7c33285cb61521df664c77de"
+  },
+  {
+    "record_id": "P05-Q008",
+    "source_pages": [
+      101
+    ],
+    "stem": "The freezing point of one molal KCl solution, assuming KCl to be completely dissociated in water, is : (K_f for water = 1·86 K kg mol⁻¹)",
+    "review_notes": "Complete stem and all four source alternatives, every scientific index/charge, source punctuation and capitalization compared directly to original page image; no answer or correction supplied.",
+    "choices": [
+      [
+        "A",
+        "– 3·72°C"
+      ],
+      [
+        "B",
+        "+ 3·72°C"
+      ],
+      [
+        "C",
+        "– 1·86°C"
+      ],
+      [
+        "D",
+        "+ 2·72°C"
+      ]
+    ],
+    "ledger_text_sha256": "61b20d77a02d0c83e0a684c35de7f55b356299c98a5558f91bd272c7161d6a9b"
+  },
+  {
+    "record_id": "P05-Q009",
+    "source_pages": [
+      103
+    ],
+    "stem": "A solution of acetone in ethanol :",
+    "review_notes": "Complete stem and all four source alternatives, every scientific index/charge, source punctuation and capitalization compared directly to original page image; no answer or correction supplied.",
+    "choices": [
+      [
+        "A",
+        "obeys Raoult’s law."
+      ],
+      [
+        "B",
+        "forms an ideal solution."
+      ],
+      [
+        "C",
+        "shows a positive deviation from Raoult’s law."
+      ],
+      [
+        "D",
+        "shows a negative deviation from Raoult’s law."
+      ]
+    ],
+    "ledger_text_sha256": "516ff36c1b8267da6e43c2da0b53a77c1b8b7a5d83aa95ceae873e20ab01880c"
+  },
+  {
+    "record_id": "P05-Q010",
+    "source_pages": [
+      103
+    ],
+    "stem": "Which of the following cell converts the energy of combustion of fuel into electrical energy ?",
+    "review_notes": "Complete stem and all four source alternatives, every scientific index/charge, source punctuation and capitalization compared directly to original page image; no answer or correction supplied.",
+    "choices": [
+      [
+        "A",
+        "Mercury cell"
+      ],
+      [
+        "B",
+        "Fuel cell"
+      ],
+      [
+        "C",
+        "Dry cell"
+      ],
+      [
+        "D",
+        "Lead storage cell"
+      ]
+    ],
+    "ledger_text_sha256": "6f4dcf7fa477eb865225a7a126bd6b8f583def240f329518ac043fc72bfdb2d0"
   }
 ]

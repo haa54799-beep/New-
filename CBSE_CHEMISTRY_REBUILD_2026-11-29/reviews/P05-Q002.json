@@ -1,0 +1,44 @@
+{
+  "record_id": "P05-Q002",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper05_questions_001-010",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with English PDF97/99/101/103, all ten complete stems/choices/formulas/source emphasis/marks descriptor. Three original-vector structural assets rendered/opened and compared with source pages. All source scientific distractors preserved.",
+  "notes": "All four original labelled structural choices compared in opened source-vector preview: vinyl/ethyl/isopropyl/allyl Br formulas and branch position retained. No compound names substituted for drawn source structures.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "e1102dcee6ebfa19d0e4b9afe719ef22c4f28d3c6e24da0e5e73341c430ba409",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P05_001-010.json",
+      "sha256": "a613dcdcf2ba2a92dc18e56a8ccf21e105b83d83dc762a5d518708bf068270f0"
+    },
+    {
+      "path": "assets/source_evidence/page_097.png",
+      "sha256": "6aea5e4d429101b27bfad9329f4cbc1fff0df8290f292d84e73bd820d1662874"
+    },
+    {
+      "path": "assets/P05-Q002_choices.svg",
+      "sha256": "aad6854ca7e1ed7392dd67dcf35faced52303f95501805f41e4332724f82e0b7"
+    },
+    {
+      "path": "assets/P05-Q002_choices_render.png",
+      "sha256": "ddaff3ddb833b5b5674ca54587a4b7f273619ada3e21022cce911cdfdc7a3282"
+    },
+    {
+      "path": "assets/fallbacks/P05-Q002_choices_source.png",
+      "sha256": "81c64e14ebd559db9cb1b42522fc0c2a96d231858240672e603570d6a40f7e6d"
+    }
+  ],
+  "batch_source": "extraction/batch_P05_001-010.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

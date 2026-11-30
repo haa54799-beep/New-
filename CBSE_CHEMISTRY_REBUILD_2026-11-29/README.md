@@ -1,7 +1,7 @@
 # CBSE Class 12 Chemistry — fresh reconstruction
 
 ## Current status (interim; not final)
-Eight source papers; 264 parent occurrences in a fresh source-label inventory. Extracted: 132. Source-checked: 132. Verified: 131. Needs review: 132. Specific unresolved records: 1. Next record: **P01-Q033**.
+Eight source papers; 264 parent occurrences in a fresh source-label inventory. Extracted: 142. Source-checked: 142. Verified: 141. Needs review: 122. Specific unresolved records: 1. Next record: **P01-Q033**.
 
 No final DOCX or PDF has been published. Final export and independent audit phases are pending; an incomplete proof must never be named final_question_collection.docx/pdf. The historical reconstruction was not recovered; none of its claims were imported as verification evidence.
 
@@ -17,7 +17,7 @@ No final DOCX or PDF has been published. Final export and independent audit phas
 
 ## Resume without repeating reviewed work
 1. Read `progress_manifest.json` and the latest checkpoint receipt. If the omitted environment is absent, run `sh scripts/bootstrap.sh` from this directory (installs the locked dependencies and enforces headless OpenCV). Validate source hashes and reopen the ledger. Do not rerun the occurrence-index initializer: it refuses to overwrite extracted content.
-2. Earliest nonverified record: **P01-Q033**. Keep unresolved items explicitly queued; next new extraction is **P05-Q001**. Process at most 10 parent occurrences per batch. Render source pages using PyMuPDF; compare complete wording and all parts/ORs/marks/notation/assets directly. Raw OCR is only a draft.
+2. Earliest nonverified record: **P01-Q033**. Keep unresolved items explicitly queued; next new extraction is **P05-Q011**. Process at most 10 parent occurrences per batch. Render source pages using PyMuPDF; compare complete wording and all parts/ORs/marks/notation/assets directly. Raw OCR is only a draft.
 3. Save structured batch JSON with source-comparison notes; use `scripts/apply_reviewed_batch.py extraction/BATCH.json` only AFTER actual image review. It does not perform review and must never be used to auto-certify OCR. Preserve shared instructions in batch JSON.
 4. Run `scripts/update_status.py`, then `scripts/persist.py UNIQUE_CHECKPOINT_NAME`. The latter validates sources/review evidence, commits, writes two ZIP copies, reopens and compares every archive member, then commits receipts.
 5. Run `scripts/publish_checkpoint.py` to push ONLY current branch `arena/c2c6fc2d-new`, confirm the remote ref, save publication evidence, and push its receipt. It fails rather than claiming success on a rejected push. Run `scripts/check_resume.py` for mechanical recovery checks; capture its JSON output outside the project or in memory before writing logs (an empty redirected in-project JSON is correctly rejected). The ledger commit_id is review-base context; checkpoint receipts record the later content commit.

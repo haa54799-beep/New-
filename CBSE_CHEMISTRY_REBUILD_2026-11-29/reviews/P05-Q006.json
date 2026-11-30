@@ -1,0 +1,44 @@
+{
+  "record_id": "P05-Q006",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper05_questions_001-010",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with English PDF97/99/101/103, all ten complete stems/choices/formulas/source emphasis/marks descriptor. Three original-vector structural assets rendered/opened and compared with source pages. All source scientific distractors preserved.",
+  "notes": "Complete prompt and all four options checked. C is graphical benzene–SO2Cl, preserved as original vector and opened/compared; C text empty intentionally because its source content is the graphic, not an omission. Render structure inside C option rather than as a stem image; other options remain editable text.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "e7d6ee54bafac9257e91ab02016e3c53e445900df995e628370d1ab7a82903c8",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P05_001-010.json",
+      "sha256": "a613dcdcf2ba2a92dc18e56a8ccf21e105b83d83dc762a5d518708bf068270f0"
+    },
+    {
+      "path": "assets/source_evidence/page_101.png",
+      "sha256": "623c31a509faf8357ee9ddde4d547e6f6a8e8343f9cdbcfa284924b53effb565"
+    },
+    {
+      "path": "assets/P05-Q006_C.svg",
+      "sha256": "4317e7c2e1f9ae30ca3a0540497be3026926d54a584e7b7ff57ddbd93f2588da"
+    },
+    {
+      "path": "assets/P05-Q006_C_render.png",
+      "sha256": "50ef4dde79032c78bbb53551049f347cdd80a01e35d8b2ac4b2c815ca645c8f5"
+    },
+    {
+      "path": "assets/fallbacks/P05-Q006_C_source.png",
+      "sha256": "de96439c8432375afac647e62c10f148a2993f2eab3f28b68ce07fe29f7b3ecd"
+    }
+  ],
+  "batch_source": "extraction/batch_P05_001-010.json",
+  "final_export_visual_check": "pending; no final export yet"
+}
