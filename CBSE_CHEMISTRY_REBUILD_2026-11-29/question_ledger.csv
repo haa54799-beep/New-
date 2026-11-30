@@ -129,9 +129,37 @@ Answer the following questions :
 (c) Which is a stronger acid – phenol or cresol ? Give reason.
 OR
 (c) Write the IUPAC name of the product formed in the Reimer-Tiemann reaction.",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper01_questions_021-030,710a9bce4add28376106e86dbd1d385aa8fc6e2a,4,PDF p19: a 2; b 1; c 1; OR c 1
-P01-Q031,P01,19;21,E,31,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review
-P01-Q032,P01,21;23,E,32,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review
-P01-Q033,P01,23,E,33,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review
+P01-Q031,P01,19;21,E,31,(A)/(a)/(b)/(i)/(ii); OR printed 31.(B)/(a)/(b),"(A) (a) Write the cell reaction and calculate the e.m.f. of the following cell at 298 K :
+Sn(s) | Sn²⁺ (0.004 M) || H⁺ (0.02 M) | H₂(g) (1 Bar) | Pt (s)
+(Given : E°_{Sn²⁺/Sn} = –0.14 V, E°_{H⁺ | H₂(g), Pt} = 0.00V)
+(b) Account for the following ;
+(i) On the basis of E° values, O₂ gas should be liberated at anode but it is Cl₂ gas which is liberated in the electrolysis of aqueous NaCl.
+(ii) Conductivity of CH₃COOH decreases on dilution.
+OR
+31. (B) (a) Write the anode and cathode reactions and the overall cell reaction occurring in a lead storage battery during its use.
+(b) Calculate the potential for half-cell containing 0.01 M K₂Cr₂O₇(aq), 0.01 M Cr³⁺ (aq) and 1.0 × 10⁻⁴ M H⁺(aq).
+The half cell reaction is
+Cr₂O₇²⁻(aq) + 14H⁺(aq) + 6e⁻ ⟶ 2Cr³⁺(aq) + 7H₂O(l)
+and the standard electrode potential is given as E° = 1.33 V.
+[Given : log 10 = 1]",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper01_questions_031-033,55d45d3c4b864d38bbf59e0a4fc8490549dbaabc,5,PDF p19: A (3 + 2 = 5); PDF p21: B (2 + 3 = 5)
+P01-Q032,P01,21;23,E,32,(A)/(a)/(b)/(c)/(d)/(e); OR printed 32.(B)/(a)/(b)/(c),"(A) Answer the following :
+(a) Low spin tetrahedral complexes are not known.
+(b) Co²⁺ is easily oxidised to Co³⁺ in the presence of a strong ligand
+[At. No. of Co = 27]
+(c) What type of isomerism is shown by the complex [Co(NH₃)₆] [Cr(CN)₆] ?
+(d) Why a solution of [Ni(H₂O)₆]²⁺ is green while a solution of [Ni(CN)₄]²⁻ is colourless. (At. No. of Ni = 28)
+(e) Write the IUPAC name of the following complex : [Co(NH₃)₅(CO₃)]Cl
+OR
+32. (B) (a) What is meant by ‘Chelate effect’ ? Give an example.
+(b) Write the hybridization and magnetic behaviour of [Fe(CN)₆]⁴⁻.
+(Atomic number : Fe = 26)
+(c) If PtCl₂ · 2NH₃ does not react with AgNO₃, what will be its formula ?",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper01_questions_031-033,55d45d3c4b864d38bbf59e0a4fc8490549dbaabc,5,PDF p21: A 5; PDF p23: B (2 + 2 + 1 = 5)
+P01-Q033,P01,23,E,33,(A)/(a)/(i)/(ii)/(b); OR printed 33.(B),"(A) (a) Carry out the following conversions :
+(i) Ethanal to But-2-enal
+(ii) Propanoic acid to ethane
+(b) An alkene A with molecular formula C₅H₁₀ on ozonolysis gives a mixture of two compounds B and C. Compound B gives positive Fehling test and also reacts with iodine and NaOH solution. Compound C does not give Fehling solution test but forms iodoform. Identify the compounds A, B and C.
+OR
+33. (B) An organic compound (A) (molecular formula C₈H₁₆O₂) was hydrolysed with dilute sulphuric acid to get a carboxylic acid (B) and an alcohol (C). Oxidation of (C) with chromic acid produced (B). (C) on dehydration gives But-l-ene. Identify (A), (B) and (C) and write chemical equations for the reactions involved.",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,unresolved,The glyph after But- in OR B visually resembles lowercase l and both full-page OCR and 3.5-scale crop OCR read But-l-ene. It may be source typography/typo rather than numeral 1. Provisional literal l retained; do not silently replace with 1 based on chemistry. Need glyph-level adjudication against same-page digit/letter exemplars or another independent recognizer before Verified. Complete other wording and both alternatives are source-checked.,,checkpoint_paper01_questions_031-033,55d45d3c4b864d38bbf59e0a4fc8490549dbaabc,5,PDF p23: A (2 + 3 = 5); B 5
 P02-Q001,P02,29,A,1,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
 P02-Q002,P02,29,A,2,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
 P02-Q003,P02,29,A,3,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review

@@ -1,0 +1,40 @@
+{
+  "record_id": "P01-Q033",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper01_questions_031-033",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with rendered source PDF pages 19, 21 and 23, plus enlarged source crops for Q31 cell data and Q33 glyph. Complete text/alternatives inspected; Q33 remains UNRESOLVED, not Verified, because the glyph in But-l-ene cannot yet be certified as lowercase l versus numeral 1 without silently correcting source.",
+  "notes": "Complete A conversions and ozonolysis narrative, and entire B hydrolysis/oxidation/dehydration narrative compared. Fehling test / Fehling solution test kept as printed, including missing possessives. C5H10/C8H16O2, dilute sulphuric/chromic wording, repeated printed 33 and both identify/write imperatives retained. Single glyph remains unresolved; OCR confidence is not treated as proof. No structures or answers invented.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "b3e28629b7d4b724e4650146b659d6f105c11f2245746d909b622ee6fd49d876",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P01_031-033.json",
+      "sha256": "64f830b808c13001fd1a5b74e8d71a9ae2baf1f5e1917a810504e78ada96ffb8"
+    },
+    {
+      "path": "assets/source_evidence/page_023.png",
+      "sha256": "cec6b04f42568e4441659188dd4ceebde6c3730564201dbc43134ad1e322264f"
+    },
+    {
+      "path": "assets/source_evidence/P01-Q033_uncertain_glyph.png",
+      "sha256": "8a79ea98c7ec275b8e9bc767a5c842deac1bb4bf5360fdf73bb916bfab384046"
+    },
+    {
+      "path": "extraction/P01-Q033_alternate_crop_ocr.json",
+      "sha256": "7abd1f056dfc41f13d4fbd15c2144da496e6fe875283c4e85e2c7ab93ec84d77"
+    }
+  ],
+  "batch_source": "extraction/batch_P01_031-033.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

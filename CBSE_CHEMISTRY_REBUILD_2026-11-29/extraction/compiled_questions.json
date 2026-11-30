@@ -656,5 +656,79 @@
     ],
     "review_notes": "Full four-sentence case passage and printed Since, grammar retained. o–/p– position labels and all compound names checked. Both reagents and all b/c/OR c wording retained, with OR only on c. Q31 section heading begins below and was excluded from this question.",
     "ledger_text_sha256": "bfebdb0d68d076d3ecf4b2ad911e17d1bcae87c74ebdddd53722812608b22272"
+  },
+  {
+    "record_id": "P01-Q031",
+    "source_pages": [
+      19,
+      21
+    ],
+    "stem": "(A) (a) Write the cell reaction and calculate the e.m.f. of the following cell at 298 K :",
+    "body_text": "Sn(s) | Sn²⁺ (0.004 M) || H⁺ (0.02 M) | H₂(g) (1 Bar) | Pt (s)\n(Given : E°_{Sn²⁺/Sn} = –0.14 V, E°_{H⁺ | H₂(g), Pt} = 0.00V)\n(b) Account for the following ;\n(i) On the basis of E° values, O₂ gas should be liberated at anode but it is Cl₂ gas which is liberated in the electrolysis of aqueous NaCl.\n(ii) Conductivity of CH₃COOH decreases on dilution.\nOR\n31. (B) (a) Write the anode and cathode reactions and the overall cell reaction occurring in a lead storage battery during its use.\n(b) Calculate the potential for half-cell containing 0.01 M K₂Cr₂O₇(aq), 0.01 M Cr³⁺ (aq) and 1.0 × 10⁻⁴ M H⁺(aq).\nThe half cell reaction is\nCr₂O₇²⁻(aq) + 14H⁺(aq) + 6e⁻ ⟶ 2Cr³⁺(aq) + 7H₂O(l)\nand the standard electrode potential is given as E° = 1.33 V.\n[Given : log 10 = 1]",
+    "subquestion_labels": "(A)/(a)/(b)/(i)/(ii); OR printed 31.(B)/(a)/(b)",
+    "marks_source": "PDF p19: A (3 + 2 = 5); PDF p21: B (2 + 3 = 5)",
+    "marks_placements": [
+      {
+        "part": "A",
+        "value": "(3 + 2 = 5)"
+      },
+      {
+        "part": "B",
+        "value": "(2 + 3 = 5)"
+      }
+    ],
+    "review_notes": "Both complete A and OR B across pages checked. Repeated printed number 31 before B retained in body rather than inventing another parent. All concentrations, 298 K, 1 Bar, phase boundaries, E degree/subscripts, minus signs, log data, coefficients, electron charge and liquid l in H2O compared. Account for the following uses semicolon as printed. No cell reaction/answer inferred.",
+    "ledger_text_sha256": "9b2afe8a26932b2631d5ecd290be13d15f716389035efa2b1223cfd3c2c42c55"
+  },
+  {
+    "record_id": "P01-Q032",
+    "source_pages": [
+      21,
+      23
+    ],
+    "stem": "(A) Answer the following :",
+    "body_text": "(a) Low spin tetrahedral complexes are not known.\n(b) Co²⁺ is easily oxidised to Co³⁺ in the presence of a strong ligand\n[At. No. of Co = 27]\n(c) What type of isomerism is shown by the complex [Co(NH₃)₆] [Cr(CN)₆] ?\n(d) Why a solution of [Ni(H₂O)₆]²⁺ is green while a solution of [Ni(CN)₄]²⁻ is colourless. (At. No. of Ni = 28)\n(e) Write the IUPAC name of the following complex : [Co(NH₃)₅(CO₃)]Cl\nOR\n32. (B) (a) What is meant by ‘Chelate effect’ ? Give an example.\n(b) Write the hybridization and magnetic behaviour of [Fe(CN)₆]⁴⁻.\n(Atomic number : Fe = 26)\n(c) If PtCl₂ · 2NH₃ does not react with AgNO₃, what will be its formula ?",
+    "subquestion_labels": "(A)/(a)/(b)/(c)/(d)/(e); OR printed 32.(B)/(a)/(b)/(c)",
+    "marks_source": "PDF p21: A 5; PDF p23: B (2 + 2 + 1 = 5)",
+    "marks_placements": [
+      {
+        "part": "A",
+        "value": "5"
+      },
+      {
+        "part": "B",
+        "value": "(2 + 2 + 1 = 5)"
+      }
+    ],
+    "review_notes": "All five A items and three B items compared across page boundary. Original statements/punctuation not rewritten into questions. Source complex Co(NH3)5(CO3) inside brackets retained without nomenclature/stoichiometric correction. All CN/H2O indices, 2+/2-/4- charges, Co/Ni/Fe atomic numbers, dot compound and AgNO3 checked. Repeated number 32 before B retained as a printed alternative label within one parent.",
+    "ledger_text_sha256": "d1a420204ad90a87cfea9d09eb7bcb55b14cec7960cbf8f5470ca59116da2167"
+  },
+  {
+    "record_id": "P01-Q033",
+    "source_pages": [
+      23
+    ],
+    "stem": "(A) (a) Carry out the following conversions :",
+    "body_text": "(i) Ethanal to But-2-enal\n(ii) Propanoic acid to ethane\n(b) An alkene A with molecular formula C₅H₁₀ on ozonolysis gives a mixture of two compounds B and C. Compound B gives positive Fehling test and also reacts with iodine and NaOH solution. Compound C does not give Fehling solution test but forms iodoform. Identify the compounds A, B and C.\nOR\n33. (B) An organic compound (A) (molecular formula C₈H₁₆O₂) was hydrolysed with dilute sulphuric acid to get a carboxylic acid (B) and an alcohol (C). Oxidation of (C) with chromic acid produced (B). (C) on dehydration gives But-l-ene. Identify (A), (B) and (C) and write chemical equations for the reactions involved.",
+    "subquestion_labels": "(A)/(a)/(i)/(ii)/(b); OR printed 33.(B)",
+    "marks_source": "PDF p23: A (2 + 3 = 5); B 5",
+    "marks_placements": [
+      {
+        "part": "A",
+        "value": "(2 + 3 = 5)"
+      },
+      {
+        "part": "B",
+        "value": "5"
+      }
+    ],
+    "reviewer_status": "unresolved",
+    "uncertainty_notes": "The glyph after But- in OR B visually resembles lowercase l and both full-page OCR and 3.5-scale crop OCR read But-l-ene. It may be source typography/typo rather than numeral 1. Provisional literal l retained; do not silently replace with 1 based on chemistry. Need glyph-level adjudication against same-page digit/letter exemplars or another independent recognizer before Verified. Complete other wording and both alternatives are source-checked.",
+    "extra_evidence": [
+      "assets/source_evidence/P01-Q033_uncertain_glyph.png",
+      "extraction/P01-Q033_alternate_crop_ocr.json"
+    ],
+    "review_notes": "Complete A conversions and ozonolysis narrative, and entire B hydrolysis/oxidation/dehydration narrative compared. Fehling test / Fehling solution test kept as printed, including missing possessives. C5H10/C8H16O2, dilute sulphuric/chromic wording, repeated printed 33 and both identify/write imperatives retained. Single glyph remains unresolved; OCR confidence is not treated as proof. No structures or answers invented.",
+    "ledger_text_sha256": "b3e28629b7d4b724e4650146b659d6f105c11f2245746d909b622ee6fd49d876"
   }
 ]

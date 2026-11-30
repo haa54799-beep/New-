@@ -1,0 +1,36 @@
+{
+  "record_id": "P01-Q032",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper01_questions_031-033",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with rendered source PDF pages 19, 21 and 23, plus enlarged source crops for Q31 cell data and Q33 glyph. Complete text/alternatives inspected; Q33 remains UNRESOLVED, not Verified, because the glyph in But-l-ene cannot yet be certified as lowercase l versus numeral 1 without silently correcting source.",
+  "notes": "All five A items and three B items compared across page boundary. Original statements/punctuation not rewritten into questions. Source complex Co(NH3)5(CO3) inside brackets retained without nomenclature/stoichiometric correction. All CN/H2O indices, 2+/2-/4- charges, Co/Ni/Fe atomic numbers, dot compound and AgNO3 checked. Repeated number 32 before B retained as a printed alternative label within one parent.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "d1a420204ad90a87cfea9d09eb7bcb55b14cec7960cbf8f5470ca59116da2167",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P01_031-033.json",
+      "sha256": "64f830b808c13001fd1a5b74e8d71a9ae2baf1f5e1917a810504e78ada96ffb8"
+    },
+    {
+      "path": "assets/source_evidence/page_021.png",
+      "sha256": "9d17d94fa7cfb7a4051209a7362fe0e278415bf720caf4eea334f4a4ad472c7f"
+    },
+    {
+      "path": "assets/source_evidence/page_023.png",
+      "sha256": "cec6b04f42568e4441659188dd4ceebde6c3730564201dbc43134ad1e322264f"
+    }
+  ],
+  "batch_source": "extraction/batch_P01_031-033.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

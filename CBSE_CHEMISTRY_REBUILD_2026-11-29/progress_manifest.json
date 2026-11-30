@@ -5,17 +5,13 @@
   "phase": "4_question_source_verification_in_progress",
   "total_papers_identified": 8,
   "total_question_occurrences_identified": 264,
-  "questions_extracted": 30,
-  "questions_source_checked": 30,
-  "questions_fully_verified": 30,
-  "questions_needing_review": 234,
-  "unresolved_questions": 0,
-  "last_successfully_saved_checkpoint": "checkpoint_paper01_questions_021-030",
-  "last_successful_backup": {
-    "external_backup": "CBSE_CHEMISTRY_RECOVERY_BACKUPS/checkpoint_paper01_questions_021-030.zip",
-    "project_backup": "CBSE_CHEMISTRY_REBUILD_2026-11-29/backups/checkpoint_paper01_questions_021-030.zip",
-    "sha256": "15f4ab94733f9613da37f75e40ed056c910556a0dfa5651d11cb64a03707b626"
-  },
+  "questions_extracted": 33,
+  "questions_source_checked": 33,
+  "questions_fully_verified": 32,
+  "questions_needing_review": 231,
+  "unresolved_questions": 1,
+  "last_successfully_saved_checkpoint": "checkpoint_paper01_questions_031-033",
+  "last_successful_backup": null,
   "last_successful_git_commit": "3c26f978f873f08407d69acdaf1b08a9fc71717a",
   "final_docx": null,
   "final_pdf": null,
@@ -40,7 +36,7 @@
   "count_semantics": "null = not established; 0 verified means no fresh source comparison yet",
   "source_page_count": 187,
   "occurrence_count_basis": "Fresh 1–33 label inventory in each of eight source papers, with three OCR label omissions visually resolved; not a fidelity/completeness claim for extracted text.",
-  "next_record": "P01-Q031",
+  "next_record": "P01-Q033",
   "scientific_figure_groups_handled": 3,
   "tables_handled": 0
 }

@@ -1,8 +1,8 @@
 # Uncertainty / remaining review — interim
 
-Extracted 30; verified 30; needs review 234; specific unresolved 0. A zero unresolved count is NOT a claim that all remaining questions are clear: unprocessed inventory rows still require full extraction and review. No historical Verified statuses are inherited.
+Extracted 33; verified 32; needs review 231; specific unresolved 1. A zero unresolved count is NOT a claim that all remaining questions are clear: unprocessed inventory rows still require full extraction and review. No historical Verified statuses are inherited.
 
-Next record: P01-Q031.
+Next record: P01-Q033.
 
 ## Representation and publication risks
 - Underscores encode source answer rules; render as blank rules, not a claim of literal underscore counts.
@@ -12,4 +12,11 @@ Next record: P01-Q031.
 - SVG arrow markers failed in a preview; explicit arrowhead paths were substituted and rechecked. Future scientific assets need the same render-and-compare discipline.
 - No final document locations assigned; full export and page-by-page visual audits pending.
 
-Specific unresolved IDs: none among reviewed content.
+Specific unresolved IDs: P01-Q033.
+
+## Specific saved source uncertainties
+
+### P01-Q033
+
+The glyph after But- in OR B visually resembles lowercase l and both full-page OCR and 3.5-scale crop OCR read But-l-ene. It may be source typography/typo rather than numeral 1. Provisional literal l retained; do not silently replace with 1 based on chemistry. Need glyph-level adjudication against same-page digit/letter exemplars or another independent recognizer before Verified. Complete other wording and both alternatives are source-checked.
+
