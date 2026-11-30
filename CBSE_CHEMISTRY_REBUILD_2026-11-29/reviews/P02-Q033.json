@@ -1,0 +1,32 @@
+{
+  "record_id": "P02-Q033",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper02_questions_031-033",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original English source pages 43,45,47. Q31 all five synthesis figures in two SVG panels rendered and compared to separately opened original source crops; initial invented arrowhead in Q31(b) removed and corrected preview reopened. Q32 electrochemistry/cell expressions additionally inspected in enlarged source crops. Full OR alternatives, repeated numbers, printed data/marks and every continuation retained. No chemistry-based repairs.",
+  "notes": "Full organic identification passage checked, including C2H6O, CrO3, iodine/aqueous NaOH, yellow precipitate, 413 K, conc H2SO4, excess HI and all five quoted labels. Complete OR branch with repeated 33 copied; all three reaction subparts, H2O2/OHminus slash, B2H6, t-butoxide and CH3Cl checked. Both alcohol names and ordered phenol/ethanol/water list retained with no final period inserted. No identification, structures, reactions, test or ordering solution supplied. Full English end-of-paper inspected; no additional question after c.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "71962da20b5b33be8b5b703e3da9f0ebd4c2af7448157b4443127a038078fe0b",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P02_031-033.json",
+      "sha256": "e0cddee814f956b65520c4f6b60bc657f1149725eedee9f96be3f895ce94a247"
+    },
+    {
+      "path": "assets/source_evidence/page_047.png",
+      "sha256": "2a41f10adfc7d5b3d40e90d73ea46a9976a68aead7ea5c058a52b8d5875fdc76"
+    }
+  ],
+  "batch_source": "extraction/batch_P02_031-033.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

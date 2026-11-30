@@ -1,0 +1,39 @@
+{
+  "checkpoint":"checkpoint_paper02_questions_031-033",
+  "review_basis":"Complete direct visual comparison with original English source pages 43,45,47. Q31 all five synthesis figures in two SVG panels rendered and compared to separately opened original source crops; initial invented arrowhead in Q31(b) removed and corrected preview reopened. Q32 electrochemistry/cell expressions additionally inspected in enlarged source crops. Full OR alternatives, repeated numbers, printed data/marks and every continuation retained. No chemistry-based repairs.",
+  "section_headers":[{"before_record":"P02-Q031","heading":"SECTION – E","source_page":43}],
+  "notation_policy":"Unicode subscripts/superscripts encode printed scientific indices/charges. Δ_rG° means r is subscript to Δ and standard symbol superscript to G. E°_{couple} explicitly encodes a superscript standard symbol and subscript redox couple; Zn²⁺_{(0.1M)} and Cd²⁺_{(0.01M)} retain the source concentrations below the ions. Braces/underscores are typesetting markup, not literal printed characters. Source unbalanced chemical expressions intentionally preserved.",
+  "records":[
+    {
+      "record_id":"P02-Q031","source_pages":[43,45],
+      "stem":"(A) (a) Give IUPAC name of CH₃ – CH = CH – CHO.",
+      "body_text":"(b) Give a simple chemical test to distinguish between propanal and propanone.\n(c) How will you convert the following :\n(i) Toluene to benzoic acid\n(ii) Ethanol to propan–2–ol\n(iii) Propanal to 2–hydroxy propanoic acid\nOR\n31. (B) Complete each synthesis by giving missing starting material, reagent or products :",
+      "body_assets":["assets/P02-Q031_syntheses_ab.svg","assets/P02-Q031_syntheses_cde.svg"],
+      "asset_placements":[{"asset":"assets/P02-Q031_syntheses_ab.svg","after":"OR B synthesis prompt","source_page":43},{"asset":"assets/P02-Q031_syntheses_cde.svg","after":"B(b)","source_page":45}],
+      "subquestion_labels":"(A)(a);(A)(b);(A)(c)(i);(A)(c)(ii);(A)(c)(iii); OR 31.(B)(a);(B)(b);(B)(c);(B)(d);(B)(e)",
+      "marks_source":"PDF p43: A(a) 1; A(b) 1; A(c) 3; B 5 × 1 = 5",
+      "marks_placements":[{"part":"A(a)","value":"1"},{"part":"A(b)","value":"1"},{"part":"A(c)","value":"3"},{"part":"B","value":"5 × 1 = 5"}],
+      "extra_evidence":["assets/P02-Q031_syntheses_ab_render.png","assets/P02-Q031_syntheses_cde_render.png","assets/fallbacks/P02-Q031_syntheses_ab_source.png","assets/fallbacks/P02-Q031_syntheses_cde_source.png"],
+      "review_notes":"Full A and B alternatives and repeated source 31 before B retained. Source propanal to 2–hydroxy propanoic acid preserved rather than chemistry-corrected. B(a) cyclopentanone/HO–NH2/Hplus arrow; B(b) question mark, O3 above and Zn–H2O below plain source line, coefficient 2 and cyclohexanone; B(c) adjacent ring COOH branches with explicit C=O/OH positions, SOCl2 above arrow and delta below; B(d) adjacent CHO/COOH on cyclohexane and NaCN/HCl; B(e) benzene to acetophenone with source double-bond orientation, carbonyl C/O and CH3 all checked. The initial B(b) SVG had a directed arrow although source has no visible arrowhead: removed it, rerendered and reopened corrected preview. Two figure panels are grouped by source page (2+3 synthesis diagrams), not five extra question occurrences. No missing material/reagent/product supplied."
+    },
+    {
+      "record_id":"P02-Q032","source_pages":[45,47],
+      "stem":"(A) (a) Calculate the standard Gibbs energy (Δ_rG°) of the following reaction at 25 °C :",
+      "body_text":"Au(s) + Ca²⁺(1M) → Au³⁺(1M) + Ca(s)\nE°_{Au³⁺/Au} = + 1.5 V, E°_{Ca²⁺/Ca} = – 2.87 V\nPredict whether the reaction will be spontaneous or not at 25 °C.\n[1 F = 96500 C mol⁻¹]\n(b) Tarnished silver contains Ag₂S. Can this tarnish be removed by placing tarnished silverware in an aluminium pan containing an inert electrolytic solution such as NaCl ? The standard electrode potential for half reaction :\nAg₂S(s) + 2e⁻ ⟶ 2Ag(s) + S²⁻ is – 0.71 V and for\nAl³⁺ + 3e⁻ ⟶ 2Al(s) is –1.66 V\nOR\n32. (B) (a) Define the following :\n(i) Cell potential\n(ii) Fuel cell\n(b) Calculate emf of the following cell at 25 °C :\nZn(s) | Zn²⁺_{(0.1M)} || Cd²⁺_{(0.01M)} | Cd(s)\nGiven : E°_{Cd²⁺/Cd} = –0.40 V\nE°_{Zn²⁺/Zn} = –0.76 V\n[log 10 = 1]",
+      "subquestion_labels":"(A)(a);(A)(b); OR 32.(B)(a)(i);(B)(a)(ii);(B)(b)",
+      "marks_source":"PDF p45: A printed 3 + 2; B printed 2 + 3",
+      "marks_placements":[{"part":"A","value":"3 + 2"},{"part":"B","value":"2 + 3"}],
+      "extra_evidence":["assets/source_evidence/P02-Q032_electrochem_close.png","assets/source_evidence/P02-Q032_cell_close.png"],
+      "review_notes":"Every line of both source alternatives and page47 continuation checked. Δ subscript r and G standard superscript, Au/Ca charges and 1M data, +1.5/–2.87 V and full F data checked. Printed Au/Ca reaction is not balanced and remains so. Source Al3plus +3e minus →2Al(s) is retained exactly including coefficient 2, not repaired. Silver half-equation, –0.71 and –1.66 V retained. B cell has source (0.1M)/(0.01M) below Zn2plus/Cd2plus, single/double vertical separators; both standard couples and –0.40/–0.76 V/log data checked from enlarged crop. Neither half-cell order nor concentrations changed; no emf, Gibbs energy, balancing or spontaneity answer added. Printed 3+2 and 2+3 have no invented =5. Repeated 32 before B retained."
+    },
+    {
+      "record_id":"P02-Q033","source_pages":[47],
+      "stem":"(A) An organic compound ‘A’, molecular formula C₂H₆O oxidises with CrO₃ to form a compound ‘B’. Compound ‘B’ on warming with iodine and aqueous solution of NaOH gives a yellow precipitate of compound ‘C’. When compound ‘A’ is heated with conc. H₂SO₄ at 413 K gives a compound ‘D’, which on reaction with excess HI gives compound ‘E’. Identify compounds ‘A’, ‘B’, ‘C’, ‘D’ and ‘E’ and write chemical equations involved.",
+      "body_text":"OR\n33. (B) (a) Write chemical equations of the following reactions :\n(i) Phenol is treated with conc. HNO₃\n(ii) Propene is treated with B₂H₆ followed by oxidation by H₂O₂/OH⁻.\n(iii) Sodium t-butoxide is treated with CH₃Cl.\n(b) Give a simple chemical test to distinguish between butan–1–ol and butan–2–ol.\n(c) Arrange the following in increasing order of acid strength :\nphenol, ethanol, water",
+      "subquestion_labels":"(A); OR 33.(B)(a)(i);(B)(a)(ii);(B)(a)(iii);(B)(b);(B)(c)",
+      "marks_source":"PDF p47: A 5; B 3 + 1 + 1 = 5",
+      "marks_placements":[{"part":"A","value":"5"},{"part":"B","value":"3 + 1 + 1 = 5"}],
+      "review_notes":"Full organic identification passage checked, including C2H6O, CrO3, iodine/aqueous NaOH, yellow precipitate, 413 K, conc H2SO4, excess HI and all five quoted labels. Complete OR branch with repeated 33 copied; all three reaction subparts, H2O2/OHminus slash, B2H6, t-butoxide and CH3Cl checked. Both alcohol names and ordered phenol/ethanol/water list retained with no final period inserted. No identification, structures, reactions, test or ordering solution supplied. Full English end-of-paper inspected; no additional question after c."
+    }
+  ]
+}

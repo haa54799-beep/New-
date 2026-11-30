@@ -1,0 +1,60 @@
+{
+  "record_id": "P02-Q031",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper02_questions_031-033",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original English source pages 43,45,47. Q31 all five synthesis figures in two SVG panels rendered and compared to separately opened original source crops; initial invented arrowhead in Q31(b) removed and corrected preview reopened. Q32 electrochemistry/cell expressions additionally inspected in enlarged source crops. Full OR alternatives, repeated numbers, printed data/marks and every continuation retained. No chemistry-based repairs.",
+  "notes": "Full A and B alternatives and repeated source 31 before B retained. Source propanal to 2–hydroxy propanoic acid preserved rather than chemistry-corrected. B(a) cyclopentanone/HO–NH2/Hplus arrow; B(b) question mark, O3 above and Zn–H2O below plain source line, coefficient 2 and cyclohexanone; B(c) adjacent ring COOH branches with explicit C=O/OH positions, SOCl2 above arrow and delta below; B(d) adjacent CHO/COOH on cyclohexane and NaCN/HCl; B(e) benzene to acetophenone with source double-bond orientation, carbonyl C/O and CH3 all checked. The initial B(b) SVG had a directed arrow although source has no visible arrowhead: removed it, rerendered and reopened corrected preview. Two figure panels are grouped by source page (2+3 synthesis diagrams), not five extra question occurrences. No missing material/reagent/product supplied.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "6a3fee8acc8cb0db39f097007f38e2559e3da2dd5f84068656c9553b79daf331",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P02_031-033.json",
+      "sha256": "e0cddee814f956b65520c4f6b60bc657f1149725eedee9f96be3f895ce94a247"
+    },
+    {
+      "path": "assets/source_evidence/page_043.png",
+      "sha256": "430f97ef253fc900042d68a378e689f592a489575245b5e685397f307b9b0c05"
+    },
+    {
+      "path": "assets/source_evidence/page_045.png",
+      "sha256": "45923c4d3291f0527c9f69c00db9d2fc60549272652ec3dcef62323f56731d95"
+    },
+    {
+      "path": "assets/P02-Q031_syntheses_ab.svg",
+      "sha256": "95d20e6bf01c65b19f0c12348c4f941130d8c679d4eb8304422d5fb08988e262"
+    },
+    {
+      "path": "assets/P02-Q031_syntheses_cde.svg",
+      "sha256": "0b7d15e411a95c776739069de690fc8d6b66ca56a2d406dc8a0003594441a56a"
+    },
+    {
+      "path": "assets/P02-Q031_syntheses_ab_render.png",
+      "sha256": "a8f21fd7792bc42b57a468c211979d89229e3a3e1fe965ea6d3f9caad31fdf1f"
+    },
+    {
+      "path": "assets/P02-Q031_syntheses_cde_render.png",
+      "sha256": "1a5b45fba9501f4d6f620418e1c70567fa01a6e3e2cd75e9d1840cba20cef61d"
+    },
+    {
+      "path": "assets/fallbacks/P02-Q031_syntheses_ab_source.png",
+      "sha256": "e44f5e6f13251a2d97d1ed8e7fcd38111c36813b5e106f938927b70c41db2641"
+    },
+    {
+      "path": "assets/fallbacks/P02-Q031_syntheses_cde_source.png",
+      "sha256": "33826c20a6b1b9777c8c3cc5e65fb035ee2596ac21a625ad28127f68c45db284"
+    }
+  ],
+  "batch_source": "extraction/batch_P02_031-033.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

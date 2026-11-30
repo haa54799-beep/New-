@@ -281,9 +281,40 @@ P02-Q030,P02,41;43,D,30,(a);(b);(c)(i); OR (c)(ii),"Amines have a lone pair of e
 (CH₃)₃N, (CH₃)₂NH, NH₃, CH₃NH₂
 OR
 (c) (ii) Why ammonolysis of alkyl halides is not a good method to prepare pure amines ?",raw OCR draft + manual source-image transcription and complete visual comparison,assets/P02-Q030_aromatic_group.svg,source_checked,verified,,,checkpoint_paper02_questions_021-030,141da7c42e59b9753d09fbfe236feed771a8365f,4,PDF p41: a 2; b 1; PDF p43: c(i) 1; OR c(ii) 1
-P02-Q031,P02,43,E,31,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review
-P02-Q032,P02,45,E,32,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review
-P02-Q033,P02,47,E,33,,,raw OCR label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review
+P02-Q031,P02,43;45,E,31,(A)(a);(A)(b);(A)(c)(i);(A)(c)(ii);(A)(c)(iii); OR 31.(B)(a);(B)(b);(B)(c);(B)(d);(B)(e),"(A) (a) Give IUPAC name of CH₃ – CH = CH – CHO.
+(b) Give a simple chemical test to distinguish between propanal and propanone.
+(c) How will you convert the following :
+(i) Toluene to benzoic acid
+(ii) Ethanol to propan–2–ol
+(iii) Propanal to 2–hydroxy propanoic acid
+OR
+31. (B) Complete each synthesis by giving missing starting material, reagent or products :",raw OCR draft + manual source-image transcription and complete visual comparison,assets/P02-Q031_syntheses_ab.svg;assets/P02-Q031_syntheses_cde.svg,source_checked,verified,,,checkpoint_paper02_questions_031-033,c0b8a846ce593b8e5c77e0ef760e4ccb97e92c09,5,PDF p43: A(a) 1; A(b) 1; A(c) 3; B 5 × 1 = 5
+P02-Q032,P02,45;47,E,32,(A)(a);(A)(b); OR 32.(B)(a)(i);(B)(a)(ii);(B)(b),"(A) (a) Calculate the standard Gibbs energy (Δ_rG°) of the following reaction at 25 °C :
+Au(s) + Ca²⁺(1M) → Au³⁺(1M) + Ca(s)
+E°_{Au³⁺/Au} = + 1.5 V, E°_{Ca²⁺/Ca} = – 2.87 V
+Predict whether the reaction will be spontaneous or not at 25 °C.
+[1 F = 96500 C mol⁻¹]
+(b) Tarnished silver contains Ag₂S. Can this tarnish be removed by placing tarnished silverware in an aluminium pan containing an inert electrolytic solution such as NaCl ? The standard electrode potential for half reaction :
+Ag₂S(s) + 2e⁻ ⟶ 2Ag(s) + S²⁻ is – 0.71 V and for
+Al³⁺ + 3e⁻ ⟶ 2Al(s) is –1.66 V
+OR
+32. (B) (a) Define the following :
+(i) Cell potential
+(ii) Fuel cell
+(b) Calculate emf of the following cell at 25 °C :
+Zn(s) | Zn²⁺_{(0.1M)} || Cd²⁺_{(0.01M)} | Cd(s)
+Given : E°_{Cd²⁺/Cd} = –0.40 V
+E°_{Zn²⁺/Zn} = –0.76 V
+[log 10 = 1]",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_031-033,c0b8a846ce593b8e5c77e0ef760e4ccb97e92c09,5,PDF p45: A printed 3 + 2; B printed 2 + 3
+P02-Q033,P02,47,E,33,(A); OR 33.(B)(a)(i);(B)(a)(ii);(B)(a)(iii);(B)(b);(B)(c),"(A) An organic compound ‘A’, molecular formula C₂H₆O oxidises with CrO₃ to form a compound ‘B’. Compound ‘B’ on warming with iodine and aqueous solution of NaOH gives a yellow precipitate of compound ‘C’. When compound ‘A’ is heated with conc. H₂SO₄ at 413 K gives a compound ‘D’, which on reaction with excess HI gives compound ‘E’. Identify compounds ‘A’, ‘B’, ‘C’, ‘D’ and ‘E’ and write chemical equations involved.
+OR
+33. (B) (a) Write chemical equations of the following reactions :
+(i) Phenol is treated with conc. HNO₃
+(ii) Propene is treated with B₂H₆ followed by oxidation by H₂O₂/OH⁻.
+(iii) Sodium t-butoxide is treated with CH₃Cl.
+(b) Give a simple chemical test to distinguish between butan–1–ol and butan–2–ol.
+(c) Arrange the following in increasing order of acid strength :
+phenol, ethanol, water",raw OCR draft + manual source-image transcription and complete visual comparison,,source_checked,verified,,,checkpoint_paper02_questions_031-033,c0b8a846ce593b8e5c77e0ef760e4ccb97e92c09,5,PDF p47: A 5; B 3 + 1 + 1 = 5
 P03-Q001,P03,51,A,1,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
 P03-Q002,P03,51,A,2,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
 P03-Q003,P03,53,A,3,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review

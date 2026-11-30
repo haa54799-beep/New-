@@ -1,0 +1,44 @@
+{
+  "record_id": "P02-Q032",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper02_questions_031-033",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original English source pages 43,45,47. Q31 all five synthesis figures in two SVG panels rendered and compared to separately opened original source crops; initial invented arrowhead in Q31(b) removed and corrected preview reopened. Q32 electrochemistry/cell expressions additionally inspected in enlarged source crops. Full OR alternatives, repeated numbers, printed data/marks and every continuation retained. No chemistry-based repairs.",
+  "notes": "Every line of both source alternatives and page47 continuation checked. Δ subscript r and G standard superscript, Au/Ca charges and 1M data, +1.5/–2.87 V and full F data checked. Printed Au/Ca reaction is not balanced and remains so. Source Al3plus +3e minus →2Al(s) is retained exactly including coefficient 2, not repaired. Silver half-equation, –0.71 and –1.66 V retained. B cell has source (0.1M)/(0.01M) below Zn2plus/Cd2plus, single/double vertical separators; both standard couples and –0.40/–0.76 V/log data checked from enlarged crop. Neither half-cell order nor concentrations changed; no emf, Gibbs energy, balancing or spontaneity answer added. Printed 3+2 and 2+3 have no invented =5. Repeated 32 before B retained.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "59b0a8789261a44bf075200ef68d7028008ae3f3a59c10195e19ad6d9936de99",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P02_031-033.json",
+      "sha256": "e0cddee814f956b65520c4f6b60bc657f1149725eedee9f96be3f895ce94a247"
+    },
+    {
+      "path": "assets/source_evidence/page_045.png",
+      "sha256": "45923c4d3291f0527c9f69c00db9d2fc60549272652ec3dcef62323f56731d95"
+    },
+    {
+      "path": "assets/source_evidence/page_047.png",
+      "sha256": "2a41f10adfc7d5b3d40e90d73ea46a9976a68aead7ea5c058a52b8d5875fdc76"
+    },
+    {
+      "path": "assets/source_evidence/P02-Q032_electrochem_close.png",
+      "sha256": "5266c24a570cf275e5dc2b45a14c3b795a3b40ac69cb61b0afc73b2749010d70"
+    },
+    {
+      "path": "assets/source_evidence/P02-Q032_cell_close.png",
+      "sha256": "74b97b82137ea4dcf09f0cb7548dd6419073a6a78272b2cd39d2be539e8eaf94"
+    }
+  ],
+  "batch_source": "extraction/batch_P02_031-033.json",
+  "final_export_visual_check": "pending; no final export yet"
+}
