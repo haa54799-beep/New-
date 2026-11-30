@@ -1,0 +1,32 @@
+{
+  "record_id": "P06-Q002",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper06_questions_001-010",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with English PDF120/122/124/126, all ten questions and all four options each including all mathematical fractions/exponents, ionic reaction and source negative emphasis. No standalone diagram/table in Q1–10.",
+  "notes": "Complete stem/all options directly compared with original source page image; all charges/indices, negatives, capitalization, scientific notation and punctuation retained. No answer or source correction.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "af16bd8a76e447f2ca7a1c6c0cf89b8a11d32e53422eae51a86fa05375395808",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P06_001-010.json",
+      "sha256": "9a843d228baa562bea655ee689aea1bf72491a026fcb031b5e840477e7eabccc"
+    },
+    {
+      "path": "assets/source_evidence/page_120.png",
+      "sha256": "a851ad5aa9a027e1a0fdabc4c287188945c57065eeb69fffdf8d3023a733c8bc"
+    }
+  ],
+  "batch_source": "extraction/batch_P06_001-010.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

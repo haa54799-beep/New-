@@ -1,0 +1,292 @@
+{
+  "checkpoint": "checkpoint_paper06_questions_001-010",
+  "review_basis": "Complete direct visual comparison with English PDF120/122/124/126, all ten questions and all four options each including all mathematical fractions/exponents, ionic reaction and source negative emphasis. No standalone diagram/table in Q1–10.",
+  "extraction_method": "manual source-image transcription with auxiliary selectable text",
+  "default_marks_source": "PDF120 Section A descriptor:Q1–16 one mark each",
+  "section_header": {
+    "section": "A",
+    "printed_heading": "SECTION A",
+    "printed_total": "16×1=16",
+    "question_specific_descriptor": "Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each.",
+    "source_page": 120
+  },
+  "notation_policy": "Unicode indices/charges; E_a/S_N1 source subscripts. Fraction/exponent markup must be typeset as editable math, not literal backslashes/braces. ½ is source stacked half coefficient.",
+  "records": [
+    {
+      "record_id": "P06-Q001",
+      "source_pages": [
+        120
+      ],
+      "stem": "Which of the following transition metal ion is not coloured ?",
+      "choices": [
+        [
+          "A",
+          "Cu⁺"
+        ],
+        [
+          "B",
+          "Ni²⁺"
+        ],
+        [
+          "C",
+          "Co²⁺"
+        ],
+        [
+          "D",
+          "V³⁺"
+        ]
+      ],
+      "review_notes": "Complete stem/all options directly compared with original source page image; all charges/indices, negatives, capitalization, scientific notation and punctuation retained. No answer or source correction.",
+      "emphasis_spans": [
+        {
+          "text": "not",
+          "style": "bold_italic"
+        }
+      ]
+    },
+    {
+      "record_id": "P06-Q002",
+      "source_pages": [
+        120
+      ],
+      "stem": "Which of the following solutions will have the highest boiling point in water ?",
+      "choices": [
+        [
+          "A",
+          "1% KCl"
+        ],
+        [
+          "B",
+          "1% glucose"
+        ],
+        [
+          "C",
+          "1% urea"
+        ],
+        [
+          "D",
+          "1% CaCl₂"
+        ]
+      ],
+      "review_notes": "Complete stem/all options directly compared with original source page image; all charges/indices, negatives, capitalization, scientific notation and punctuation retained. No answer or source correction."
+    },
+    {
+      "record_id": "P06-Q003",
+      "source_pages": [
+        122
+      ],
+      "stem": "During electrolysis of dilute H₂SO₄, using platinum electrodes, the gas evolved at the anode is :",
+      "choices": [
+        [
+          "A",
+          "H₂ gas"
+        ],
+        [
+          "B",
+          "O₂ gas"
+        ],
+        [
+          "C",
+          "SO₂ gas"
+        ],
+        [
+          "D",
+          "SO₃ gas"
+        ]
+      ],
+      "review_notes": "Complete stem/all options directly compared with original source page image; all charges/indices, negatives, capitalization, scientific notation and punctuation retained. No answer or source correction."
+    },
+    {
+      "record_id": "P06-Q004",
+      "source_pages": [
+        122
+      ],
+      "stem": "The activation energy (E_a) of a reaction can be determined from the slope of which of the following plots ?",
+      "choices": [
+        [
+          "A",
+          "ln k vs. T"
+        ],
+        [
+          "B",
+          "\\frac{ln k}{T} vs. T"
+        ],
+        [
+          "C",
+          "ln k vs. \\frac{1}{T}"
+        ],
+        [
+          "D",
+          "\\frac{T}{ln k} vs. \\frac{1}{T}"
+        ]
+      ],
+      "review_notes": "Complete stem/all options directly compared with original source page image; all charges/indices, negatives, capitalization, scientific notation and punctuation retained. No answer or source correction. All stacked fraction numerators/denominators and exponent signs checked visually; explicit math markup preserves fraction versus exponential distinctions, no diagram substituted."
+    },
+    {
+      "record_id": "P06-Q005",
+      "source_pages": [
+        122
+      ],
+      "stem": "Which of the following represents the fraction of molecules with energies equal to or greater than E_a ?",
+      "choices": [
+        [
+          "A",
+          "−\\frac{E_a}{RT}"
+        ],
+        [
+          "B",
+          "e^{−E_a/RT}"
+        ],
+        [
+          "C",
+          "e^{+E_a/RT}"
+        ],
+        [
+          "D",
+          "+\\frac{E_a}{RT}"
+        ]
+      ],
+      "review_notes": "Complete stem/all options directly compared with original source page image; all charges/indices, negatives, capitalization, scientific notation and punctuation retained. No answer or source correction. All stacked fraction numerators/denominators and exponent signs checked visually; explicit math markup preserves fraction versus exponential distinctions, no diagram substituted."
+    },
+    {
+      "record_id": "P06-Q006",
+      "source_pages": [
+        124
+      ],
+      "stem": "The number of moles of AgCl precipitated when excess AgNO₃ solution is mixed with one mole of [Co(NH₃)₃Cl₃] is :",
+      "choices": [
+        [
+          "A",
+          "0"
+        ],
+        [
+          "B",
+          "1"
+        ],
+        [
+          "C",
+          "2"
+        ],
+        [
+          "D",
+          "3"
+        ]
+      ],
+      "review_notes": "Complete stem/all options directly compared with original source page image; all charges/indices, negatives, capitalization, scientific notation and punctuation retained. No answer or source correction."
+    },
+    {
+      "record_id": "P06-Q007",
+      "source_pages": [
+        124
+      ],
+      "stem": "Which of the following haloalkanes react with aqueous KOH most rapidly by S_N1 reaction ?",
+      "choices": [
+        [
+          "A",
+          "2-Chlorobutane"
+        ],
+        [
+          "B",
+          "1-Bromobutane"
+        ],
+        [
+          "C",
+          "2-Bromo-2-Methylpropane"
+        ],
+        [
+          "D",
+          "2,2-Dimethyl-1-Chloropropane"
+        ]
+      ],
+      "review_notes": "Complete stem/all options directly compared with original source page image; all charges/indices, negatives, capitalization, scientific notation and punctuation retained. No answer or source correction."
+    },
+    {
+      "record_id": "P06-Q008",
+      "source_pages": [
+        124
+      ],
+      "stem": "The reaction\nR – OH + Na ⟶ RO⁻Na⁺ + ½H₂ (g)\nsuggests that alcohols are :",
+      "choices": [
+        [
+          "A",
+          "Acidic"
+        ],
+        [
+          "B",
+          "Basic"
+        ],
+        [
+          "C",
+          "Neutral"
+        ],
+        [
+          "D",
+          "Amphoteric"
+        ]
+      ],
+      "review_notes": "Complete stem/all options directly compared with original source page image; all charges/indices, negatives, capitalization, scientific notation and punctuation retained. No answer or source correction."
+    },
+    {
+      "record_id": "P06-Q009",
+      "source_pages": [
+        124
+      ],
+      "stem": "At low temperature, phenol reacts with Br₂ in CS₂ to form :",
+      "choices": [
+        [
+          "A",
+          "2,4,6-tribromophenol"
+        ],
+        [
+          "B",
+          "p-bromophenol"
+        ],
+        [
+          "C",
+          "o-and p-bromophenol"
+        ],
+        [
+          "D",
+          "2,4-dibromophenol"
+        ]
+      ],
+      "review_notes": "Complete stem/all options directly compared with original source page image; all charges/indices, negatives, capitalization, scientific notation and punctuation retained. No answer or source correction.",
+      "emphasis_spans": [
+        {
+          "text": "p",
+          "style": "italic"
+        },
+        {
+          "text": "o",
+          "style": "italic"
+        }
+      ]
+    },
+    {
+      "record_id": "P06-Q010",
+      "source_pages": [
+        126
+      ],
+      "stem": "When alkyl iodide is treated with large excess of ammonia, the major product obtained is :",
+      "choices": [
+        [
+          "A",
+          "Tertiary amine"
+        ],
+        [
+          "B",
+          "Quaternary ammonium salt"
+        ],
+        [
+          "C",
+          "Secondary amine"
+        ],
+        [
+          "D",
+          "Primary amine"
+        ]
+      ],
+      "review_notes": "Complete stem/all options directly compared with original source page image; all charges/indices, negatives, capitalization, scientific notation and punctuation retained. No answer or source correction."
+    }
+  ]
+}

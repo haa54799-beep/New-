@@ -800,16 +800,58 @@ OR
 (ii) Write the reaction involved in the following reactions :
 (I) Wolff-Kishner Reduction
 (II) Decarboxylation Reaction",manual source-image transcription; original-vector scientific scheme preservation,assets/P05-Q033_ai.svg;assets/P05-Q033_bi.svg,source_checked,verified,,,checkpoint_paper05_questions_031-033,8728f9909b7941d56580f0ac510f7830842d768f,5,"PDF[115, 117]: a3+2=5; OR b3+2=5"
-P06-Q001,P06,120,A,1,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P06-Q002,P06,120,A,2,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P06-Q003,P06,122,A,3,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P06-Q004,P06,122,A,4,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P06-Q005,P06,122,A,5,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P06-Q006,P06,124,A,6,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P06-Q007,P06,124,A,7,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P06-Q008,P06,124,A,8,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P06-Q009,P06,124,A,9,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P06-Q010,P06,126,A,10,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
+P06-Q001,P06,120,A,1,,"Which of the following transition metal ion is not coloured ?
+(A) Cu⁺
+(B) Ni²⁺
+(C) Co²⁺
+(D) V³⁺",manual source-image transcription with auxiliary selectable text,,source_checked,verified,,,checkpoint_paper06_questions_001-010,4bbd4ae7b5e106e24644e3808d97a247568415bf,1,PDF120 Section A descriptor:Q1–16 one mark each
+P06-Q002,P06,120,A,2,,"Which of the following solutions will have the highest boiling point in water ?
+(A) 1% KCl
+(B) 1% glucose
+(C) 1% urea
+(D) 1% CaCl₂",manual source-image transcription with auxiliary selectable text,,source_checked,verified,,,checkpoint_paper06_questions_001-010,4bbd4ae7b5e106e24644e3808d97a247568415bf,1,PDF120 Section A descriptor:Q1–16 one mark each
+P06-Q003,P06,122,A,3,,"During electrolysis of dilute H₂SO₄, using platinum electrodes, the gas evolved at the anode is :
+(A) H₂ gas
+(B) O₂ gas
+(C) SO₂ gas
+(D) SO₃ gas",manual source-image transcription with auxiliary selectable text,,source_checked,verified,,,checkpoint_paper06_questions_001-010,4bbd4ae7b5e106e24644e3808d97a247568415bf,1,PDF120 Section A descriptor:Q1–16 one mark each
+P06-Q004,P06,122,A,4,,"The activation energy (E_a) of a reaction can be determined from the slope of which of the following plots ?
+(A) ln k vs. T
+(B) \frac{ln k}{T} vs. T
+(C) ln k vs. \frac{1}{T}
+(D) \frac{T}{ln k} vs. \frac{1}{T}",manual source-image transcription with auxiliary selectable text,,source_checked,verified,,,checkpoint_paper06_questions_001-010,4bbd4ae7b5e106e24644e3808d97a247568415bf,1,PDF120 Section A descriptor:Q1–16 one mark each
+P06-Q005,P06,122,A,5,,"Which of the following represents the fraction of molecules with energies equal to or greater than E_a ?
+(A) −\frac{E_a}{RT}
+(B) e^{−E_a/RT}
+(C) e^{+E_a/RT}
+(D) +\frac{E_a}{RT}",manual source-image transcription with auxiliary selectable text,,source_checked,verified,,,checkpoint_paper06_questions_001-010,4bbd4ae7b5e106e24644e3808d97a247568415bf,1,PDF120 Section A descriptor:Q1–16 one mark each
+P06-Q006,P06,124,A,6,,"The number of moles of AgCl precipitated when excess AgNO₃ solution is mixed with one mole of [Co(NH₃)₃Cl₃] is :
+(A) 0
+(B) 1
+(C) 2
+(D) 3",manual source-image transcription with auxiliary selectable text,,source_checked,verified,,,checkpoint_paper06_questions_001-010,4bbd4ae7b5e106e24644e3808d97a247568415bf,1,PDF120 Section A descriptor:Q1–16 one mark each
+P06-Q007,P06,124,A,7,,"Which of the following haloalkanes react with aqueous KOH most rapidly by S_N1 reaction ?
+(A) 2-Chlorobutane
+(B) 1-Bromobutane
+(C) 2-Bromo-2-Methylpropane
+(D) 2,2-Dimethyl-1-Chloropropane",manual source-image transcription with auxiliary selectable text,,source_checked,verified,,,checkpoint_paper06_questions_001-010,4bbd4ae7b5e106e24644e3808d97a247568415bf,1,PDF120 Section A descriptor:Q1–16 one mark each
+P06-Q008,P06,124,A,8,,"The reaction
+R – OH + Na ⟶ RO⁻Na⁺ + ½H₂ (g)
+suggests that alcohols are :
+(A) Acidic
+(B) Basic
+(C) Neutral
+(D) Amphoteric",manual source-image transcription with auxiliary selectable text,,source_checked,verified,,,checkpoint_paper06_questions_001-010,4bbd4ae7b5e106e24644e3808d97a247568415bf,1,PDF120 Section A descriptor:Q1–16 one mark each
+P06-Q009,P06,124,A,9,,"At low temperature, phenol reacts with Br₂ in CS₂ to form :
+(A) 2,4,6-tribromophenol
+(B) p-bromophenol
+(C) o-and p-bromophenol
+(D) 2,4-dibromophenol",manual source-image transcription with auxiliary selectable text,,source_checked,verified,,,checkpoint_paper06_questions_001-010,4bbd4ae7b5e106e24644e3808d97a247568415bf,1,PDF120 Section A descriptor:Q1–16 one mark each
+P06-Q010,P06,126,A,10,,"When alkyl iodide is treated with large excess of ammonia, the major product obtained is :
+(A) Tertiary amine
+(B) Quaternary ammonium salt
+(C) Secondary amine
+(D) Primary amine",manual source-image transcription with auxiliary selectable text,,source_checked,verified,,,checkpoint_paper06_questions_001-010,4bbd4ae7b5e106e24644e3808d97a247568415bf,1,PDF120 Section A descriptor:Q1–16 one mark each
 P06-Q011,P06,126,A,11,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
 P06-Q012,P06,126,A,12,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
 P06-Q013,P06,128,A,13,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
