@@ -11,8 +11,12 @@
   "questions_needing_review": 0,
   "unresolved_questions": 0,
   "last_successfully_saved_checkpoint": "checkpoint_initial_before_extraction",
-  "last_successful_backup": null,
-  "last_successful_git_commit": null,
+  "last_successful_backup": {
+    "external_backup": "CBSE_CHEMISTRY_RECOVERY_BACKUPS/checkpoint_initial_before_extraction.zip",
+    "project_backup": "CBSE_CHEMISTRY_REBUILD_2026-11-29/backups/checkpoint_initial_before_extraction.zip",
+    "sha256": "9ac5d60bf2ef1b2e9ac6a2ccfcf807bfba9eac789ddd9af16f240a6f69cafcf4"
+  },
+  "last_successful_git_commit": "ec05f2986d50a9811795ab1f004bc6e91187f8b6",
   "final_docx": null,
   "final_pdf": null,
   "completion_claim": false,
