@@ -1,0 +1,32 @@
+{
+  "record_id": "P07-Q032",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper07_questions_031-033",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with English PDF159/161/163, all three full parents/both alternatives/continuations, all nestedlabels/scientific notation and marks. No question diagram/table.",
+  "notes": "Complete direct visual comparison with original source images on every listed page: full main and OR branches/nested parts, all ionic equations/blank products, scientific data/charges/units and printed marks checked. Source wording/capitalization retained; no supplied answer.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "694c521c1e7867ed21500461e6072660469a45120e01e3f3b8b55312001c41f2",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P07_031-033.json",
+      "sha256": "bf391803d16a11bbb207143759ab038076cec35c9135525b7d490021cce0a32e"
+    },
+    {
+      "path": "assets/source_evidence/page_161.png",
+      "sha256": "633060ae7dfb9bfab6e88a50c907fae09704030c6c1363cd72678f57610e1854"
+    }
+  ],
+  "batch_source": "extraction/batch_P07_031-033.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

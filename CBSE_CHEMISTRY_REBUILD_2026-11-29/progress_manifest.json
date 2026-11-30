@@ -5,17 +5,13 @@
   "phase": "4_question_source_verification_in_progress",
   "total_papers_identified": 8,
   "total_question_occurrences_identified": 264,
-  "questions_extracted": 228,
-  "questions_source_checked": 228,
-  "questions_fully_verified": 227,
-  "questions_needing_review": 36,
+  "questions_extracted": 231,
+  "questions_source_checked": 231,
+  "questions_fully_verified": 230,
+  "questions_needing_review": 33,
   "unresolved_questions": 1,
-  "last_successfully_saved_checkpoint": "checkpoint_paper07_questions_021-030",
-  "last_successful_backup": {
-    "external_backup": "CBSE_CHEMISTRY_RECOVERY_BACKUPS/checkpoint_paper07_questions_021-030.zip",
-    "project_backup": "CBSE_CHEMISTRY_REBUILD_2026-11-29/backups/checkpoint_paper07_questions_021-030.zip",
-    "sha256": "3349730da8fa9f01432e72e05de977dad4ac16cc5397364f4060e16eb4dc2bf3"
-  },
+  "last_successfully_saved_checkpoint": "checkpoint_paper07_questions_031-033",
+  "last_successful_backup": null,
   "last_successful_git_commit": "0099ad31b1614b48445eb810609c305874571498",
   "final_docx": null,
   "final_pdf": null,
@@ -43,7 +39,7 @@
   "next_record": "P01-Q033",
   "scientific_figure_groups_handled": 30,
   "tables_handled": 8,
-  "next_unextracted_record": "P07-Q031",
+  "next_unextracted_record": "P08-Q001",
   "unresolved_record_ids": [
     "P01-Q033"
   ],
