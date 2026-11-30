@@ -1,0 +1,252 @@
+{
+  "checkpoint": "checkpoint_paper06_questions_021-030",
+  "review_basis": "Complete direct visual comparison with English PDF130/132/134/136 of all ten complete parents, full Q23 alternatives/given potentials, every table value, all three Q26 figures, both complete case passages and subparts/OR/marks. Table/source-vector figure previews opened and compared.",
+  "extraction_method": "manual source-image transcription; editable table; original-vector scientific figure",
+  "section_headers": [
+    {
+      "before_record": "P06-Q022",
+      "heading": "SECTION C",
+      "source_page": 130
+    },
+    {
+      "before_record": "P06-Q029",
+      "heading": "SECTION D",
+      "source_page": 134
+    }
+  ],
+  "shared_instructions": [
+    {
+      "id": "P06-CASE29-30",
+      "before_record": "P06-Q029",
+      "applies_to": [
+        "P06-Q029",
+        "P06-Q030"
+      ],
+      "source_page": 134,
+      "style": "italic",
+      "text": "The following questions are case-based questions. Read the case carefully and answer the questions that follow."
+    }
+  ],
+  "notation_policy": "E°_{couple}, Δ_o, pK_b, K_f source subscripts; Unicode indices/charges. xrightarrow markup retains above/below conditions. Source odd standard couple H+/O2/H2O preserved. Table ledger equivalent rendered once via content_blocks.",
+  "records": [
+    {
+      "record_id": "P06-Q021",
+      "source_pages": [
+        130
+      ],
+      "stem": "The two strands in DNA are not identical but complementary. Explain. What products would be formed when DNA is hydrolysed ?",
+      "marks_source": "PDF130: 2",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "2"
+        }
+      ],
+      "review_notes": "Complete source wording, all parts/OR alternatives/case passages if present, every scientific notation/charge/decimal/data item and printed marks compared directly to original page image. No answer or source correction."
+    },
+    {
+      "record_id": "P06-Q022",
+      "source_pages": [
+        130
+      ],
+      "stem": "0·3 g of acetic acid (Molar mass = 60 g mol⁻¹) dissolved in 30 g of benzene shows a depression in freezing point equal to 0·45°C. Calculate the percentage association of acid if it forms a dimer in the solution.",
+      "marks_source": "PDF130: 3",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "3"
+        }
+      ],
+      "review_notes": "Complete source wording, all parts/OR alternatives/case passages if present, every scientific notation/charge/decimal/data item and printed marks compared directly to original page image. No answer or source correction.",
+      "body_text": "(Given : K_f for benzene = 5·12 K kg mol⁻¹)"
+    },
+    {
+      "record_id": "P06-Q023",
+      "source_pages": [
+        130
+      ],
+      "stem": "(a) Write the name of the cell which is generally used in inverters. Write the reactions taking place at anode and cathode of this cell, when it is in use.",
+      "marks_source": "PDF130: a3;OR b3",
+      "marks_placements": [
+        {
+          "part": "a",
+          "value": "3"
+        },
+        {
+          "part": "b",
+          "value": "3"
+        }
+      ],
+      "review_notes": "Complete source wording, all parts/OR alternatives/case passages if present, every scientific notation/charge/decimal/data item and printed marks compared directly to original page image. No answer or source correction.",
+      "body_text": "OR\n(b) Explain why electrolysis of an aqueous solution of NaCl gives H₂ gas at cathode and Cl₂ gas at anode ? Write overall reaction.\n(Given : E°_{Na⁺/Na} = – 2·71 V, E°_{H₂O/H₂} = – 0·83 V,\nE°_{Cl₂/2Cl⁻} = + 1·36 V, E°_{H⁺/O₂/H₂O} = + 1·23 V)",
+      "subquestion_labels": "(a); OR (b)"
+    },
+    {
+      "record_id": "P06-Q024",
+      "source_pages": [
+        132
+      ],
+      "stem": "The following data were obtained during the first order thermal decomposition of N₂O₅ (g) at constant volume :\n2N₂O₅ (g) ⟶ 2N₂O₄ (g) + O₂ (g)\nS.No.\tTime/s\tTotal Pressure/atm\n1\t0\t0·5\n2\t100\t0·625\nCalculate rate constant.\n[ Given : log 2 = 0·3010, log 10 = 1 ]",
+      "marks_source": "PDF132: 3",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "3"
+        }
+      ],
+      "review_notes": "Full problem/equation/data bracket and all table headers/six body entries individually checked against opened fallback. Source N2O4 product retained rather than replaced byNO2. 0·5/0·625atm,0/100s and both log values preserved. No kinetic result supplied.",
+      "body_assets": [
+        "assets/P06-Q024_table.json"
+      ],
+      "extra_evidence": [
+        "assets/fallbacks/P06-Q024_table_source.png"
+      ],
+      "content_blocks": [
+        {
+          "type": "text",
+          "text": "The following data were obtained during the first order thermal decomposition of N₂O₅ (g) at constant volume :\n2N₂O₅ (g) ⟶ 2N₂O₄ (g) + O₂ (g)"
+        },
+        {
+          "type": "table",
+          "asset": "assets/P06-Q024_table.json"
+        },
+        {
+          "type": "text",
+          "text": "Calculate rate constant.\n[ Given : log 2 = 0·3010, log 10 = 1 ]"
+        }
+      ]
+    },
+    {
+      "record_id": "P06-Q025",
+      "source_pages": [
+        132
+      ],
+      "stem": "A compound (A) with molecular formula C₄H₉I which is a primary alkyl halide, reacts with alcoholic KOH to give compound (B). Compound (B) reacts with HI to give (C) which is an isomer of (A). When (A) reacts with Na metal in the presence of dry ether, it gives a compound (D), C₈H₁₈, which is different from the compound formed when n-butyl iodide reacts with sodium. Write the structures of (A), (B), (C) and (D). Write the chemical equation when compound (A) is reacted with alcoholic KOH.",
+      "marks_source": "PDF132: 3",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "3"
+        }
+      ],
+      "review_notes": "Complete source wording, all parts/OR alternatives/case passages if present, every scientific notation/charge/decimal/data item and printed marks compared directly to original page image. No answer or source correction."
+    },
+    {
+      "record_id": "P06-Q026",
+      "source_pages": [
+        132
+      ],
+      "stem": "Write structure of the products of the following reactions :",
+      "marks_source": "PDF132: 3×1=3",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "3×1=3"
+        }
+      ],
+      "review_notes": "All three source schemes checked in opened original-vector preview. Anisole/HI, phenol/concHNO3, cyclohexylmagnesium bromide/HCHO with Hplus/H2O abovearrow; every bond/substituent/arrow/label retained, products blank. Source singular structure retained. No reaction answers supplied.",
+      "body_assets": [
+        "assets/P06-Q026_reactions.svg"
+      ],
+      "extra_evidence": [
+        "assets/P06-Q026_reactions_render.png",
+        "assets/fallbacks/P06-Q026_reactions_source.png"
+      ],
+      "subquestion_labels": "(a);(b);(c)"
+    },
+    {
+      "record_id": "P06-Q027",
+      "source_pages": [
+        134
+      ],
+      "stem": "Give reasons for the following :",
+      "marks_source": "PDF134: 3×1=3",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "3×1=3"
+        }
+      ],
+      "review_notes": "Complete source wording, all parts/OR alternatives/case passages if present, every scientific notation/charge/decimal/data item and printed marks compared directly to original page image. No answer or source correction.",
+      "body_text": "(a) Benzoic acid does not undergo Friedel-Crafts reaction.\n(b) HCHO is more reactive than CH₃CHO towards addition of HCN.\n(c) Vinyl group directly attached with carboxylic acid should decrease the acidity of corresponding carboxylic acid due to resonance, but on the contrary it increases the acidity.",
+      "subquestion_labels": "(a);(b);(c)"
+    },
+    {
+      "record_id": "P06-Q028",
+      "source_pages": [
+        134
+      ],
+      "stem": "Write the reaction of D-Glucose with the following :",
+      "marks_source": "PDF134: 3×1=3",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "3×1=3"
+        }
+      ],
+      "review_notes": "Complete source wording, all parts/OR alternatives/case passages if present, every scientific notation/charge/decimal/data item and printed marks compared directly to original page image. No answer or source correction.",
+      "body_text": "(a) HCN\n(b) Br₂ water\n(c) (CH₃CO)₂O",
+      "subquestion_labels": "(a);(b);(c)"
+    },
+    {
+      "record_id": "P06-Q029",
+      "source_pages": [
+        134
+      ],
+      "stem": "The Crystal Field Theory (CFT) of coordination compounds is based on the effect of different crystal fields (provided by the ligands taken as point charges) on the degeneracy of d-orbital energies of the central metal atom/ion. The splitting of the d-orbitals provides different electronic arrangements in strong and weak crystal fields. In tetrahedral coordination entity formation, the d-orbital splitting is smaller as compared to the octahedral entity.",
+      "marks_source": "PDF134: a2;b(i)1;OR b(ii)1;c1",
+      "marks_placements": [
+        {
+          "part": "a",
+          "value": "2"
+        },
+        {
+          "part": "b(i)",
+          "value": "1"
+        },
+        {
+          "part": "b(ii)",
+          "value": "1"
+        },
+        {
+          "part": "c",
+          "value": "1"
+        }
+      ],
+      "review_notes": "Complete source wording, all parts/OR alternatives/case passages if present, every scientific notation/charge/decimal/data item and printed marks compared directly to original page image. No answer or source correction.",
+      "body_text": "Answer the following questions :\n(a) On the basis of CFT, explain why [Ti(H₂O)₆]Cl₃ complex is coloured ? What happens on heating the complex [Ti(H₂O)₆]Cl₃ ? Give reason.\n[Atomic no. : Ti = 22]\n(b) (i) What is crystal field splitting energy ?\nOR\n(b) (ii) On the basis of Δ_o and P (pairing energy), how can you differentiate between a strong field ligand and a weak field ligand ?\n(c) Why are low spin tetrahedral complexes rarely observed ?",
+      "subquestion_labels": "(a);(b)(i); OR (b)(ii);(c)",
+      "shared_instruction_id": "P06-CASE29-30"
+    },
+    {
+      "record_id": "P06-Q030",
+      "source_pages": [
+        136
+      ],
+      "stem": "Amines are usually formed from amides, imides, halides, nitro compounds, etc. They exhibit hydrogen bonding which influences their physical properties. In alkyl amines, a combination of electron releasing, steric and H-bonding factors influence the stability of the substituted ammonium cations in protic polar solvents and thus affect the basic nature of amines. Alkyl amines are found to be stronger bases than ammonia. Amines being basic in nature, react with acids to form salts. Aryldiazonium salts, undergo replacement of the diazonium group with a variety of nucleophiles to produce aryl halides, cyanides, phenols and arenes.",
+      "marks_source": "PDF136: a2;b1;c(i)1;OR c(ii)1",
+      "marks_placements": [
+        {
+          "part": "a",
+          "value": "2"
+        },
+        {
+          "part": "b",
+          "value": "1"
+        },
+        {
+          "part": "c(i)",
+          "value": "1"
+        },
+        {
+          "part": "c(ii)",
+          "value": "1"
+        }
+      ],
+      "review_notes": "Complete source wording, all parts/OR alternatives/case passages if present, every scientific notation/charge/decimal/data item and printed marks compared directly to original page image. No answer or source correction.",
+      "body_text": "Answer the following questions :\n(a) How can you convert the following ?\n(i) Ethanoic acid to methanamine\n(ii) Propanenitrile to 1-aminopropane\n(b) Why is pK_b value of aniline more than that of methylamine ?\n(c) (i) Arrange the following in increasing order of their basic strength in aqueous solution :\nCH₃ – NH₂, (CH₃)₂NH, (CH₃)₃N\nOR\n(c) (ii) Give the structures of A and B in the following reaction :\nC₆H₅NO₂ \\xrightarrow{Fe/HCl} A \\xrightarrow[273 K]{HNO₂} B",
+      "subquestion_labels": "(a)(i–ii);(b);(c)(i); OR (c)(ii)",
+      "shared_instruction_id": "P06-CASE29-30"
+    }
+  ]
+}

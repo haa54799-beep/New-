@@ -1,0 +1,32 @@
+{
+  "record_id": "P06-Q028",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper06_questions_021-030",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with English PDF130/132/134/136 of all ten complete parents, full Q23 alternatives/given potentials, every table value, all three Q26 figures, both complete case passages and subparts/OR/marks. Table/source-vector figure previews opened and compared.",
+  "notes": "Complete source wording, all parts/OR alternatives/case passages if present, every scientific notation/charge/decimal/data item and printed marks compared directly to original page image. No answer or source correction.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "e35cad5c6c715bd5acc673e17fd0031e42657d040d8b07430585570a23022e60",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P06_021-030.json",
+      "sha256": "90bfc485ef624cb2b600768ec1144f704131e19ec0aadde2a3357c5b6b78917e"
+    },
+    {
+      "path": "assets/source_evidence/page_134.png",
+      "sha256": "5b03e320543700451c87cbb39ba9f716b23392cb8ad2a2b9ba75326b95a3b1ac"
+    }
+  ],
+  "batch_source": "extraction/batch_P06_021-030.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

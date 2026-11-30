@@ -1,0 +1,30 @@
+{
+  "asset_id": "P06-Q024-T01",
+  "record_id": "P06-Q024",
+  "source_page": 132,
+  "type": "editable_table",
+  "headers": [
+    "S.No.",
+    "Time/s",
+    "Total Pressure/atm"
+  ],
+  "rows": [
+    [
+      "1",
+      "0",
+      "0·5"
+    ],
+    [
+      "2",
+      "100",
+      "0·625"
+    ]
+  ],
+  "layout": {
+    "horizontal_rules": "all",
+    "vertical_rules": "all",
+    "alignment": "center",
+    "header_italic": []
+  },
+  "source_fallback": "assets/fallbacks/P06-Q024_table_source.png"
+}

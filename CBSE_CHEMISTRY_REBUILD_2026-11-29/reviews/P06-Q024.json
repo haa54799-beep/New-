@@ -1,0 +1,40 @@
+{
+  "record_id": "P06-Q024",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper06_questions_021-030",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with English PDF130/132/134/136 of all ten complete parents, full Q23 alternatives/given potentials, every table value, all three Q26 figures, both complete case passages and subparts/OR/marks. Table/source-vector figure previews opened and compared.",
+  "notes": "Full problem/equation/data bracket and all table headers/six body entries individually checked against opened fallback. Source N2O4 product retained rather than replaced byNO2. 0·5/0·625atm,0/100s and both log values preserved. No kinetic result supplied.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "41fad3bba64dd5d155f8cd8cbec08c26f5a10b5cd94f7950506bb5a8021b02da",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P06_021-030.json",
+      "sha256": "90bfc485ef624cb2b600768ec1144f704131e19ec0aadde2a3357c5b6b78917e"
+    },
+    {
+      "path": "assets/source_evidence/page_132.png",
+      "sha256": "a6d0f6fa6e667a5bdb2aef3c58a4c279ecb6d9e0610dbbd66787897d6de62d57"
+    },
+    {
+      "path": "assets/P06-Q024_table.json",
+      "sha256": "95b6839318dd3fc143ecd3e862084730b4f4a70851da22d0af7cca72052b0292"
+    },
+    {
+      "path": "assets/fallbacks/P06-Q024_table_source.png",
+      "sha256": "443752fa1b33fb1cd96d951ac6c04cb0fbb1e5d9f69a0675428050b604e2b090"
+    }
+  ],
+  "batch_source": "extraction/batch_P06_021-030.json",
+  "final_export_visual_check": "pending; no final export yet"
+}
