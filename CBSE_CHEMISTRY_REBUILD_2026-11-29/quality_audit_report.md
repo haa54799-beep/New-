@@ -1,15 +1,20 @@
-# Quality audit — interim, not final
+# Quality audit — interim, NOT a completion certificate
 
-## Current fresh counts
-- Papers identified: 8, from source covers and text/OCR signals.
-- Parent occurrences identified: 264, by a fresh 1–33 label inventory for each paper.
-- Extracted, source-checked and verified: 10 (P01 Q1–10).
-- Needs review: 254 inventory-only rows.
-- Specific unresolved transcribed questions: 0; remaining questions are unreviewed, not proven unambiguous.
-- Scientific figures handled: 1 grouped figure comprising 3 structures; source fallback retained and SVG render inspected.
-- Tables handled in reviewed questions: 0; total source tables not yet inventoried.
+| Metric | Current saved value |
+|---|---:|
+| Source pages | 187 |
+| Papers identified | 8 |
+| Parent occurrence labels identified | 264 |
+| Questions extracted | 20 |
+| Questions source-checked | 20 |
+| Questions verified against source | 20 |
+| Needs review | 244 |
+| Specific unresolved records | 0 |
+| Scientific figure groups handled | 2 |
+| Tables handled | 0 |
 
-## Evidence and limitations
-Each verified record has a review JSON with complete wording-comparison statement, source image paths/hashes, exact text hash, notes and batch reference. The Q6 structure redraw was rendered and compared with the source; its original crop remains available. One agent performed review sequentially, not an independent human/agent.
+All counts are generated from saved records. Scientific groups may contain several structures/pathways; consult inventory notes rather than treating substructures as separate question figures. Source-wide total figure/table counts are not yet established.
 
-Source-identity checks, CSV/JSON reopen checks and archive member checks pass at each checkpoint. These mechanical checks do not prove the fidelity of unreviewed source text. No full collection/export/final page-by-page audit has been performed. Final DOCX/PDF intentionally absent rather than mislabeled incomplete deliverables.
+Each Verified record has exact text hash and source evidence hashes with a recorded complete visual comparison. One agent performed content review sequentially; there was no independent second reviewer. Later the same agent must adopt an independent-auditor role for a separate pass. That full audit has NOT occurred.
+
+Persistence validates unique IDs, supported statuses, source identities, review references, reopenable CSV/JSON, and every ZIP member. These are mechanical checks, not proof of unreviewed scientific fidelity. Source wording/subparts/choices/ORs/repeats are audited only for reviewed records. Final DOCX/PDF agreement, full collection completeness, reference-layout conformity and every output page remain unaudited. No final files have been created or published.

@@ -1,10 +1,15 @@
-# Uncertainty and remaining-review report
+# Uncertainty / remaining review — interim
 
-10 of 264 parent occurrences have been completely compared with source images in this fresh reconstruction (P01 Q1–10). The other 254 ledger rows are inventory-only and need full extraction/review; they are not presumed correct from raw OCR or previous conversation claims. No specific unresolved source ambiguity is currently recorded in the ten reviewed questions. This is not zero remaining work.
+Extracted 20; verified 20; needs review 244; specific unresolved 0. A zero unresolved count is NOT a claim that all remaining questions are clear: unprocessed inventory rows still require full extraction and review. No historical Verified statuses are inherited.
 
-## Explicit representation decisions
-- Printed answer lines in Q3/Q10 are encoded by underscores in ledger text; final typesetting must render blank rules rather than treat underscore count as literal wording.
-- Unicode subscript/superscript characters preserve formula semantics in stored text. Final DOCX/PDF must be checked for font coverage and converted to proper character-position runs as necessary.
-- Q6 includes a structured in-flow asset between its stem and “The correct order is”; the plain ledger text alone is not a complete rendering. Use compiled_questions.json/batch JSON plus asset references.
-- Raw OCR of Q4 ionic formulas and Q6 inequalities was rejected and corrected by direct source comparison, not chemical inference. Raw results remain preserved.
-- No final document locations exist; no exported DOCX/PDF visual checks have occurred.
+Next record: P01-Q021.
+
+## Representation and publication risks
+- Underscores encode source answer rules; render as blank rules, not a claim of literal underscore counts.
+- Unicode sub/superscripts preserve source semantics in text storage. DOCX/PDF font coverage and baseline placement require visual export checks.
+- Plain ledger text plus structured assets/shared-instruction metadata is required to render complete content. Do not discard batch-level assertion/reason codes, section descriptors, case-specific instructions, or printed marks placements.
+- Raw OCR damages ionic indices/charges and option inequalities. Verified text uses direct image review, not chemistry-based correction. Keep all false distractors/statements as printed.
+- SVG arrow markers failed in a preview; explicit arrowhead paths were substituted and rechecked. Future scientific assets need the same render-and-compare discipline.
+- No final document locations assigned; full export and page-by-page visual audits pending.
+
+Specific unresolved IDs: none among reviewed content.

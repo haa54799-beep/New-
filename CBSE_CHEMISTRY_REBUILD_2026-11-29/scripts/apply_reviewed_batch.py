@@ -18,7 +18,7 @@ for q in b['records']:
     if q.get('choices'):text+='\n'+'\n'.join('('+a+') '+t for a,t in q['choices'])
     if q.get('body_text'):text+='\n'+q['body_text']
     assets=list(q.get('body_assets',[]))
-    evidence=[D/'assets/source_evidence'/f'page_{n:03d}.png' for n in q['source_pages']]
+    evidence=[batchpath]+[D/'assets/source_evidence'/f'page_{n:03d}.png' for n in q['source_pages']]
     evidence+= [D/a for a in assets]
     for p in evidence:assert p.is_file(),p
     review={'record_id':rid,'reviewer':'single execution agent, direct source-image review; not an independent second person','checkpoint':b['checkpoint'],'complete_source_image_comparison':True,'review_basis':b['review_basis'],'notes':q['review_notes'],'checked_fields':['complete wording','original question number','subparts and OR alternatives if present','all choices','marks source','punctuation and answer blanks','scientific signs/formulas/charges/indices','table/diagram presence and fidelity','page span'],'question_text_sha256':hashlib.sha256(text.encode()).hexdigest(),'evidence_files':[{'path':str(p.relative_to(D)),'sha256':sha(p)} for p in evidence],'batch_source':str(batchpath.relative_to(D)),'final_export_visual_check':'pending; no final export yet'}

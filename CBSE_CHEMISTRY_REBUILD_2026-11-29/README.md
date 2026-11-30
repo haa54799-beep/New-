@@ -1,20 +1,28 @@
-# CBSE Class 12 Chemistry — fresh source-based reconstruction
+# CBSE Class 12 Chemistry — fresh reconstruction
 
-Status: Phase 1 initialized. No previous extraction data or verification status is reused. Counts are unknown until established from the source. No final document exists yet.
+## Current status (interim; not final)
+Eight source papers; 264 parent occurrences in a fresh source-label inventory. Extracted: 20. Source-checked: 20. Verified: 20. Needs review: 244. Specific unresolved records: 0. Next record: **P01-Q021**.
 
-## Authorities
-- Original repository PDF: exact question-content authority; never modify.
-- Original repository JPG: visual layout authority; never modify.
-- See `source_inventory.csv` for byte identities.
+No final DOCX or PDF has been published. Final export and independent audit phases are pending; an incomplete proof must never be named final_question_collection.docx/pdf. The historical reconstruction was not recovered; none of its claims were imported as verification evidence.
 
-## Preservation and resumption
-All text/ledger changes are saved on disk. Process at most 10 parent question occurrences per batch; retain all subparts/ORs and repeated occurrences. A Verified status requires a complete source-image comparison. Do not promote raw selectable text automatically.
+## Source authorities and organization
+- Original repository PDF is content authority, original repository JPG is visual-layout authority. `source_inventory.csv` records names, sizes and SHA-256; originals are unchanged.
+- `extraction/paper_inventory.json` and `paper_boundary_report.md`: source boundaries/English page mapping.
+- `extraction/occurrence_index.json`: 264 occurrence IDs and detected label locations, not complete extraction page spans.
+- `question_ledger.csv`: every occurrence, persistent text/status/provenance; inventory-only rows have empty extracted text and need review.
+- `extraction/compiled_questions.json`: structured extracted records, scientific asset positions and printed marks. `batch_*.json` also holds shared instruction paragraphs and section headings; these are required content, not disposable metadata.
+- `reviews/`: individual source-comparison statements and hashed evidence. Verified refers to source-content review, NOT final exported-page approval.
+- `assets/`: scientific redraws, source fallbacks and source evidence; `diagram_and_asset_inventory.csv` gives counts/provenance.
+- `logs/requirements.lock.txt`: installed package versions. Environments/render caches are excluded from Git and backups.
 
-Use `scripts/persist.py CHECKPOINT_NAME` for validation, deterministic content manifests, two recovery-copy locations, commit, and reopening checks. See latest checkpoint and `progress_manifest.json` before resuming. The commit ID is stored after the content commit (self-referential commit IDs cannot be embedded in their own commit); Git history also supplies provenance.
+## Resume without repeating reviewed work
+1. Read `progress_manifest.json` and the latest checkpoint receipt. Validate source hashes and reopen the ledger. Do not rerun the occurrence-index initializer: it refuses to overwrite extracted content.
+2. Start at **P01-Q021** and process at most 10 parent occurrences. Render source pages using PyMuPDF; compare complete wording and all parts/ORs/marks/notation/assets directly. Raw OCR is only a draft.
+3. Save structured batch JSON with source-comparison notes; use `scripts/apply_reviewed_batch.py extraction/BATCH.json` only AFTER actual image review. It does not perform review and must never be used to auto-certify OCR. Preserve shared instructions in batch JSON.
+4. Run `scripts/update_status.py`, then `scripts/persist.py UNIQUE_CHECKPOINT_NAME`. The latter validates sources/review evidence, commits, writes two ZIP copies, reopens and compares every archive member, then commits receipts.
+5. Push ONLY current branch `arena/c2c6fc2d-new` and confirm its remote ref. Record successful remote checkpoint details in logs. The ledger commit_id is review-base context; checkpoint receipts record the later content commit.
 
-Backups: project `backups/` plus separate repository-level `CBSE_CHEMISTRY_RECOVERY_BACKUPS/`. Archives omit backups, installed environments, source-page render caches, and final rendering work caches; they include original-source identity and verify originals in their repository location. These are local recovery copies, not independent off-machine storage. Remote checkpoint pushes, if successful, are recorded explicitly. Original sources already exist in Git.
+## Recovery copies
+Project backups: `backups/`; separate local copies: repository-level `CBSE_CHEMISTRY_RECOVERY_BACKUPS/`. Both copies have been byte-compared and archives reopened at saved checkpoints. They omit recursive backups, environments, source render caches, and working proof caches. Source identity is included; original source bytes are already tracked in the repository. These local copies alone are NOT off-machine backups. Successful GitHub pushes are independently verified by remote ref and recorded separately; never infer a push succeeded from a local commit.
 
-`working/` is for nonfinal proof work only. Mandatory final filenames are created only after verification and audit gates pass. No incomplete proof will be labeled final.
-
-## Status interpretation
-Unknown counts are null. Zero verified does not mean historical work was wrong; it means none has been newly verified here. Every unresolved item remains in the ledger and uncertainty report. The same agent adopts extraction and audit roles sequentially; no independent second agent is used.
+One agent performs all roles sequentially. No parallel agents or background autonomous verification. No final completion claim until every record and all exported pages pass audit.

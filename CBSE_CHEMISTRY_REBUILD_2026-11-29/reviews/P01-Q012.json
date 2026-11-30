@@ -1,0 +1,32 @@
+{
+  "record_id": "P01-Q012",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper01_questions_011-020",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with rendered source PDF pages 7, 9 and 11 in this execution. Shared assertion/reason code paragraph compared in full on p9. Q20 SVG rendered, arrowheads repaired after failed preview and rerendered, then compared with source p11.",
+  "notes": "Comma after pickle, shrivels wording, blank rule and every gains/loses and reverse/non-reverse option checked. Underscores represent printed blank, not literal source text.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "1d2870390965b05659a263824fde212ba794ddbafab4271dde9e6d2fa22b4733",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P01_011-020.json",
+      "sha256": "0eb1e9c87e630cc338ca46d3330bf2825b764d7145f7121e0f2864230efb86c8"
+    },
+    {
+      "path": "assets/source_evidence/page_007.png",
+      "sha256": "4917ce36b8ddc7b765ef0d5d02cb092bb35bf478586272aef84f657a37b65bc8"
+    }
+  ],
+  "batch_source": "extraction/batch_P01_011-020.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

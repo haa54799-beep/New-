@@ -272,5 +272,179 @@
     ],
     "review_notes": "All reagent spellings, capitalization, H/Br indices and complete choices inspected. Underscores encode the printed blank rule, not invented source wording.",
     "ledger_text_sha256": "4ff41e28844801ab420d87e3c760dc171a78e5a3d41df8f5bece8b4bfa41936e"
+  },
+  {
+    "record_id": "P01-Q011",
+    "source_pages": [
+      7
+    ],
+    "stem": "Which of the following statements is not true about glucose ?",
+    "choices": [
+      [
+        "A",
+        "It is an aldohexose."
+      ],
+      [
+        "B",
+        "On heating with HI it forms n-hexane."
+      ],
+      [
+        "C",
+        "It exists in furanose form."
+      ],
+      [
+        "D",
+        "It does not give Schiff’s test."
+      ]
+    ],
+    "review_notes": "Full stem, negative wording, n-hexane, furanose and Schiff’s punctuation checked against source. No scientifically false distractor corrected.",
+    "ledger_text_sha256": "cbff32d8b6532418b9150191bd34b359c4ed9ef7aba5d9da349d86882ad4fe7d"
+  },
+  {
+    "record_id": "P01-Q012",
+    "source_pages": [
+      7
+    ],
+    "stem": "An unripe mango placed in a concentrated salt solution to prepare pickle, shrivels because ________.",
+    "choices": [
+      [
+        "A",
+        "it gains water due to osmosis"
+      ],
+      [
+        "B",
+        "it loses water due to reverse osmosis"
+      ],
+      [
+        "C",
+        "it gains water due to reverse osmosis"
+      ],
+      [
+        "D",
+        "it loses water due to osmosis"
+      ]
+    ],
+    "review_notes": "Comma after pickle, shrivels wording, blank rule and every gains/loses and reverse/non-reverse option checked. Underscores represent printed blank, not literal source text.",
+    "ledger_text_sha256": "1d2870390965b05659a263824fde212ba794ddbafab4271dde9e6d2fa22b4733"
+  },
+  {
+    "record_id": "P01-Q013",
+    "source_pages": [
+      9
+    ],
+    "stem": "Assertion (A) : [Cr(H₂O)₆]Cl₂ and [Fe(H₂O)₆]Cl₂ are examples of homoleptic complexes.",
+    "body_text": "Reason (R) : All the ligands attached to the metal are the same.",
+    "shared_instruction_id": "P01-AR13-16",
+    "review_notes": "Both coordination formulas retain outside Cl2 as printed, not corrected to another stoichiometry. Complete shared codes and instructions checked and saved at batch level for placement once before Q13.",
+    "ledger_text_sha256": "a2e311c570887a5b4dce047c85af35912ff03270bdd8c348bf45b6dd798a0be5"
+  },
+  {
+    "record_id": "P01-Q014",
+    "source_pages": [
+      9
+    ],
+    "stem": "Assertion (A) : The boiling points of alkyl halides decrease in the order : RI > RBr > RCl > RF.",
+    "body_text": "Reason (R) : The boiling points of alkyl chlorides, bromides and iodides are considerably higher than that of the hydrocarbon of comparable molecular mass.",
+    "shared_instruction_id": "P01-AR13-16",
+    "review_notes": "Entire reason and its singular hydrocarbon wording checked. RI/RBr/RCl/RF sequence and all > signs checked. Shared code paragraph applies.",
+    "ledger_text_sha256": "1b383bf1320e30a56370860335f77a1ec0eac14b1dd1312170f48968dd2e0b76"
+  },
+  {
+    "record_id": "P01-Q015",
+    "source_pages": [
+      9
+    ],
+    "stem": "Assertion (A) : The boiling point of ethanol is higher than that of methoxymethane.",
+    "body_text": "Reason (R) : There is intramolecular hydrogen bonding in ethanol.",
+    "shared_instruction_id": "P01-AR13-16",
+    "review_notes": "Printed intramolecular retained unchanged; no chemistry correction to intermolecular. Both statements and shared codes checked.",
+    "ledger_text_sha256": "8dd04aa740813258cc1466d26b7a061d5e96cb9cf4f395cb4d227ac076fb5c71"
+  },
+  {
+    "record_id": "P01-Q016",
+    "source_pages": [
+      9
+    ],
+    "stem": "Assertion (A) : All naturally occurring α-amino acids except glycine are optically active.",
+    "body_text": "Reason (R) : Most naturally occurring amino acids have L-configuration.",
+    "shared_instruction_id": "P01-AR13-16",
+    "review_notes": "Greek alpha, except glycine, Most and uppercase L-configuration checked; entire shared instruction paragraph checked.",
+    "ledger_text_sha256": "039e41555a80f140aea5d73300dc666a818419717bb01f515c9b298db61ad2c7"
+  },
+  {
+    "record_id": "P01-Q017",
+    "source_pages": [
+      11
+    ],
+    "stem": "(A) Give reasons :",
+    "body_text": "(a) Cooking is faster in pressure cooker than in an open pan.\n(b) On mixing liquid X and liquid Y, volume of the resulting solution decreases. What type of deviation from Raoult’s law is shown by the resulting solution ? What change in temperature would you observe after mixing liquids X and Y ?\nOR\n(B) Define Azeotrope. What type of Azeotrope is formed by negative deviation from Raoult’s law ? Give an example.",
+    "subquestion_labels": "(A)/(a)/(b); OR (B)",
+    "marks_source": "PDF p11: (A) printed (1 + 1 = 2); OR (B) printed 2",
+    "marks_placements": [
+      {
+        "part": "A",
+        "value": "(1 + 1 = 2)"
+      },
+      {
+        "part": "B",
+        "value": "2"
+      }
+    ],
+    "review_notes": "Complete A(a,b) and OR B compared. All three questions in A(b) context and final example imperative in B retained. Azeotrope capitalization retained; no missing article inserted before pressure cooker.",
+    "ledger_text_sha256": "1757c1e36eafdbf000bf62f33e07a4f80efdab94f39c77f5634feef5305c6db2"
+  },
+  {
+    "record_id": "P01-Q018",
+    "source_pages": [
+      11
+    ],
+    "stem": "Complete and balance the following chemical equations :",
+    "body_text": "(a) 2MnO₄⁻(aq) + 10I⁻(aq) + 16H⁺(aq) ⟶\n(b) Cr₂O₇²⁻(aq) + 6Fe²⁺(aq) + 14H⁺(aq) ⟶",
+    "subquestion_labels": "(a);(b)",
+    "marks_source": "PDF p11: printed 2",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "2"
+      }
+    ],
+    "review_notes": "Coefficients 2/10/16 and 1/6/14, all ionic charges, aqueous state labels and two blank-product arrows visually checked. Products intentionally not supplied.",
+    "ledger_text_sha256": "42e2d852263881836c1c32b15719b21d561171fa45b780a5223f5e46eefaead0"
+  },
+  {
+    "record_id": "P01-Q019",
+    "source_pages": [
+      11
+    ],
+    "stem": "Would you expect benzaldehyde to be more reactive or less reactive in nucleophilic addition reactions than propanal ? Justify your answer.",
+    "marks_source": "PDF p11: printed 2",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "2"
+      }
+    ],
+    "review_notes": "Complete comparison wording and Justify imperative compared. No option or missing subpart present.",
+    "ledger_text_sha256": "4331b557dcd0b606f1d1871e2b79b66f646cd37e936c1c649fe65a4faf4050ce"
+  },
+  {
+    "record_id": "P01-Q020",
+    "source_pages": [
+      11
+    ],
+    "stem": "Identify A and B in each of the following reaction sequence :",
+    "body_assets": [
+      "assets/P01-Q020_sequences.svg"
+    ],
+    "subquestion_labels": "(a);(b)",
+    "marks_source": "PDF p11: printed (1 + 1 = 2)",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "(1 + 1 = 2)"
+      }
+    ],
+    "review_notes": "Singular sequence retained as printed. Both pathways checked: CH3CH2Cl --NaCN--> A --H2/Ni--> B; C6H5NH2 --NaNO2/HCl at 0–5 °C--> A --C6H5NH2 over H+--> B. Every condition, formula index, label, arrow and no-product inference checked. SVG explicit arrowheads inspected after rerender; original crop retained.",
+    "ledger_text_sha256": "cfc0bf8e7da9d38d989e50170244fedb9fbff550eb947796dc48d4b94ce85c9d"
   }
 ]
