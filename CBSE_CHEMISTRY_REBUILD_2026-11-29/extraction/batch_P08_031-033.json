@@ -1,0 +1,79 @@
+{
+  "checkpoint": "checkpoint_paper08_questions_031-033",
+  "review_basis": "Complete direct visual comparison with English PDF182/184/186, all three full parents/both complete alternatives/every nested label/scientific formula/data/printedmark. PDF187opened and confirms no further question content, only unrelated code/footer omitted. No diagram/table.",
+  "extraction_method": "manual source-image transcription",
+  "section_headers": [
+    {
+      "before_record": "P08-Q031",
+      "heading": "SECTION – E",
+      "source_page": 182
+    }
+  ],
+  "notation_policy": "K_b/K_f source subscripts;chemical indices/charges Unicode; all source uppercaseA/Bnestedlabels retained distinctly from lowercasea/b.",
+  "records": [
+    {
+      "record_id": "P08-Q031",
+      "source_pages": [
+        182,
+        184
+      ],
+      "stem": "(A) (a) Account for the following :",
+      "body_text": "(i) Transition metals and their compounds show catalytic activities.\n(ii) Mn³⁺ is a strong oxidising agent.\n(iii) Cu⁺ is not stable in aqueous solution.\n(b) Write the preparation of KMnO₄ from Pyrolusite ore (MnO₂).\nOR\n(B) (i) Write the preparation of Na₂Cr₂O₇, from FeCr₂O₄.\n(ii) What is Lanthanoid contraction ? Write its two consequences.\n(iii) Name two elements of 3d series which show anomalous electronic configuration.",
+      "marks_source": "PDF182:A3+2=5;PDF184:B2+2+1=5",
+      "marks_placements": [
+        {
+          "part": "A",
+          "value": "3 + 2 = 5"
+        },
+        {
+          "part": "B",
+          "value": "2 + 2 + 1 = 5"
+        }
+      ],
+      "subquestion_labels": "(A)(a)(i–iii),(b); OR (B)(i–iii)",
+      "review_notes": "Complete fresh direct visual comparison with original English images: entire main/ORbranches/nestedparts, every formula/charge/data/value/printedmark on all continuation pages checked. Exact source wording/capitalization/numbering retained; no answer/correction."
+    },
+    {
+      "record_id": "P08-Q032",
+      "source_pages": [
+        184
+      ],
+      "stem": "(A) (a) ‘A’ and ‘B’ are two functional isomers of compound C₄H₈O. On heating with NaOH and I₂, isomer ‘B’ forms yellow precipitate of iodoform whereas isomer ‘A’ does not form any precipitate.",
+      "body_text": "(i) Identify ‘A’ and ‘B’.\n(ii) What happens when isomer ‘A’ is treated with Zn(Hg) in the presence of Conc. HCl ?\n(iii) Write the reaction of isomer ‘B’ with NaOH and I₂.\n(b) Arrange the following in the increasing order of their property as indicated :\n(i) Ethanol, Ethanoic acid, Ethanal (boiling point).\n(ii) Ethanal, Methanal, acetone\n(reactivity towards addition of HCN).\nOR\n(B) (a) Explain Aldol Condensation with an example. Why alpha (α) hydrogen of aldehydes and ketones are acidic in nature ?\n(b) Give simple chemical test to distinguish between the following compounds :\n(i) Benzoic acid and Benzaldehyde\n(ii) Ethanal and Propanal",
+      "marks_source": "PDF184:A3+2=5;OR B3+2=5",
+      "marks_placements": [
+        {
+          "part": "A",
+          "value": "3 + 2 = 5"
+        },
+        {
+          "part": "B",
+          "value": "3 + 2 = 5"
+        }
+      ],
+      "subquestion_labels": "(A)(a)(i–iii),(b)(i–ii); OR (B)(a),(b)(i–ii)",
+      "review_notes": "Complete fresh direct visual comparison with original English images: entire main/ORbranches/nestedparts, every formula/charge/data/value/printedmark on all continuation pages checked. Exact source wording/capitalization/numbering retained; no answer/correction."
+    },
+    {
+      "record_id": "P08-Q033",
+      "source_pages": [
+        186
+      ],
+      "stem": "(A) (a) Calculate the boiling point of solution when 6 g of MgSO₄ (Molar mass = 120 g mol⁻¹) was dissolved in 200 g of water, assuming the complete dissociation of MgSO₄. (K_b for water = 0.52 K kg mol⁻¹).",
+      "body_text": "(b) State Raoult’s law for a solution containing volatile components. How Raoult’s law is a special case of Henry’s law ?\nOR\n(B) (a) The freezing point of a solution containing 5 g of benzoic acid (Molar mass = 122 g mol⁻¹) in 35 g of benzene is depressed by 2.94 K. Calculate the percentage association of benzoic acid if it forms a dimer in solution. (K_f for benzene = 4.9 K kg mol⁻¹)\n(b) Define the following terms :\n(i) Ideal Solution\n(ii) Osmotic Pressure",
+      "marks_source": "PDF186:A3+2=5;OR B3+2=5",
+      "marks_placements": [
+        {
+          "part": "A",
+          "value": "3 + 2 = 5"
+        },
+        {
+          "part": "B",
+          "value": "3 + 2 = 5"
+        }
+      ],
+      "subquestion_labels": "(A)(a–b); OR (B)(a),(b)(i–ii)",
+      "review_notes": "Complete fresh direct visual comparison with original English images: entire main/ORbranches/nestedparts, every formula/charge/data/value/printedmark on all continuation pages checked. Exact source wording/capitalization/numbering retained; no answer/correction."
+    }
+  ]
+}

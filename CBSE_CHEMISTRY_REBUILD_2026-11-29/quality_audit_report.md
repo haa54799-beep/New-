@@ -5,10 +5,10 @@
 | Source pages | 187 |
 | Papers identified | 8 |
 | Parent occurrence labels identified | 264 |
-| Questions extracted | 261 |
-| Questions source-checked | 261 |
-| Questions verified against source | 260 |
-| Needs review | 3 |
+| Questions extracted | 264 |
+| Questions source-checked | 264 |
+| Questions verified against source | 263 |
+| Needs review | 0 |
 | Specific unresolved records | 1 |
 | Scientific figure groups handled | 30 |
 | Tables handled | 8 |

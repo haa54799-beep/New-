@@ -1,0 +1,36 @@
+{
+  "record_id": "P08-Q031",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper08_questions_031-033",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with English PDF182/184/186, all three full parents/both complete alternatives/every nested label/scientific formula/data/printedmark. PDF187opened and confirms no further question content, only unrelated code/footer omitted. No diagram/table.",
+  "notes": "Complete fresh direct visual comparison with original English images: entire main/ORbranches/nestedparts, every formula/charge/data/value/printedmark on all continuation pages checked. Exact source wording/capitalization/numbering retained; no answer/correction.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "7c373b1f7c9e23856191414d7c019f502146d74d44af485b95bc9fa9b98e4891",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P08_031-033.json",
+      "sha256": "f0594cf4b4339b92c5fcab6ac77962ccce4d905500f53874fa9722fbeffce61b"
+    },
+    {
+      "path": "assets/source_evidence/page_182.png",
+      "sha256": "7c23b9ca5b87f0a24eacb7e1d20284ece764ea727c457eb197d3731d0342ef4e"
+    },
+    {
+      "path": "assets/source_evidence/page_184.png",
+      "sha256": "639389321e69e5a77020e2db6e08660b0b6a5976cf1ff99f01ff8890325bf883"
+    }
+  ],
+  "batch_source": "extraction/batch_P08_031-033.json",
+  "final_export_visual_check": "pending; no final export yet"
+}
