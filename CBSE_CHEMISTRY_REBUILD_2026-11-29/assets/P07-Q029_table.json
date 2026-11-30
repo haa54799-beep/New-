@@ -1,0 +1,58 @@
+{
+  "asset_id": "P07-Q029-T01",
+  "record_id": "P07-Q029",
+  "source_page": 157,
+  "type": "editable_table",
+  "headers": [
+    "Coordination Entity",
+    "Wavelength of\nlight absorbed\n(nm)",
+    "Colour of light\nabsorbed",
+    "Colour of\ncoordination\nentity"
+  ],
+  "rows": [
+    [
+      "[CoCl(NH₃)₅]²⁺",
+      "535",
+      "Yellow",
+      "Violet"
+    ],
+    [
+      "[Co(NH₃)₅(H₂O)]³⁺",
+      "500",
+      "Blue-green",
+      "Red"
+    ],
+    [
+      "[Co(NH₃)₆]³⁺",
+      "475",
+      "Blue",
+      "Yellow-orange"
+    ],
+    [
+      "[Co(CN)₆]³⁻",
+      "310",
+      "Ultra-Violet (U.V.)",
+      "Pale Yellow"
+    ],
+    [
+      "[Cu(H₂O)₄]²⁺",
+      "600",
+      "Red",
+      "Blue"
+    ],
+    [
+      "[Ti(H₂O)₆]³⁺",
+      "498",
+      "Blue-green",
+      "Violet"
+    ]
+  ],
+  "layout": {
+    "horizontal_rules": "all",
+    "vertical_rules": "all",
+    "alignment": "center",
+    "first_column_alignment": "left",
+    "row_vertical_alignment": "top"
+  },
+  "source_fallback": "assets/fallbacks/P07-Q029_table_source.png"
+}

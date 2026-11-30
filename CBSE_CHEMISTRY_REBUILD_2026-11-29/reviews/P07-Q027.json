@@ -1,0 +1,40 @@
+{
+  "record_id": "P07-Q027",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper07_questions_021-030",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with English PDF151/153/155/157/159: all ten complete parents, all ORbranches and both entire cases/data tables, Q25entire scientific scheme and marks/chemical notation. Two table fallbacks and originalvector preview opened/compared.",
+  "notes": "Full problem/equation/marks and all fourheaders/sixteenbodycells checked against opened table fallback. Source0·10/0·30/0·10/0·20,0·10/0·30/0·30/0·40,3·0/9·0/3·0/6·0×10minus4Mminminus1 retained. Editable table appears once; no computed law.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "c09663d9603dcab58c4f662c328672ecaa5b5a5f7b3b399749637e416ae57d22",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P07_021-030.json",
+      "sha256": "833d3b68c7029635df4a90b50bdfa4877b82b939845b9181ef02b1248d72254a"
+    },
+    {
+      "path": "assets/source_evidence/page_155.png",
+      "sha256": "76a66cc62ebaca2ab6b8c34283f9903edadc6cf6306dee3f46a6a474b43521c7"
+    },
+    {
+      "path": "assets/P07-Q027_table.json",
+      "sha256": "45d3f598141eb2ae1c7931277dfd2526db8f8815e6437c4a8ac65292ad8b5af8"
+    },
+    {
+      "path": "assets/fallbacks/P07-Q027_table_source.png",
+      "sha256": "94276f8b31e73be60da3f5df05388a9f88d669b351e07b1ef8613ad3393d6073"
+    }
+  ],
+  "batch_source": "extraction/batch_P07_021-030.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

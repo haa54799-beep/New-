@@ -5381,5 +5381,281 @@
       }
     ],
     "ledger_text_sha256": "5324f9f99d8c997f172328e53f9cc0ef9fdfa69f27b27c03a54ac6227a700cd3"
+  },
+  {
+    "record_id": "P07-Q021",
+    "source_pages": [
+      151
+    ],
+    "stem": "By giving reasons, explain how the rate of the reaction for a given reaction will be affected when :",
+    "marks_source": "PDF151: 2",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "2"
+      }
+    ],
+    "review_notes": "Complete direct original source-image comparison of wording, all nested parts/alternatives/OR, scientific notation and printed marks. No solution or source correction.",
+    "body_text": "(a) the temperature at which the reaction was taking place is decreased.\n(b) a catalyst is added.",
+    "subquestion_labels": "(a);(b)",
+    "ledger_text_sha256": "2cbe117ed2b65de21e47921ef7fd867b47d3719fd30eabaa45d5270483c85497"
+  },
+  {
+    "record_id": "P07-Q022",
+    "source_pages": [
+      153
+    ],
+    "stem": "(a) Write IUPAC name of the complex [Co(NH₃)₅(ONO)]²⁺.",
+    "marks_source": "PDF153: 3",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "3"
+      }
+    ],
+    "review_notes": "Complete direct original source-image comparison of wording, all nested parts/alternatives/OR, scientific notation and printed marks. No solution or source correction.",
+    "body_text": "(b) Write the hybridization of [Ni(CN)₄]²⁻ and predict its magnetic behaviour. [Atomic number : Ni = 28]\n(c) What type of isomerism is shown by the given complex : [Co(NH₃)₆][Cr(CN)₆] ?",
+    "subquestion_labels": "(a);(b);(c)",
+    "ledger_text_sha256": "092eee1c584dbc595e62c0bd298df67048d2d82dbb8e832c6d22b4c22fd7c823"
+  },
+  {
+    "record_id": "P07-Q023",
+    "source_pages": [
+      153
+    ],
+    "stem": "Give reasons for the following :",
+    "marks_source": "PDF153: 3",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "3"
+      }
+    ],
+    "review_notes": "Complete direct original source-image comparison of wording, all nested parts/alternatives/OR, scientific notation and printed marks. No solution or source correction.",
+    "body_text": "(a) t-butyl bromide on reaction with sodium methoxide gives alkene as main product and not ether.\n(b) o-nitrophenol is steam volatile while p-nitrophenol is not.\n(c) Alcohol is less acidic than phenol.",
+    "subquestion_labels": "(a);(b);(c)",
+    "emphasis_spans": [
+      {
+        "text": "o",
+        "style": "italic"
+      },
+      {
+        "text": "p",
+        "style": "italic"
+      }
+    ],
+    "ledger_text_sha256": "2b9582c0ab80667381b817126c9020a53d7f9eb9a4c6af88c6aad1da45798e3d"
+  },
+  {
+    "record_id": "P07-Q024",
+    "source_pages": [
+      153
+    ],
+    "stem": "Calculate emf of the following cell at 298 K :",
+    "marks_source": "PDF153: 3",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "3"
+      }
+    ],
+    "review_notes": "Complete direct original source-image comparison of wording, all nested parts/alternatives/OR, scientific notation and printed marks. No solution or source correction.",
+    "body_text": "Mg(s)|Mg²⁺ (0·001 M)||Cu²⁺ (0·0001 M)|Cu(s)\nGiven : E°_{cell} = 2·71 V, log 10 = 1",
+    "ledger_text_sha256": "04ce21bdf022c0c60495dcfdf18a952fdbd57bcad6c643052901ec292dc55faf"
+  },
+  {
+    "record_id": "P07-Q025",
+    "source_pages": [
+      153
+    ],
+    "stem": "(a) Identify ‘A’ to ‘F’ in the following reaction sequence :",
+    "marks_source": "PDF153: a3;OR b3",
+    "marks_placements": [
+      {
+        "part": "a",
+        "value": "3"
+      },
+      {
+        "part": "b",
+        "value": "3"
+      }
+    ],
+    "review_notes": "All wording/ORparts/marks and full source reaction network checked. Opened original-vector preview: exact skeletal bromide with two branches from left carbon, NaOC2H5downC, Mg/dryether→A/H2O→B, alcKOH→D/HBr→E/Na,dryether→F. No missing terminal bonds/labels/conditions or solved structures.",
+    "body_text": "OR\n(b) What happens when :\n(i) methyl chloride is treated with KCN ?\n(ii) methyl bromide is treated with NaI in dry acetone ?\n(iii) methyl bromide is treated with silver fluoride ?",
+    "subquestion_labels": "(a); OR (b)(i–iii)",
+    "body_assets": [
+      "assets/P07-Q025_a.svg"
+    ],
+    "extra_evidence": [
+      "assets/P07-Q025_a_render.png",
+      "assets/fallbacks/P07-Q025_a_source.png"
+    ],
+    "content_blocks": [
+      {
+        "type": "text",
+        "text": "(a) Identify ‘A’ to ‘F’ in the following reaction sequence :"
+      },
+      {
+        "type": "asset",
+        "asset": "assets/P07-Q025_a.svg"
+      },
+      {
+        "type": "text",
+        "text": "OR\n(b) What happens when :\n(i) methyl chloride is treated with KCN ?\n(ii) methyl bromide is treated with NaI in dry acetone ?\n(iii) methyl bromide is treated with silver fluoride ?"
+      }
+    ],
+    "ledger_text_sha256": "fe2521fdcea5d4de70ef52ec24b20f0db524bb76c9fea197cc599aed64c78a0d"
+  },
+  {
+    "record_id": "P07-Q026",
+    "source_pages": [
+      155
+    ],
+    "stem": "Ethanamine reacts with benzoyl chloride to form a product ‘X’. Give the structure and IUPAC name of ‘X’. Can ‘X’ undergo Hoffmann bromamide degradation reaction ? If yes, then give the structure of the product. If no, then give reason.",
+    "marks_source": "PDF155: 3",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "3"
+      }
+    ],
+    "review_notes": "Complete direct original source-image comparison of wording, all nested parts/alternatives/OR, scientific notation and printed marks. No solution or source correction.",
+    "ledger_text_sha256": "a51d0433293d14b26e700f44169f8a275d055d8c60215d4510262e3147f9b2f0"
+  },
+  {
+    "record_id": "P07-Q027",
+    "source_pages": [
+      155
+    ],
+    "stem": "The following data were obtained during the kinetic studies of the reaction :\nA + 2B → C + 2D\nExperiment\tInitial [A]\n(mol/L)\tInitial [B]\n(mol/L)\tInitial rate of formation of\nC (M min⁻¹)\n1\t0·10\t0·10\t3·0 × 10⁻⁴\n2\t0·30\t0·30\t9·0 × 10⁻⁴\n3\t0·10\t0·30\t3·0 × 10⁻⁴\n4\t0·20\t0·40\t6·0 × 10⁻⁴\nDetermine the order of reaction with respect to each reactant and the overall order of the reaction. Write the rate law expression for the reaction.",
+    "marks_source": "PDF155: 3",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "3"
+      }
+    ],
+    "review_notes": "Full problem/equation/marks and all fourheaders/sixteenbodycells checked against opened table fallback. Source0·10/0·30/0·10/0·20,0·10/0·30/0·30/0·40,3·0/9·0/3·0/6·0×10minus4Mminminus1 retained. Editable table appears once; no computed law.",
+    "body_assets": [
+      "assets/P07-Q027_table.json"
+    ],
+    "extra_evidence": [
+      "assets/fallbacks/P07-Q027_table_source.png"
+    ],
+    "content_blocks": [
+      {
+        "type": "text",
+        "text": "The following data were obtained during the kinetic studies of the reaction :\nA + 2B → C + 2D"
+      },
+      {
+        "type": "table",
+        "asset": "assets/P07-Q027_table.json"
+      },
+      {
+        "type": "text",
+        "text": "Determine the order of reaction with respect to each reactant and the overall order of the reaction. Write the rate law expression for the reaction."
+      }
+    ],
+    "ledger_text_sha256": "c09663d9603dcab58c4f662c328672ecaa5b5a5f7b3b399749637e416ae57d22"
+  },
+  {
+    "record_id": "P07-Q028",
+    "source_pages": [
+      155
+    ],
+    "stem": "Give plausible explanation for each of the following :",
+    "marks_source": "PDF155: 3",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "3"
+      }
+    ],
+    "review_notes": "Complete direct original source-image comparison of wording, all nested parts/alternatives/OR, scientific notation and printed marks. No solution or source correction.",
+    "body_text": "(a) Sodium hydrogen sulphite is used for separation and purification of aldehydes.\n(b) 2,2,6-trimethylcyclohexanone does not form cyanohydrin.\n(c) Only one – NH₂ group of semicarbazide is involved in the formation of semicarbazone.",
+    "subquestion_labels": "(a);(b);(c)",
+    "ledger_text_sha256": "4eeefde11177d19c59d3e8469a024c8a0398e5a53b610533118117e5ffdbedc5"
+  },
+  {
+    "record_id": "P07-Q029",
+    "source_pages": [
+      157
+    ],
+    "stem": "One of the most distinctive properties of transition metal complexes is their wide range of colours. This means that some of the visible spectrum is being removed from white light as it passes through the sample, so the light that emerges is no longer white. The colour of the complex is complementary to that which is absorbed. The complementary colour is the colour generated from the wavelength left over. If green light is absorbed by the complex, it appears red. Table given below, gives the relationship between different wavelengths of the light absorbed and the colour observed.\nCoordination Entity\tWavelength of\nlight absorbed\n(nm)\tColour of light\nabsorbed\tColour of\ncoordination\nentity\n[CoCl(NH₃)₅]²⁺\t535\tYellow\tViolet\n[Co(NH₃)₅(H₂O)]³⁺\t500\tBlue-green\tRed\n[Co(NH₃)₆]³⁺\t475\tBlue\tYellow-orange\n[Co(CN)₆]³⁻\t310\tUltra-Violet (U.V.)\tPale Yellow\n[Cu(H₂O)₄]²⁺\t600\tRed\tBlue\n[Ti(H₂O)₆]³⁺\t498\tBlue-green\tViolet",
+    "marks_source": "PDF157: a2;b(i)1;OR b(ii)1;c1",
+    "marks_placements": [
+      {
+        "part": "a",
+        "value": "2"
+      },
+      {
+        "part": "b(i)",
+        "value": "1"
+      },
+      {
+        "part": "b(ii)",
+        "value": "1"
+      },
+      {
+        "part": "c",
+        "value": "1"
+      }
+    ],
+    "review_notes": "Full case paragraph/allparts/OR/marks checked. Opened table fallback;fourheaders/twenty-fourbodycells verified individually:535YellowViolet,500Blue-greenRed,475BlueYellow-orange,310Ultra-Violet(U.V.)PaleYellow,600RedBlue,498Blue-greenViolet with all six exact coordination entities/charges. No corrections to source colours/wavelengths. Editable table once.",
+    "body_text": "(a) What is spectrochemical series ? Write the relationship between Δ_t and Δ_o.\n(b) (i) Arrange [Co(CN)₆]³⁻, [Co(NH₃)₆]³⁺ and [Cu(H₂O)₄]²⁺ in increasing order of wavelength of light absorbed.\nOR\n(b) (ii) On the basis of crystal field theory, write the electronic configuration of d⁵ ion if Δ_o < P.\n(c) Define crystal field splitting energy.",
+    "subquestion_labels": "(a);(b)(i); OR (b)(ii);(c)",
+    "body_assets": [
+      "assets/P07-Q029_table.json"
+    ],
+    "extra_evidence": [
+      "assets/fallbacks/P07-Q029_table_source.png"
+    ],
+    "content_blocks": [
+      {
+        "type": "text",
+        "text": "One of the most distinctive properties of transition metal complexes is their wide range of colours. This means that some of the visible spectrum is being removed from white light as it passes through the sample, so the light that emerges is no longer white. The colour of the complex is complementary to that which is absorbed. The complementary colour is the colour generated from the wavelength left over. If green light is absorbed by the complex, it appears red. Table given below, gives the relationship between different wavelengths of the light absorbed and the colour observed."
+      },
+      {
+        "type": "table",
+        "asset": "assets/P07-Q029_table.json"
+      },
+      {
+        "type": "text",
+        "text": "(a) What is spectrochemical series ? Write the relationship between Δ_t and Δ_o.\n(b) (i) Arrange [Co(CN)₆]³⁻, [Co(NH₃)₆]³⁺ and [Cu(H₂O)₄]²⁺ in increasing order of wavelength of light absorbed.\nOR\n(b) (ii) On the basis of crystal field theory, write the electronic configuration of d⁵ ion if Δ_o < P.\n(c) Define crystal field splitting energy."
+      }
+    ],
+    "shared_instruction_id": "P07-CASE29-30",
+    "ledger_text_sha256": "41fa6d5686126f8de2bc7d2a9ae7b96d1168fe09ba32593d4b673c2a81d830b6"
+  },
+  {
+    "record_id": "P07-Q030",
+    "source_pages": [
+      159
+    ],
+    "stem": "Reduce carbohydrates, increase protein to check diabetes, older people may need greater carbohydrates reduction. An average Indian derives 61 – 64% of energy from consumption of food rich in carbohydrates. A study published in the Journal of Diabetes Care has recommended reducing this to 49 – 56% for remission or prevention of Type 2 diabetes, one of the leading cause of death worldwide. Along with reducing carbohydrate intake, the study suggests that one should also increase protein intake up to 14 – 20% of the total energy consumption. Fat should contribute not more than 21 – 27% of the total energy consumption. In simple words, 50% of the plate should consist of fruits and green vegetables, 25% carbohydrates, 25% food rich in protein. Type 1 diabetes is due to deficiency of insulin.",
+    "marks_source": "PDF159: a2;b1;c(i)1;OR c(ii)1",
+    "marks_placements": [
+      {
+        "part": "a",
+        "value": "2"
+      },
+      {
+        "part": "b",
+        "value": "1"
+      },
+      {
+        "part": "c(i)",
+        "value": "1"
+      },
+      {
+        "part": "c(ii)",
+        "value": "1"
+      }
+    ],
+    "review_notes": "Complete direct original source-image comparison of wording, all nested parts/alternatives/OR, scientific notation and printed marks. No solution or source correction.",
+    "body_text": "Answer the following questions :\n(a) Write any two functions of carbohydrates.\n(b) What are monosaccharides ?\n(c) (i) Write the name of the deficiency diseases caused due to the lack of Vitamin D.\nOR\n(c) (ii) Name the hormone which maintains the glucose level within narrow limit in the blood.",
+    "subquestion_labels": "(a);(b);(c)(i); OR (c)(ii)",
+    "shared_instruction_id": "P07-CASE29-30",
+    "ledger_text_sha256": "77ee8dd790ca1cc499e188bca675efb81f116b55d78dbeb4360fe538bc429140"
   }
 ]

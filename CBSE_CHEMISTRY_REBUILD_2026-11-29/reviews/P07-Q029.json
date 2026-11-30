@@ -1,0 +1,40 @@
+{
+  "record_id": "P07-Q029",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper07_questions_021-030",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with English PDF151/153/155/157/159: all ten complete parents, all ORbranches and both entire cases/data tables, Q25entire scientific scheme and marks/chemical notation. Two table fallbacks and originalvector preview opened/compared.",
+  "notes": "Full case paragraph/allparts/OR/marks checked. Opened table fallback;fourheaders/twenty-fourbodycells verified individually:535YellowViolet,500Blue-greenRed,475BlueYellow-orange,310Ultra-Violet(U.V.)PaleYellow,600RedBlue,498Blue-greenViolet with all six exact coordination entities/charges. No corrections to source colours/wavelengths. Editable table once.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "41fa6d5686126f8de2bc7d2a9ae7b96d1168fe09ba32593d4b673c2a81d830b6",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P07_021-030.json",
+      "sha256": "833d3b68c7029635df4a90b50bdfa4877b82b939845b9181ef02b1248d72254a"
+    },
+    {
+      "path": "assets/source_evidence/page_157.png",
+      "sha256": "08f7c35575fdf1c8c4a372de75ea987b039fd30b1b5882ee16106bc59b8c003f"
+    },
+    {
+      "path": "assets/P07-Q029_table.json",
+      "sha256": "a21869e15539349a8f5ac939f2cd2b5c5a7b749989140c09cc965e13c3a63aee"
+    },
+    {
+      "path": "assets/fallbacks/P07-Q029_table_source.png",
+      "sha256": "53b33a7504542e6eeff8a847e513e4a2272799ebc9dcc17b98c03df8c58c5faf"
+    }
+  ],
+  "batch_source": "extraction/batch_P07_021-030.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

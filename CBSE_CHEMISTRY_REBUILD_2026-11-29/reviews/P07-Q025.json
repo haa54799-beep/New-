@@ -1,0 +1,44 @@
+{
+  "record_id": "P07-Q025",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper07_questions_021-030",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with English PDF151/153/155/157/159: all ten complete parents, all ORbranches and both entire cases/data tables, Q25entire scientific scheme and marks/chemical notation. Two table fallbacks and originalvector preview opened/compared.",
+  "notes": "All wording/ORparts/marks and full source reaction network checked. Opened original-vector preview: exact skeletal bromide with two branches from left carbon, NaOC2H5downC, Mg/dryether→A/H2O→B, alcKOH→D/HBr→E/Na,dryether→F. No missing terminal bonds/labels/conditions or solved structures.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "fe2521fdcea5d4de70ef52ec24b20f0db524bb76c9fea197cc599aed64c78a0d",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P07_021-030.json",
+      "sha256": "833d3b68c7029635df4a90b50bdfa4877b82b939845b9181ef02b1248d72254a"
+    },
+    {
+      "path": "assets/source_evidence/page_153.png",
+      "sha256": "b92a50af15588a2c5356352c5d78a64cf9668e41e4d8ba13a8d4ef692234d65b"
+    },
+    {
+      "path": "assets/P07-Q025_a.svg",
+      "sha256": "4422c40bda6171dcda58e2956685c91ea08670ff74d1516dc6caddd75a9fae5d"
+    },
+    {
+      "path": "assets/P07-Q025_a_render.png",
+      "sha256": "1f6af5d1fdea2bb4e1d0c9db0d1f8d501ef0854318f720dd6822a5aa2b3e1cbb"
+    },
+    {
+      "path": "assets/fallbacks/P07-Q025_a_source.png",
+      "sha256": "a1d667415e8c38e2afb997d4c570d301921baae82798ad04e7e2957f6c53d0f0"
+    }
+  ],
+  "batch_source": "extraction/batch_P07_021-030.json",
+  "final_export_visual_check": "pending; no final export yet"
+}

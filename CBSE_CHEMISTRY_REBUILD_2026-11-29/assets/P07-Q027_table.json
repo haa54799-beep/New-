@@ -1,0 +1,44 @@
+{
+  "asset_id": "P07-Q027-T01",
+  "record_id": "P07-Q027",
+  "source_page": 155,
+  "type": "editable_table",
+  "headers": [
+    "Experiment",
+    "Initial [A]\n(mol/L)",
+    "Initial [B]\n(mol/L)",
+    "Initial rate of formation of\nC (M min⁻¹)"
+  ],
+  "rows": [
+    [
+      "1",
+      "0·10",
+      "0·10",
+      "3·0 × 10⁻⁴"
+    ],
+    [
+      "2",
+      "0·30",
+      "0·30",
+      "9·0 × 10⁻⁴"
+    ],
+    [
+      "3",
+      "0·10",
+      "0·30",
+      "3·0 × 10⁻⁴"
+    ],
+    [
+      "4",
+      "0·20",
+      "0·40",
+      "6·0 × 10⁻⁴"
+    ]
+  ],
+  "layout": {
+    "horizontal_rules": "all",
+    "vertical_rules": "all",
+    "alignment": "center"
+  },
+  "source_fallback": "assets/fallbacks/P07-Q027_table_source.png"
+}

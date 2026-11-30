@@ -1043,16 +1043,66 @@ OR
 (ii) An aqueous solution of CuCl₂ with platinum electrodes",manual source-image transcription,,source_checked,verified,,,checkpoint_paper07_questions_011-020,fabbbc17b5304ca03ca2090b5fc2f3b38bbe08d6,2,PDF151:a2; OR b2
 P07-Q020,P07,151,B,20,(a);(b),"(a) Name the reaction which can be used to distinguish chemically between aniline and N,N-dimethylaniline.
 (b) Why can aniline not be prepared by the ammonolysis of chlorobenzene under normal conditions ?",manual source-image transcription,,source_checked,verified,,,checkpoint_paper07_questions_011-020,fabbbc17b5304ca03ca2090b5fc2f3b38bbe08d6,2,PDF151:printed2
-P07-Q021,P07,151,B,21,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
-P07-Q022,P07,153,C,22,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P07-Q023,P07,153,C,23,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P07-Q024,P07,153,C,24,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P07-Q025,P07,153,C,25,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P07-Q026,P07,155,C,26,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P07-Q027,P07,155,C,27,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P07-Q028,P07,155,C,28,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
-P07-Q029,P07,157,D,29,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,4,paper section declaration; confirm during question review
-P07-Q030,P07,159,D,30,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,4,paper section declaration; confirm during question review
+P07-Q021,P07,151,B,21,(a);(b),"By giving reasons, explain how the rate of the reaction for a given reaction will be affected when :
+(a) the temperature at which the reaction was taking place is decreased.
+(b) a catalyst is added.",manual source-image transcription;editable tables;original-source vector scheme,,source_checked,verified,,,checkpoint_paper07_questions_021-030,79fc3ee290e8db9a32879a6883cc33331d3032e5,2,PDF151: 2
+P07-Q022,P07,153,C,22,(a);(b);(c),"(a) Write IUPAC name of the complex [Co(NH₃)₅(ONO)]²⁺.
+(b) Write the hybridization of [Ni(CN)₄]²⁻ and predict its magnetic behaviour. [Atomic number : Ni = 28]
+(c) What type of isomerism is shown by the given complex : [Co(NH₃)₆][Cr(CN)₆] ?",manual source-image transcription;editable tables;original-source vector scheme,,source_checked,verified,,,checkpoint_paper07_questions_021-030,79fc3ee290e8db9a32879a6883cc33331d3032e5,3,PDF153: 3
+P07-Q023,P07,153,C,23,(a);(b);(c),"Give reasons for the following :
+(a) t-butyl bromide on reaction with sodium methoxide gives alkene as main product and not ether.
+(b) o-nitrophenol is steam volatile while p-nitrophenol is not.
+(c) Alcohol is less acidic than phenol.",manual source-image transcription;editable tables;original-source vector scheme,,source_checked,verified,,,checkpoint_paper07_questions_021-030,79fc3ee290e8db9a32879a6883cc33331d3032e5,3,PDF153: 3
+P07-Q024,P07,153,C,24,,"Calculate emf of the following cell at 298 K :
+Mg(s)|Mg²⁺ (0·001 M)||Cu²⁺ (0·0001 M)|Cu(s)
+Given : E°_{cell} = 2·71 V, log 10 = 1",manual source-image transcription;editable tables;original-source vector scheme,,source_checked,verified,,,checkpoint_paper07_questions_021-030,79fc3ee290e8db9a32879a6883cc33331d3032e5,3,PDF153: 3
+P07-Q025,P07,153,C,25,(a); OR (b)(i–iii),"(a) Identify ‘A’ to ‘F’ in the following reaction sequence :
+OR
+(b) What happens when :
+(i) methyl chloride is treated with KCN ?
+(ii) methyl bromide is treated with NaI in dry acetone ?
+(iii) methyl bromide is treated with silver fluoride ?",manual source-image transcription;editable tables;original-source vector scheme,assets/P07-Q025_a.svg,source_checked,verified,,,checkpoint_paper07_questions_021-030,79fc3ee290e8db9a32879a6883cc33331d3032e5,3,PDF153: a3;OR b3
+P07-Q026,P07,155,C,26,,"Ethanamine reacts with benzoyl chloride to form a product ‘X’. Give the structure and IUPAC name of ‘X’. Can ‘X’ undergo Hoffmann bromamide degradation reaction ? If yes, then give the structure of the product. If no, then give reason.",manual source-image transcription;editable tables;original-source vector scheme,,source_checked,verified,,,checkpoint_paper07_questions_021-030,79fc3ee290e8db9a32879a6883cc33331d3032e5,3,PDF155: 3
+P07-Q027,P07,155,C,27,,"The following data were obtained during the kinetic studies of the reaction :
+A + 2B → C + 2D
+Experiment	Initial [A]
+(mol/L)	Initial [B]
+(mol/L)	Initial rate of formation of
+C (M min⁻¹)
+1	0·10	0·10	3·0 × 10⁻⁴
+2	0·30	0·30	9·0 × 10⁻⁴
+3	0·10	0·30	3·0 × 10⁻⁴
+4	0·20	0·40	6·0 × 10⁻⁴
+Determine the order of reaction with respect to each reactant and the overall order of the reaction. Write the rate law expression for the reaction.",manual source-image transcription;editable tables;original-source vector scheme,assets/P07-Q027_table.json,source_checked,verified,,,checkpoint_paper07_questions_021-030,79fc3ee290e8db9a32879a6883cc33331d3032e5,3,PDF155: 3
+P07-Q028,P07,155,C,28,(a);(b);(c),"Give plausible explanation for each of the following :
+(a) Sodium hydrogen sulphite is used for separation and purification of aldehydes.
+(b) 2,2,6-trimethylcyclohexanone does not form cyanohydrin.
+(c) Only one – NH₂ group of semicarbazide is involved in the formation of semicarbazone.",manual source-image transcription;editable tables;original-source vector scheme,,source_checked,verified,,,checkpoint_paper07_questions_021-030,79fc3ee290e8db9a32879a6883cc33331d3032e5,3,PDF155: 3
+P07-Q029,P07,157,D,29,(a);(b)(i); OR (b)(ii);(c),"One of the most distinctive properties of transition metal complexes is their wide range of colours. This means that some of the visible spectrum is being removed from white light as it passes through the sample, so the light that emerges is no longer white. The colour of the complex is complementary to that which is absorbed. The complementary colour is the colour generated from the wavelength left over. If green light is absorbed by the complex, it appears red. Table given below, gives the relationship between different wavelengths of the light absorbed and the colour observed.
+Coordination Entity	Wavelength of
+light absorbed
+(nm)	Colour of light
+absorbed	Colour of
+coordination
+entity
+[CoCl(NH₃)₅]²⁺	535	Yellow	Violet
+[Co(NH₃)₅(H₂O)]³⁺	500	Blue-green	Red
+[Co(NH₃)₆]³⁺	475	Blue	Yellow-orange
+[Co(CN)₆]³⁻	310	Ultra-Violet (U.V.)	Pale Yellow
+[Cu(H₂O)₄]²⁺	600	Red	Blue
+[Ti(H₂O)₆]³⁺	498	Blue-green	Violet
+(a) What is spectrochemical series ? Write the relationship between Δ_t and Δ_o.
+(b) (i) Arrange [Co(CN)₆]³⁻, [Co(NH₃)₆]³⁺ and [Cu(H₂O)₄]²⁺ in increasing order of wavelength of light absorbed.
+OR
+(b) (ii) On the basis of crystal field theory, write the electronic configuration of d⁵ ion if Δ_o < P.
+(c) Define crystal field splitting energy.",manual source-image transcription;editable tables;original-source vector scheme,assets/P07-Q029_table.json,source_checked,verified,,,checkpoint_paper07_questions_021-030,79fc3ee290e8db9a32879a6883cc33331d3032e5,4,PDF157: a2;b(i)1;OR b(ii)1;c1
+P07-Q030,P07,159,D,30,(a);(b);(c)(i); OR (c)(ii),"Reduce carbohydrates, increase protein to check diabetes, older people may need greater carbohydrates reduction. An average Indian derives 61 – 64% of energy from consumption of food rich in carbohydrates. A study published in the Journal of Diabetes Care has recommended reducing this to 49 – 56% for remission or prevention of Type 2 diabetes, one of the leading cause of death worldwide. Along with reducing carbohydrate intake, the study suggests that one should also increase protein intake up to 14 – 20% of the total energy consumption. Fat should contribute not more than 21 – 27% of the total energy consumption. In simple words, 50% of the plate should consist of fruits and green vegetables, 25% carbohydrates, 25% food rich in protein. Type 1 diabetes is due to deficiency of insulin.
+Answer the following questions :
+(a) Write any two functions of carbohydrates.
+(b) What are monosaccharides ?
+(c) (i) Write the name of the deficiency diseases caused due to the lack of Vitamin D.
+OR
+(c) (ii) Name the hormone which maintains the glucose level within narrow limit in the blood.",manual source-image transcription;editable tables;original-source vector scheme,,source_checked,verified,,,checkpoint_paper07_questions_021-030,79fc3ee290e8db9a32879a6883cc33331d3032e5,4,PDF159: a2;b1;c(i)1;OR c(ii)1
 P07-Q031,P07,159,E,31,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review
 P07-Q032,P07,161,E,32,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review
 P07-Q033,P07,161,E,33,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,5,paper section declaration; confirm during question review

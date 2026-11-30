@@ -5,13 +5,13 @@
 | Source pages | 187 |
 | Papers identified | 8 |
 | Parent occurrence labels identified | 264 |
-| Questions extracted | 218 |
-| Questions source-checked | 218 |
-| Questions verified against source | 217 |
-| Needs review | 46 |
+| Questions extracted | 228 |
+| Questions source-checked | 228 |
+| Questions verified against source | 227 |
+| Needs review | 36 |
 | Specific unresolved records | 1 |
-| Scientific figure groups handled | 29 |
-| Tables handled | 6 |
+| Scientific figure groups handled | 30 |
+| Tables handled | 8 |
 
 All counts are generated from saved records. Scientific groups may contain several structures/pathways; consult inventory notes rather than treating substructures as separate question figures. Source-wide total figure/table counts are not yet established.
 
