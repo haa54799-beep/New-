@@ -46,5 +46,11 @@
   "next_unextracted_record": "P02-Q011",
   "unresolved_record_ids": [
     "P01-Q033"
-  ]
+  ],
+  "last_successful_remote_checkpoint": {
+    "commit": "8b55102ce60cec70f80f7be14d6f62e38a156955",
+    "remote_ref": "refs/heads/arena/c2c6fc2d-new",
+    "remote_sha_verified": true,
+    "evidence_log": "logs/remote_publication_8b55102ce60c.json"
+  }
 }
