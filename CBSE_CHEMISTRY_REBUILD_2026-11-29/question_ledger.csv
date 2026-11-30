@@ -525,16 +525,40 @@ P04-Q010,P04,78,A,10,,"CH₃CH₂CHO and CH₃CH₂COOH can be distinguished by 
 (B) Hinsberg test
 (C) Iodoform test
 (D) Lucas test",manual source-image transcription with selectable-text draft; original-vector scientific panels,,source_checked,verified,,,checkpoint_paper04_questions_001-010,3541b0ad6f24ae641a4f3fc6cd69d680994104d0,1,"PDF74 Section A: Questions no. 1 to 16 are Multiple Choice type Questions, carrying 1 mark each."
-P04-Q011,P04,78,A,11,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P04-Q012,P04,80,A,12,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P04-Q013,P04,80,A,13,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P04-Q014,P04,80,A,14,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P04-Q015,P04,80,A,15,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P04-Q016,P04,80,A,16,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P04-Q017,P04,82,B,17,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
-P04-Q018,P04,82,B,18,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
-P04-Q019,P04,82,B,19,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
-P04-Q020,P04,82,B,20,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
+P04-Q011,P04,78,A,11,,"Match the type of cell given in Column I with their use given in Column II.
+Column I	Column II
+i. Lead storage cell	a. Wall clock
+ii. Mercury cell	b. Apollo Space Programme
+iii. Dry cell	c. Wrist watch
+iv. Fuel cell	d. Inverter
+(A) i-a, ii-b, iii-c, iv-d
+(B) i-d, ii-c, iii-a, iv-b
+(C) i-c, ii-d, iii-b, iv-a
+(D) i-b, ii-a, iii-d, iv-c",manual source-image transcription; selectable text auxiliary; editable table reconstruction,assets/P04-Q011_table.json,source_checked,verified,,,checkpoint_paper04_questions_011-020,38ff9986ed123f5135414b7bfc126b367cb00a05,1,PDF74 Section A: each Q1–16 carries1 mark
+P04-Q012,P04,80,A,12,,"While doing qualitative analysis in chemistry lab, Abhishek added yellow coloured potassium chromate solution into a test tube. He was surprised to see the colour of the solution changing immediately to orange. He realised that the test tube was not clean and contained a few drops of some liquid. Which of the following substances will be the most likely liquid to be present in the test tube before adding potassium chromate solution ?
+(A) Sodium hydrogen carbonate solution
+(B) Methyl orange solution
+(C) Sodium hydroxide solution
+(D) HCl solution",manual source-image transcription; selectable text auxiliary; editable table reconstruction,,source_checked,verified,,,checkpoint_paper04_questions_011-020,38ff9986ed123f5135414b7bfc126b367cb00a05,1,PDF74 Section A: each Q1–16 carries1 mark
+P04-Q013,P04,80,A,13,,"Assertion (A) : For measuring resistance of an ionic solution an AC source is used.
+Reason (R) : Concentration of ionic solution will change if DC source is used.",manual source-image transcription; selectable text auxiliary; editable table reconstruction,,source_checked,verified,,,checkpoint_paper04_questions_011-020,38ff9986ed123f5135414b7bfc126b367cb00a05,1,PDF74 Section A: each Q1–16 carries1 mark
+P04-Q014,P04,80,A,14,,"Assertion (A) : Henry’s law constant (K_H) decreases with increase in temperature.
+Reason (R) : As the temperature increases, solubility of gases in liquids decreases.",manual source-image transcription; selectable text auxiliary; editable table reconstruction,,source_checked,verified,,,checkpoint_paper04_questions_011-020,38ff9986ed123f5135414b7bfc126b367cb00a05,1,PDF74 Section A: each Q1–16 carries1 mark
+P04-Q015,P04,80,A,15,,"Assertion (A) : The solubility of aldehydes and ketones in water decreases with increase in size of the alkyl group.
+Reason (R) : Aldehydes and ketones have dipole-dipole interaction.",manual source-image transcription; selectable text auxiliary; editable table reconstruction,,source_checked,verified,,,checkpoint_paper04_questions_011-020,38ff9986ed123f5135414b7bfc126b367cb00a05,1,PDF74 Section A: each Q1–16 carries1 mark
+P04-Q016,P04,80,A,16,,"Assertion (A) : The boiling points of alkyl halides decrease in the order RI > RBr > RCl > RF.
+Reason (R) : The van der Waals forces of attraction decrease in the order RI > RBr > RCl > RF.",manual source-image transcription; selectable text auxiliary; editable table reconstruction,,source_checked,verified,,,checkpoint_paper04_questions_011-020,38ff9986ed123f5135414b7bfc126b367cb00a05,1,PDF74 Section A: each Q1–16 carries1 mark
+P04-Q017,P04,82,B,17,(a); OR (b),"(a) Calculate the elevation of boiling point of a solution when 3 g of CaCl₂ (Molar mass = 111 g mol⁻¹) was dissolved in 260 g of water, assuming that CaCl₂ undergoes complete dissociation. (K_b for water = 0·52 K kg mol⁻¹)
+OR
+(b) Liquids ‘X’ and ‘Y’ form an ideal solution. The vapour pressure of pure ‘X’ and pure ‘Y’ are 120 mm Hg and 160 mm Hg respectively. Calculate the vapour pressure of the solution containing equal moles of ‘X’ and ‘Y’.",manual source-image transcription; selectable text auxiliary; editable table reconstruction,,source_checked,verified,,,checkpoint_paper04_questions_011-020,38ff9986ed123f5135414b7bfc126b367cb00a05,2,PDF82: a2; OR b2
+P04-Q018,P04,82,B,18,,"Concentration of KCl solution in mol/L	Conductivity at 298·15 K in S cm⁻¹	Molar Conductivity at 298·15 K in S cm² mol⁻¹
+1·000	0·1113	111·3
+0·100	0·0129	129·0
+0·010	0·00141	141·0
+Based on the data given above, give plausible reason for the variation of conductivity and molar conductivity with concentration.",manual source-image transcription; selectable text auxiliary; editable table reconstruction,assets/P04-Q018_table.json,source_checked,verified,,,checkpoint_paper04_questions_011-020,38ff9986ed123f5135414b7bfc126b367cb00a05,2,PDF82: printed2
+P04-Q019,P04,82,B,19,(a);(b),"(a) Write the rate law expression for the reaction 2HI → H₂ + I₂, if the order of the reaction is zero.
+(b) What is the effect of temperature on the rate of reaction ? Write a mathematical expression for the same.",manual source-image transcription; selectable text auxiliary; editable table reconstruction,,source_checked,verified,,,checkpoint_paper04_questions_011-020,38ff9986ed123f5135414b7bfc126b367cb00a05,2,PDF82:a1;b1
+P04-Q020,P04,82,B,20,,Explain the mechanism of acid catalysed hydration of ethene.,manual source-image transcription; selectable text auxiliary; editable table reconstruction,,source_checked,verified,,,checkpoint_paper04_questions_011-020,38ff9986ed123f5135414b7bfc126b367cb00a05,2,PDF82:printed2
 P04-Q021,P04,82,B,21,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
 P04-Q022,P04,84,C,22,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
 P04-Q023,P04,84,C,23,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review

@@ -2688,5 +2688,215 @@
       ]
     ],
     "ledger_text_sha256": "13a48c400e21e73c1abb3cde1e43d401ca175040c9d6dc03be0c414088c7c939"
+  },
+  {
+    "record_id": "P04-Q011",
+    "source_pages": [
+      78
+    ],
+    "stem": "Match the type of cell given in Column I with their use given in Column II.\nColumn I\tColumn II\ni. Lead storage cell\ta. Wall clock\nii. Mercury cell\tb. Apollo Space Programme\niii. Dry cell\tc. Wrist watch\niv. Fuel cell\td. Inverter",
+    "review_notes": "All matching-table headers/eight labelled cell entries individually compared with opened source fallback, including Apollo Space Programme/Wrist watch/Inverter. All four code permutations and exact labels checked. Editable table, not screenshot substitute; do not render ledger TSV twice.",
+    "body_assets": [
+      "assets/P04-Q011_table.json"
+    ],
+    "extra_evidence": [
+      "assets/fallbacks/P04-Q011_table_source.png"
+    ],
+    "content_blocks": [
+      {
+        "type": "text",
+        "text": "Match the type of cell given in Column I with their use given in Column II."
+      },
+      {
+        "type": "table",
+        "asset": "assets/P04-Q011_table.json"
+      },
+      {
+        "type": "choices",
+        "field": "choices"
+      }
+    ],
+    "choices": [
+      [
+        "A",
+        "i-a, ii-b, iii-c, iv-d"
+      ],
+      [
+        "B",
+        "i-d, ii-c, iii-a, iv-b"
+      ],
+      [
+        "C",
+        "i-c, ii-d, iii-b, iv-a"
+      ],
+      [
+        "D",
+        "i-b, ii-a, iii-d, iv-c"
+      ]
+    ],
+    "ledger_text_sha256": "4b8593688844861c55c5b0a52de960a26373e1807ab27bd339453cb2a15ef87e"
+  },
+  {
+    "record_id": "P04-Q012",
+    "source_pages": [
+      80
+    ],
+    "stem": "While doing qualitative analysis in chemistry lab, Abhishek added yellow coloured potassium chromate solution into a test tube. He was surprised to see the colour of the solution changing immediately to orange. He realised that the test tube was not clean and contained a few drops of some liquid. Which of the following substances will be the most likely liquid to be present in the test tube before adding potassium chromate solution ?",
+    "review_notes": "Complete wording, all parts/options/marks and scientific notation compared directly with original page image. No source correction, inferred answer or omitted question-specific material.",
+    "choices": [
+      [
+        "A",
+        "Sodium hydrogen carbonate solution"
+      ],
+      [
+        "B",
+        "Methyl orange solution"
+      ],
+      [
+        "C",
+        "Sodium hydroxide solution"
+      ],
+      [
+        "D",
+        "HCl solution"
+      ]
+    ],
+    "ledger_text_sha256": "4b40fa373843b548c63925a81f4f919a2e5c549f58e6c870e014e26fab676150"
+  },
+  {
+    "record_id": "P04-Q013",
+    "source_pages": [
+      80
+    ],
+    "stem": "Assertion (A) : For measuring resistance of an ionic solution an AC source is used.",
+    "review_notes": "Complete wording, all parts/options/marks and scientific notation compared directly with original page image. No source correction, inferred answer or omitted question-specific material.",
+    "body_text": "Reason (R) : Concentration of ionic solution will change if DC source is used.",
+    "shared_instruction_id": "P04-AR13-16",
+    "ledger_text_sha256": "e1c7657499246e69cbcbbf1f4c3b96dccf46e2c1f058023d652ce9d60bec31f7"
+  },
+  {
+    "record_id": "P04-Q014",
+    "source_pages": [
+      80
+    ],
+    "stem": "Assertion (A) : Henry’s law constant (K_H) decreases with increase in temperature.",
+    "review_notes": "Complete wording, all parts/options/marks and scientific notation compared directly with original page image. No source correction, inferred answer or omitted question-specific material.",
+    "body_text": "Reason (R) : As the temperature increases, solubility of gases in liquids decreases.",
+    "shared_instruction_id": "P04-AR13-16",
+    "ledger_text_sha256": "06136885d6ad2e691e396417325b0dd0dc8235500946c98f69a286bcbf26bc09"
+  },
+  {
+    "record_id": "P04-Q015",
+    "source_pages": [
+      80
+    ],
+    "stem": "Assertion (A) : The solubility of aldehydes and ketones in water decreases with increase in size of the alkyl group.",
+    "review_notes": "Complete wording, all parts/options/marks and scientific notation compared directly with original page image. No source correction, inferred answer or omitted question-specific material.",
+    "body_text": "Reason (R) : Aldehydes and ketones have dipole-dipole interaction.",
+    "shared_instruction_id": "P04-AR13-16",
+    "ledger_text_sha256": "6e71e2f631d6f1c77e98956eecbe58359380136c3d2c5032abc9692a296d32b2"
+  },
+  {
+    "record_id": "P04-Q016",
+    "source_pages": [
+      80
+    ],
+    "stem": "Assertion (A) : The boiling points of alkyl halides decrease in the order RI > RBr > RCl > RF.",
+    "review_notes": "Complete wording, all parts/options/marks and scientific notation compared directly with original page image. No source correction, inferred answer or omitted question-specific material.",
+    "body_text": "Reason (R) : The van der Waals forces of attraction decrease in the order RI > RBr > RCl > RF.",
+    "shared_instruction_id": "P04-AR13-16",
+    "ledger_text_sha256": "7a417cb1ebdd5ee9a217f182bab3b406c87c3336fab1a5bb60836fff29be7cd0"
+  },
+  {
+    "record_id": "P04-Q017",
+    "source_pages": [
+      82
+    ],
+    "stem": "(a) Calculate the elevation of boiling point of a solution when 3 g of CaCl₂ (Molar mass = 111 g mol⁻¹) was dissolved in 260 g of water, assuming that CaCl₂ undergoes complete dissociation. (K_b for water = 0·52 K kg mol⁻¹)",
+    "review_notes": "Complete wording, all parts/options/marks and scientific notation compared directly with original page image. No source correction, inferred answer or omitted question-specific material.",
+    "body_text": "OR\n(b) Liquids ‘X’ and ‘Y’ form an ideal solution. The vapour pressure of pure ‘X’ and pure ‘Y’ are 120 mm Hg and 160 mm Hg respectively. Calculate the vapour pressure of the solution containing equal moles of ‘X’ and ‘Y’.",
+    "subquestion_labels": "(a); OR (b)",
+    "marks_source": "PDF82: a2; OR b2",
+    "marks_placements": [
+      {
+        "part": "a",
+        "value": "2"
+      },
+      {
+        "part": "b",
+        "value": "2"
+      }
+    ],
+    "ledger_text_sha256": "9a903082a571de77d73c7df4d82a64a77a1f892035a35f0804f507b6590bce8e"
+  },
+  {
+    "record_id": "P04-Q018",
+    "source_pages": [
+      82
+    ],
+    "stem": "Concentration of KCl solution in mol/L\tConductivity at 298·15 K in S cm⁻¹\tMolar Conductivity at 298·15 K in S cm² mol⁻¹\n1·000\t0·1113\t111·3\n0·100\t0·0129\t129·0\n0·010\t0·00141\t141·0\nBased on the data given above, give plausible reason for the variation of conductivity and molar conductivity with concentration.",
+    "review_notes": "All three complete headers and nine data values individually checked against opened fallback. Preserve every decimal/trailing zero, 298·15 K, S cm inverse and S cm2 mol inverse. Table precedes full instruction; no conductivity explanation supplied.",
+    "body_assets": [
+      "assets/P04-Q018_table.json"
+    ],
+    "extra_evidence": [
+      "assets/fallbacks/P04-Q018_table_source.png"
+    ],
+    "content_blocks": [
+      {
+        "type": "table",
+        "asset": "assets/P04-Q018_table.json"
+      },
+      {
+        "type": "text",
+        "text": "Based on the data given above, give plausible reason for the variation of conductivity and molar conductivity with concentration."
+      }
+    ],
+    "marks_source": "PDF82: printed2",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "2"
+      }
+    ],
+    "ledger_text_sha256": "58ac8dba74f304bc202e63a457afe2011905ce1adf91f64bbda459c4d4d5a6b1"
+  },
+  {
+    "record_id": "P04-Q019",
+    "source_pages": [
+      82
+    ],
+    "stem": "(a) Write the rate law expression for the reaction 2HI → H₂ + I₂, if the order of the reaction is zero.",
+    "review_notes": "Complete wording, all parts/options/marks and scientific notation compared directly with original page image. No source correction, inferred answer or omitted question-specific material.",
+    "body_text": "(b) What is the effect of temperature on the rate of reaction ? Write a mathematical expression for the same.",
+    "subquestion_labels": "(a);(b)",
+    "marks_source": "PDF82:a1;b1",
+    "marks_placements": [
+      {
+        "part": "a",
+        "value": "1"
+      },
+      {
+        "part": "b",
+        "value": "1"
+      }
+    ],
+    "ledger_text_sha256": "ab47cf9886fc79e62fa76ebd92cc428a3be597af881f03cf607dea66c5e18f80"
+  },
+  {
+    "record_id": "P04-Q020",
+    "source_pages": [
+      82
+    ],
+    "stem": "Explain the mechanism of acid catalysed hydration of ethene.",
+    "review_notes": "Complete wording, all parts/options/marks and scientific notation compared directly with original page image. No source correction, inferred answer or omitted question-specific material.",
+    "marks_source": "PDF82:printed2",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "2"
+      }
+    ],
+    "ledger_text_sha256": "4416fa3bbce69e846edb67ff770899892cf451bf95e1157b9219976365a9f5e7"
   }
 ]

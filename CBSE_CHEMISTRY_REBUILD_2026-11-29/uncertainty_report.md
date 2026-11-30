@@ -1,6 +1,6 @@
 # Uncertainty / remaining review — interim
 
-Extracted 109; verified 108; needs review 155; specific unresolved 1. A zero unresolved count is NOT a claim that all remaining questions are clear: unprocessed inventory rows still require full extraction and review. No historical Verified statuses are inherited.
+Extracted 119; verified 118; needs review 145; specific unresolved 1. A zero unresolved count is NOT a claim that all remaining questions are clear: unprocessed inventory rows still require full extraction and review. No historical Verified statuses are inherited.
 
 Next record: P01-Q033.
 

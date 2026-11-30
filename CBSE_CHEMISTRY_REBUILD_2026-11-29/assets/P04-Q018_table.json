@@ -1,0 +1,35 @@
+{
+  "asset_id": "P04-Q018-T01",
+  "record_id": "P04-Q018",
+  "source_page": 82,
+  "type": "editable_table",
+  "headers": [
+    "Concentration of KCl solution in mol/L",
+    "Conductivity at 298·15 K in S cm⁻¹",
+    "Molar Conductivity at 298·15 K in S cm² mol⁻¹"
+  ],
+  "rows": [
+    [
+      "1·000",
+      "0·1113",
+      "111·3"
+    ],
+    [
+      "0·100",
+      "0·0129",
+      "129·0"
+    ],
+    [
+      "0·010",
+      "0·00141",
+      "141·0"
+    ]
+  ],
+  "layout": {
+    "alignment": "center",
+    "header_italic": "all",
+    "horizontal_rules": "outer_and_header",
+    "vertical_rules": "all"
+  },
+  "source_fallback": "assets/fallbacks/P04-Q018_table_source.png"
+}

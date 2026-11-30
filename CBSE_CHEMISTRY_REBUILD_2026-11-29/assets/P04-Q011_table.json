@@ -1,0 +1,35 @@
+{
+  "asset_id": "P04-Q011-T01",
+  "record_id": "P04-Q011",
+  "source_page": 78,
+  "type": "editable_table",
+  "headers": [
+    "Column I",
+    "Column II"
+  ],
+  "rows": [
+    [
+      "i. Lead storage cell",
+      "a. Wall clock"
+    ],
+    [
+      "ii. Mercury cell",
+      "b. Apollo Space Programme"
+    ],
+    [
+      "iii. Dry cell",
+      "c. Wrist watch"
+    ],
+    [
+      "iv. Fuel cell",
+      "d. Inverter"
+    ]
+  ],
+  "layout": {
+    "alignment": "center",
+    "header_italic": "all",
+    "horizontal_rules": "outer_and_header",
+    "vertical_rules": "all"
+  },
+  "source_fallback": "assets/fallbacks/P04-Q011_table_source.png"
+}

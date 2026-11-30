@@ -1,0 +1,40 @@
+{
+  "record_id": "P04-Q018",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper04_questions_011-020",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with original English PDF78/80/82 of all ten complete questions. Both tables opened enlarged and each header/cell/code compared. Full original assertion/reason paragraph/codes and bold-italic not inspected and saved. Q17 both full OR alternatives/marks and Section B retained.",
+  "notes": "All three complete headers and nine data values individually checked against opened fallback. Preserve every decimal/trailing zero, 298·15 K, S cm inverse and S cm2 mol inverse. Table precedes full instruction; no conductivity explanation supplied.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "58ac8dba74f304bc202e63a457afe2011905ce1adf91f64bbda459c4d4d5a6b1",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P04_011-020.json",
+      "sha256": "842a3d5de1b3cdf89cc5f4fc887e24f13f1e49b04adbad1e61b45d2d7ffad531"
+    },
+    {
+      "path": "assets/source_evidence/page_082.png",
+      "sha256": "213b7b9dc60c836df38d0734885e737d4bd5bd5e5fb3b958cd4b23a910bbf8eb"
+    },
+    {
+      "path": "assets/P04-Q018_table.json",
+      "sha256": "8abc140035abeb4d330530b764c3b5b9cbe6b54e3777c7cc56c6a4e8bd52e0d4"
+    },
+    {
+      "path": "assets/fallbacks/P04-Q018_table_source.png",
+      "sha256": "549f478f08a8e86392720790b19a3acf5f75ae7b933a72db91822da57eeb5f4c"
+    }
+  ],
+  "batch_source": "extraction/batch_P04_011-020.json",
+  "final_export_visual_check": "pending; no final export yet"
+}
