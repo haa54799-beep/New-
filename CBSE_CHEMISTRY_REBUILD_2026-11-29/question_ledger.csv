@@ -1014,16 +1014,35 @@ P07-Q010,P07,147,A,10,,"Which one of the following halides contains C_{sp²} –
 (B) Allyl halide
 (C) Benzyl halide
 (D) Vinyl halide",manual source-image transcription with auxiliary selectable text,,source_checked,verified,,,checkpoint_paper07_questions_001-010,4bce69bf266e1f980fb5998412cc66eae4ab407d,1,PDF143 Section A descriptor:Q1–16 one mark each
-P07-Q011,P07,147,A,11,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P07-Q012,P07,147,A,12,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P07-Q013,P07,149,A,13,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P07-Q014,P07,149,A,14,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P07-Q015,P07,149,A,15,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P07-Q016,P07,149,A,16,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P07-Q017,P07,151,B,17,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
-P07-Q018,P07,151,B,18,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
-P07-Q019,P07,151,B,19,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
-P07-Q020,P07,151,B,20,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
+P07-Q011,P07,147,A,11,,"Which of the following amines has the highest boiling point ?
+(A) 2,2-Dimethyl propanamine
+(B) 3-Methylbutanamine
+(C) 2-Methylbutanamine
+(D) Pentanamine",manual source-image transcription,,source_checked,verified,,,checkpoint_paper07_questions_011-020,fabbbc17b5304ca03ca2090b5fc2f3b38bbe08d6,1,PDF143 Section A descriptor:Q1–16 one mark each
+P07-Q012,P07,147,A,12,,"When phenyl methyl ether is heated with HI, it produces :
+(A) Methyl chloride and Iodobenzene
+(B) Benzene and Methanol
+(C) Iodobenzene and Methanol
+(D) Phenol and Methyl iodide",manual source-image transcription,,source_checked,verified,,,checkpoint_paper07_questions_011-020,fabbbc17b5304ca03ca2090b5fc2f3b38bbe08d6,1,PDF143 Section A descriptor:Q1–16 one mark each
+P07-Q013,P07,149,A,13,,"Assertion (A) : Actinoids show a wide range of oxidation states.
+Reason (R) : Actinoids are radioactive in nature.",manual source-image transcription,,source_checked,verified,,,checkpoint_paper07_questions_011-020,fabbbc17b5304ca03ca2090b5fc2f3b38bbe08d6,1,PDF143 Section A descriptor:Q1–16 one mark each
+P07-Q014,P07,149,A,14,,"Assertion (A) : Presence of – NO₂ group at ortho or para position increases the reactivity of haloarenes towards nucleophilic substitution reactions.
+Reason (R) : Nitro group decreases the electron density over the benzene ring.",manual source-image transcription,,source_checked,verified,,,checkpoint_paper07_questions_011-020,fabbbc17b5304ca03ca2090b5fc2f3b38bbe08d6,1,PDF143 Section A descriptor:Q1–16 one mark each
+P07-Q015,P07,149,A,15,,"Assertion (A) : The molecularity of the reaction H₂ + Br₂ → 2HBr appears to be 2.
+Reason (R) : Two molecules of the reactants are involved in the given elementary reaction.",manual source-image transcription,,source_checked,verified,,,checkpoint_paper07_questions_011-020,fabbbc17b5304ca03ca2090b5fc2f3b38bbe08d6,1,PDF143 Section A descriptor:Q1–16 one mark each
+P07-Q016,P07,149,A,16,,"Assertion (A) : p-methoxyphenol is a stronger acid than p-nitrophenol.
+Reason (R) : Methoxy group is electron-donating group whereas nitro group is electron-withdrawing.",manual source-image transcription,,source_checked,verified,,,checkpoint_paper07_questions_011-020,fabbbc17b5304ca03ca2090b5fc2f3b38bbe08d6,1,PDF143 Section A descriptor:Q1–16 one mark each
+P07-Q017,P07,151,B,17,(a);(b),"Give one point of difference between the following :
+(a) Starch and Cellulose
+(b) Primary and Secondary structure of protein",manual source-image transcription,,source_checked,verified,,,checkpoint_paper07_questions_011-020,fabbbc17b5304ca03ca2090b5fc2f3b38bbe08d6,2,PDF151:printed2
+P07-Q018,P07,151,B,18,,Visha diluted the solutions of two electrolytes ‘A’ and ‘B’. She observed that Λ_m of ‘A’ increased 28 times whereas Λ_m of ‘B’ increased 1·8 times. Which of the two is a strong electrolyte ? Justify your answer by graphically explaining the behaviour of ‘A’ and ‘B’.,manual source-image transcription,,source_checked,verified,,,checkpoint_paper07_questions_011-020,fabbbc17b5304ca03ca2090b5fc2f3b38bbe08d6,2,PDF151:printed2
+P07-Q019,P07,151,B,19,(a); OR (b)(i–ii),"(a) Define Fuel cell. Write two advantages of fuel cell over ordinary cell.
+OR
+(b) Predict the products of electrolysis in each of the following :
+(i) A dilute solution of H₂SO₄ with platinum electrodes
+(ii) An aqueous solution of CuCl₂ with platinum electrodes",manual source-image transcription,,source_checked,verified,,,checkpoint_paper07_questions_011-020,fabbbc17b5304ca03ca2090b5fc2f3b38bbe08d6,2,PDF151:a2; OR b2
+P07-Q020,P07,151,B,20,(a);(b),"(a) Name the reaction which can be used to distinguish chemically between aniline and N,N-dimethylaniline.
+(b) Why can aniline not be prepared by the ammonolysis of chlorobenzene under normal conditions ?",manual source-image transcription,,source_checked,verified,,,checkpoint_paper07_questions_011-020,fabbbc17b5304ca03ca2090b5fc2f3b38bbe08d6,2,PDF151:printed2
 P07-Q021,P07,151,B,21,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
 P07-Q022,P07,153,C,22,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
 P07-Q023,P07,153,C,23,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review

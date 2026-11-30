@@ -1,0 +1,218 @@
+{
+  "checkpoint": "checkpoint_paper07_questions_011-020",
+  "review_basis": "Complete direct visual comparison with English PDF147/149/151: all10parents, all shared assertion/reason codes and emphasizednot, source false statements, Q19bothORbranches, every nestedpart/printedmark and source chemical wording. No standalone figure/table.",
+  "extraction_method": "manual source-image transcription",
+  "default_marks_source": "PDF143 Section A descriptor:Q1–16 one mark each",
+  "section_headers": [
+    {
+      "before_record": "P07-Q017",
+      "heading": "SECTION B",
+      "source_page": 151
+    }
+  ],
+  "shared_instructions": [
+    {
+      "id": "P07-AR13-16",
+      "before_record": "P07-Q013",
+      "applies_to": [
+        "P07-Q013",
+        "P07-Q014",
+        "P07-Q015",
+        "P07-Q016"
+      ],
+      "source_page": 149,
+      "text": "For Questions number 13 to 16, two statements are given — one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (A), (B), (C) and (D) as given below.",
+      "style": "bold_italic",
+      "codes": [
+        [
+          "A",
+          "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A)."
+        ],
+        [
+          "B",
+          "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A)."
+        ],
+        [
+          "C",
+          "Assertion (A) is true, but Reason (R) is false."
+        ],
+        [
+          "D",
+          "Assertion (A) is false, but Reason (R) is true."
+        ]
+      ],
+      "code_emphasis": [
+        {
+          "code": "B",
+          "text": "not",
+          "style": "bold_italic"
+        }
+      ]
+    }
+  ],
+  "notation_policy": "Λ_m source subscript m. Source Q12A Methyl chloride deliberately retained, not changed to iodide.",
+  "records": [
+    {
+      "record_id": "P07-Q011",
+      "source_pages": [
+        147
+      ],
+      "stem": "Which of the following amines has the highest boiling point ?",
+      "review_notes": "Complete original source-image comparison: entire stem/all statements/all alternatives/subparts/options and marks retained; source false assertion/reason statements not corrected. No answer supplied.",
+      "choices": [
+        [
+          "A",
+          "2,2-Dimethyl propanamine"
+        ],
+        [
+          "B",
+          "3-Methylbutanamine"
+        ],
+        [
+          "C",
+          "2-Methylbutanamine"
+        ],
+        [
+          "D",
+          "Pentanamine"
+        ]
+      ]
+    },
+    {
+      "record_id": "P07-Q012",
+      "source_pages": [
+        147
+      ],
+      "stem": "When phenyl methyl ether is heated with HI, it produces :",
+      "review_notes": "Complete original source-image comparison: entire stem/all statements/all alternatives/subparts/options and marks retained; source false assertion/reason statements not corrected. No answer supplied.",
+      "choices": [
+        [
+          "A",
+          "Methyl chloride and Iodobenzene"
+        ],
+        [
+          "B",
+          "Benzene and Methanol"
+        ],
+        [
+          "C",
+          "Iodobenzene and Methanol"
+        ],
+        [
+          "D",
+          "Phenol and Methyl iodide"
+        ]
+      ]
+    },
+    {
+      "record_id": "P07-Q013",
+      "source_pages": [
+        149
+      ],
+      "stem": "Assertion (A) : Actinoids show a wide range of oxidation states.",
+      "review_notes": "Complete original source-image comparison: entire stem/all statements/all alternatives/subparts/options and marks retained; source false assertion/reason statements not corrected. No answer supplied.",
+      "body_text": "Reason (R) : Actinoids are radioactive in nature.",
+      "shared_instruction_id": "P07-AR13-16"
+    },
+    {
+      "record_id": "P07-Q014",
+      "source_pages": [
+        149
+      ],
+      "stem": "Assertion (A) : Presence of – NO₂ group at ortho or para position increases the reactivity of haloarenes towards nucleophilic substitution reactions.",
+      "review_notes": "Complete original source-image comparison: entire stem/all statements/all alternatives/subparts/options and marks retained; source false assertion/reason statements not corrected. No answer supplied.",
+      "body_text": "Reason (R) : Nitro group decreases the electron density over the benzene ring.",
+      "shared_instruction_id": "P07-AR13-16"
+    },
+    {
+      "record_id": "P07-Q015",
+      "source_pages": [
+        149
+      ],
+      "stem": "Assertion (A) : The molecularity of the reaction H₂ + Br₂ → 2HBr appears to be 2.",
+      "review_notes": "Complete original source-image comparison: entire stem/all statements/all alternatives/subparts/options and marks retained; source false assertion/reason statements not corrected. No answer supplied.",
+      "body_text": "Reason (R) : Two molecules of the reactants are involved in the given elementary reaction.",
+      "shared_instruction_id": "P07-AR13-16"
+    },
+    {
+      "record_id": "P07-Q016",
+      "source_pages": [
+        149
+      ],
+      "stem": "Assertion (A) : p-methoxyphenol is a stronger acid than p-nitrophenol.",
+      "review_notes": "Complete original source-image comparison: entire stem/all statements/all alternatives/subparts/options and marks retained; source false assertion/reason statements not corrected. No answer supplied.",
+      "body_text": "Reason (R) : Methoxy group is electron-donating group whereas nitro group is electron-withdrawing.",
+      "shared_instruction_id": "P07-AR13-16"
+    },
+    {
+      "record_id": "P07-Q017",
+      "source_pages": [
+        151
+      ],
+      "stem": "Give one point of difference between the following :",
+      "review_notes": "Complete original source-image comparison: entire stem/all statements/all alternatives/subparts/options and marks retained; source false assertion/reason statements not corrected. No answer supplied.",
+      "body_text": "(a) Starch and Cellulose\n(b) Primary and Secondary structure of protein",
+      "subquestion_labels": "(a);(b)",
+      "marks_source": "PDF151:printed2",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "record_id": "P07-Q018",
+      "source_pages": [
+        151
+      ],
+      "stem": "Visha diluted the solutions of two electrolytes ‘A’ and ‘B’. She observed that Λ_m of ‘A’ increased 28 times whereas Λ_m of ‘B’ increased 1·8 times. Which of the two is a strong electrolyte ? Justify your answer by graphically explaining the behaviour of ‘A’ and ‘B’.",
+      "review_notes": "Complete original source-image comparison: entire stem/all statements/all alternatives/subparts/options and marks retained; source false assertion/reason statements not corrected. No answer supplied.",
+      "marks_source": "PDF151:printed2",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "record_id": "P07-Q019",
+      "source_pages": [
+        151
+      ],
+      "stem": "(a) Define Fuel cell. Write two advantages of fuel cell over ordinary cell.",
+      "review_notes": "Complete original source-image comparison: entire stem/all statements/all alternatives/subparts/options and marks retained; source false assertion/reason statements not corrected. No answer supplied.",
+      "body_text": "OR\n(b) Predict the products of electrolysis in each of the following :\n(i) A dilute solution of H₂SO₄ with platinum electrodes\n(ii) An aqueous solution of CuCl₂ with platinum electrodes",
+      "subquestion_labels": "(a); OR (b)(i–ii)",
+      "marks_source": "PDF151:a2; OR b2",
+      "marks_placements": [
+        {
+          "part": "a",
+          "value": "2"
+        },
+        {
+          "part": "b",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "record_id": "P07-Q020",
+      "source_pages": [
+        151
+      ],
+      "stem": "(a) Name the reaction which can be used to distinguish chemically between aniline and N,N-dimethylaniline.",
+      "review_notes": "Complete original source-image comparison: entire stem/all statements/all alternatives/subparts/options and marks retained; source false assertion/reason statements not corrected. No answer supplied.",
+      "body_text": "(b) Why can aniline not be prepared by the ammonolysis of chlorobenzene under normal conditions ?",
+      "subquestion_labels": "(a);(b)",
+      "marks_source": "PDF151:printed2",
+      "marks_placements": [
+        {
+          "part": "whole",
+          "value": "2"
+        }
+      ]
+    }
+  ]
+}
