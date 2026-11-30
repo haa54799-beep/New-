@@ -5995,5 +5995,178 @@
     ],
     "review_notes": "Complete direct fresh source English image comparison of full prompt/all40total options, exact capitalization/wording/punctuation and scientific notation. Q7optionA square root over A explicitly checked visually and retained despite flattened text; no answer or source correction.",
     "ledger_text_sha256": "233cb2e17047a1e54d285c203983ef401f05bf96fb1ca14fb0cc6500250ed9da"
+  },
+  {
+    "record_id": "P08-Q011",
+    "source_pages": [
+      170
+    ],
+    "stem": "Solubility of gases in liquid decreases with increase in",
+    "review_notes": "Complete fresh direct English source-image comparison of entire question/all parts/alternatives/options/statements and printed marks; exact source data/wording/scientific notation retained without correction or answer.",
+    "choices": [
+      [
+        "A",
+        "pressure"
+      ],
+      [
+        "B",
+        "volume"
+      ],
+      [
+        "C",
+        "number of solute particles"
+      ],
+      [
+        "D",
+        "temperature"
+      ]
+    ],
+    "ledger_text_sha256": "d44219a1f77e4a949de4bdd585a9ce8f01cf402a002de7c94f26f5bf613a6a82"
+  },
+  {
+    "record_id": "P08-Q012",
+    "source_pages": [
+      172
+    ],
+    "stem": "Δ_rG⁰ and E°_{cell} for a spontaneous reaction will respectively be",
+    "review_notes": "Complete fresh direct English source-image comparison of entire question/all parts/alternatives/options/statements and printed marks; exact source data/wording/scientific notation retained without correction or answer.",
+    "choices": [
+      [
+        "A",
+        "positive and positive"
+      ],
+      [
+        "B",
+        "positive and negative"
+      ],
+      [
+        "C",
+        "negative and positive"
+      ],
+      [
+        "D",
+        "negative and negative"
+      ]
+    ],
+    "ledger_text_sha256": "d3ba404e6f91f215697ac2c056e15e793abe0e56de53e6371425aa76e0f4f235"
+  },
+  {
+    "record_id": "P08-Q013",
+    "source_pages": [
+      172
+    ],
+    "stem": "Assertion (A) : Zinc is not regarded as a transition element.",
+    "review_notes": "Complete fresh direct English source-image comparison of entire question/all parts/alternatives/options/statements and printed marks; exact source data/wording/scientific notation retained without correction or answer.",
+    "body_text": "Reason (R) : Zinc has completely filled 3d orbitals in its ground state as well as in its oxidised state.",
+    "shared_instruction_id": "P08-AR13-16",
+    "ledger_text_sha256": "40e55ea385c647a2e942ae1c69926ad63afd1f08b2a425d8111db0afa3409019"
+  },
+  {
+    "record_id": "P08-Q014",
+    "source_pages": [
+      172
+    ],
+    "stem": "Assertion (A) : In a first order reaction, if the concentration of the reactant is doubled, its half-life is also doubled.",
+    "review_notes": "Complete fresh direct English source-image comparison of entire question/all parts/alternatives/options/statements and printed marks; exact source data/wording/scientific notation retained without correction or answer.",
+    "body_text": "Reason (R) : The half-life of a reaction does not depend upon the initial concentration of the reactant in a first order reaction.",
+    "shared_instruction_id": "P08-AR13-16",
+    "ledger_text_sha256": "69e5cf6b4a8cf7c0399e4163afaef1265f52d084ce551640edc0a58b1d273525"
+  },
+  {
+    "record_id": "P08-Q015",
+    "source_pages": [
+      174
+    ],
+    "stem": "Assertion (A) : (CH₃)₃C–O–CH₃ gives (CH₃)₃C–I and CH₃OH on treatment with HI.",
+    "review_notes": "Complete fresh direct English source-image comparison of entire question/all parts/alternatives/options/statements and printed marks; exact source data/wording/scientific notation retained without correction or answer.",
+    "body_text": "Reason (R) : The reaction occurs by S_N1 mechanism.",
+    "shared_instruction_id": "P08-AR13-16",
+    "ledger_text_sha256": "14810084f2de7feee8eba925480cc6bd42064e467c15f8172bdb2dfc03d9122d"
+  },
+  {
+    "record_id": "P08-Q016",
+    "source_pages": [
+      174
+    ],
+    "stem": "Assertion (A) : Nucleophilic substitution reaction of chlorobenzene is easier than that of chloroethane.",
+    "review_notes": "Complete fresh direct English source-image comparison of entire question/all parts/alternatives/options/statements and printed marks; exact source data/wording/scientific notation retained without correction or answer.",
+    "body_text": "Reason (R) : C – Cl bond in chlorobenzene has partial double bond character due to resonance.",
+    "shared_instruction_id": "P08-AR13-16",
+    "ledger_text_sha256": "2f3c4e5ce8dfea2e1d14f465000f3f043cf26ebe99a6771ce3e88a1a04b9126f"
+  },
+  {
+    "record_id": "P08-Q017",
+    "source_pages": [
+      174
+    ],
+    "stem": "(a) Why does the cell potential of mercury cell remains constant throughout its life ?",
+    "review_notes": "Complete fresh direct English source-image comparison of entire question/all parts/alternatives/options/statements and printed marks; exact source data/wording/scientific notation retained without correction or answer.",
+    "body_text": "(b) Calculate the degree of dissociation (α) of CH₃COOH if Λ_m and Λ_m⁰ of CH₃COOH are 50 S cm² mol⁻¹ and 400 S cm² mol⁻¹ respectively.",
+    "marks_source": "PDF174:2×1=2",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "2 × 1 = 2"
+      }
+    ],
+    "subquestion_labels": "(a);(b)",
+    "ledger_text_sha256": "41fda8208fcdf9a5aad4a9740a7e0a34f3faabe9a4576c9e02f5d764aa992a9d"
+  },
+  {
+    "record_id": "P08-Q018",
+    "source_pages": [
+      174
+    ],
+    "stem": "Using the E⁰ values of P and Q, predict which one is better for coating the surface of iron [E⁰_{(Fe²⁺/Fe)} = –0.44 V] to prevent corrosion and why ?",
+    "review_notes": "Complete fresh direct English source-image comparison of entire question/all parts/alternatives/options/statements and printed marks; exact source data/wording/scientific notation retained without correction or answer.",
+    "body_text": "E⁰_{(P²⁺/P)} = –2.37 V, E⁰_{(Q²⁺/Q)} = – 0.14 V",
+    "marks_source": "PDF174:2",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "2"
+      }
+    ],
+    "ledger_text_sha256": "ef58f83f52b0744a5adfcd09c71059dea2d562a6a3f4ee75071ef90609683c00"
+  },
+  {
+    "record_id": "P08-Q019",
+    "source_pages": [
+      174
+    ],
+    "stem": "(a) A reaction is second order in ‘A’ and first order in ‘B’. How is the rate affected when the concentrations of both ‘A’ and ‘B’ are doubled ?",
+    "review_notes": "Complete fresh direct English source-image comparison of entire question/all parts/alternatives/options/statements and printed marks; exact source data/wording/scientific notation retained without correction or answer.",
+    "body_text": "(b) Write the unit of ‘k’ for zero order reaction.",
+    "marks_source": "PDF174:2×1=2",
+    "marks_placements": [
+      {
+        "part": "whole",
+        "value": "2 × 1 = 2"
+      }
+    ],
+    "subquestion_labels": "(a);(b)",
+    "ledger_text_sha256": "2ce28f7579769c7c345a2ae36dee7ceac9c38fbd107b6bc042091d0381e9f98e"
+  },
+  {
+    "record_id": "P08-Q020",
+    "source_pages": [
+      176
+    ],
+    "stem": "(a) How do you convert the following ?",
+    "review_notes": "Complete fresh direct English source-image comparison of entire question/all parts/alternatives/options/statements and printed marks; exact source data/wording/scientific notation retained without correction or answer.",
+    "body_text": "(i) Ethanenitrile to Ethanamine\n(ii) Benzenediazonium chloride to benzonitrile\nOR\n(b) (i) Write a simple chemical test to distinguish between ethanamine and dimethylamine.\n(ii) What happens when CH₃CONH₂ is heated with Br₂ and an aqueous solution of NaOH ?",
+    "marks_source": "PDF176:a2×1=2;OR b2×1=2",
+    "marks_placements": [
+      {
+        "part": "a",
+        "value": "2 × 1 = 2"
+      },
+      {
+        "part": "b",
+        "value": "2 × 1 = 2"
+      }
+    ],
+    "subquestion_labels": "(a)(i–ii); OR (b)(i–ii)",
+    "ledger_text_sha256": "92e9beae01e64514059eb0238e1d6689c75312e5e460b8acb259c686b7562e19"
   }
 ]

@@ -1185,16 +1185,36 @@ P08-Q010,P08,170,A,10,,"Benzene diazonium chloride on hydrolysis gives
 (B) Phenol
 (C) Anisole
 (D) Aniline",manual source-image transcription,,source_checked,verified,,,checkpoint_paper08_questions_001-010,fb29d0afea9e51590e26c524cd7fb878d9575187,1,PDF166 general section descriptor:Q1–16 one mark each; English SectionA has no separate question-specific descriptor/printedtotal
-P08-Q011,P08,170,A,11,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P08-Q012,P08,172,A,12,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P08-Q013,P08,172,A,13,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P08-Q014,P08,172,A,14,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P08-Q015,P08,174,A,15,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P08-Q016,P08,174,A,16,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,1,paper section declaration; confirm during question review
-P08-Q017,P08,174,B,17,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
-P08-Q018,P08,174,B,18,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
-P08-Q019,P08,174,B,19,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
-P08-Q020,P08,176,B,20,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
+P08-Q011,P08,170,A,11,,"Solubility of gases in liquid decreases with increase in
+(A) pressure
+(B) volume
+(C) number of solute particles
+(D) temperature",manual source-image transcription,,source_checked,verified,,,checkpoint_paper08_questions_011-020,3e4c7dcef5bb235226e3728e041964f7e2eb4bd1,1,PDF166 general SectionA descriptor:Q1–16 one markeach
+P08-Q012,P08,172,A,12,,"Δ_rG⁰ and E°_{cell} for a spontaneous reaction will respectively be
+(A) positive and positive
+(B) positive and negative
+(C) negative and positive
+(D) negative and negative",manual source-image transcription,,source_checked,verified,,,checkpoint_paper08_questions_011-020,3e4c7dcef5bb235226e3728e041964f7e2eb4bd1,1,PDF166 general SectionA descriptor:Q1–16 one markeach
+P08-Q013,P08,172,A,13,,"Assertion (A) : Zinc is not regarded as a transition element.
+Reason (R) : Zinc has completely filled 3d orbitals in its ground state as well as in its oxidised state.",manual source-image transcription,,source_checked,verified,,,checkpoint_paper08_questions_011-020,3e4c7dcef5bb235226e3728e041964f7e2eb4bd1,1,PDF166 general SectionA descriptor:Q1–16 one markeach
+P08-Q014,P08,172,A,14,,"Assertion (A) : In a first order reaction, if the concentration of the reactant is doubled, its half-life is also doubled.
+Reason (R) : The half-life of a reaction does not depend upon the initial concentration of the reactant in a first order reaction.",manual source-image transcription,,source_checked,verified,,,checkpoint_paper08_questions_011-020,3e4c7dcef5bb235226e3728e041964f7e2eb4bd1,1,PDF166 general SectionA descriptor:Q1–16 one markeach
+P08-Q015,P08,174,A,15,,"Assertion (A) : (CH₃)₃C–O–CH₃ gives (CH₃)₃C–I and CH₃OH on treatment with HI.
+Reason (R) : The reaction occurs by S_N1 mechanism.",manual source-image transcription,,source_checked,verified,,,checkpoint_paper08_questions_011-020,3e4c7dcef5bb235226e3728e041964f7e2eb4bd1,1,PDF166 general SectionA descriptor:Q1–16 one markeach
+P08-Q016,P08,174,A,16,,"Assertion (A) : Nucleophilic substitution reaction of chlorobenzene is easier than that of chloroethane.
+Reason (R) : C – Cl bond in chlorobenzene has partial double bond character due to resonance.",manual source-image transcription,,source_checked,verified,,,checkpoint_paper08_questions_011-020,3e4c7dcef5bb235226e3728e041964f7e2eb4bd1,1,PDF166 general SectionA descriptor:Q1–16 one markeach
+P08-Q017,P08,174,B,17,(a);(b),"(a) Why does the cell potential of mercury cell remains constant throughout its life ?
+(b) Calculate the degree of dissociation (α) of CH₃COOH if Λ_m and Λ_m⁰ of CH₃COOH are 50 S cm² mol⁻¹ and 400 S cm² mol⁻¹ respectively.",manual source-image transcription,,source_checked,verified,,,checkpoint_paper08_questions_011-020,3e4c7dcef5bb235226e3728e041964f7e2eb4bd1,2,PDF174:2×1=2
+P08-Q018,P08,174,B,18,,"Using the E⁰ values of P and Q, predict which one is better for coating the surface of iron [E⁰_{(Fe²⁺/Fe)} = –0.44 V] to prevent corrosion and why ?
+E⁰_{(P²⁺/P)} = –2.37 V, E⁰_{(Q²⁺/Q)} = – 0.14 V",manual source-image transcription,,source_checked,verified,,,checkpoint_paper08_questions_011-020,3e4c7dcef5bb235226e3728e041964f7e2eb4bd1,2,PDF174:2
+P08-Q019,P08,174,B,19,(a);(b),"(a) A reaction is second order in ‘A’ and first order in ‘B’. How is the rate affected when the concentrations of both ‘A’ and ‘B’ are doubled ?
+(b) Write the unit of ‘k’ for zero order reaction.",manual source-image transcription,,source_checked,verified,,,checkpoint_paper08_questions_011-020,3e4c7dcef5bb235226e3728e041964f7e2eb4bd1,2,PDF174:2×1=2
+P08-Q020,P08,176,B,20,(a)(i–ii); OR (b)(i–ii),"(a) How do you convert the following ?
+(i) Ethanenitrile to Ethanamine
+(ii) Benzenediazonium chloride to benzonitrile
+OR
+(b) (i) Write a simple chemical test to distinguish between ethanamine and dimethylamine.
+(ii) What happens when CH₃CONH₂ is heated with Br₂ and an aqueous solution of NaOH ?",manual source-image transcription,,source_checked,verified,,,checkpoint_paper08_questions_011-020,3e4c7dcef5bb235226e3728e041964f7e2eb4bd1,2,PDF176:a2×1=2;OR b2×1=2
 P08-Q021,P08,176,B,21,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,2,paper section declaration; confirm during question review
 P08-Q022,P08,176,C,22,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review
 P08-Q023,P08,176,C,23,,,selectable-text label inventory,,not_checked,needs_review,"Inventory-only row. Question content, complete page span, subparts, alternatives, assets and scientific notation not yet extracted or checked.",,checkpoint_inventory_source_labels,,3,paper section declaration; confirm during question review

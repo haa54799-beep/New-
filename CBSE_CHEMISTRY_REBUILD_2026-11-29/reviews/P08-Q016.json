@@ -1,0 +1,32 @@
+{
+  "record_id": "P08-Q016",
+  "reviewer": "single execution agent, direct source-image review; not an independent second person",
+  "checkpoint": "checkpoint_paper08_questions_011-020",
+  "complete_source_image_comparison": true,
+  "review_basis": "Complete direct visual comparison with English PDF170/172/174/176, ten full parents/alloptions/sharedARcodes/exact modified Bcode(no thebeforeAssertion), every alternative/part/data and marks. Source incorrect grammar remains retained. No diagram/table.",
+  "notes": "Complete fresh direct English source-image comparison of entire question/all parts/alternatives/options/statements and printed marks; exact source data/wording/scientific notation retained without correction or answer.",
+  "checked_fields": [
+    "complete wording",
+    "original question number",
+    "subparts and OR alternatives if present",
+    "all choices",
+    "marks source",
+    "punctuation and answer blanks",
+    "scientific signs/formulas/charges/indices",
+    "table/diagram presence and fidelity",
+    "page span"
+  ],
+  "question_text_sha256": "2f3c4e5ce8dfea2e1d14f465000f3f043cf26ebe99a6771ce3e88a1a04b9126f",
+  "evidence_files": [
+    {
+      "path": "extraction/batch_P08_011-020.json",
+      "sha256": "df8aa32107db4a59daf4cf3eb083042b39a1640accfebce8c210048ff896bebd"
+    },
+    {
+      "path": "assets/source_evidence/page_174.png",
+      "sha256": "1a4d94205ea01472bc032457e86d08a598877d87d26ea4f3e54a4ac932769574"
+    }
+  ],
+  "batch_source": "extraction/batch_P08_011-020.json",
+  "final_export_visual_check": "pending; no final export yet"
+}
