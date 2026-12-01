@@ -48,10 +48,10 @@
     "P01-Q033"
   ],
   "last_successful_remote_checkpoint": {
-    "commit": "dc419697ebbf03990399ed7871d3e5253fd6c157",
+    "commit": "ef7add43c2c292f71e303d1ba0fc38c4a64a2792",
     "remote_ref": "refs/heads/arena/c2c6fc2d-new",
     "remote_sha_verified": true,
-    "evidence_log": "logs/remote_publication_dc419697ebbf.json"
+    "evidence_log": "logs/remote_publication_ef7add43c2c2.json"
   },
   "final_pdf_page_count": 30,
   "final_docx_rendered_page_count": 30,
