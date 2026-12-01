@@ -1,0 +1,15 @@
+{
+  "checkpoint": "checkpoint_continuous_paper_flow_layout_only",
+  "content_commit": "6fdba10d05743595834a047fc361dea400f7a6db",
+  "external_backup": "CBSE_CHEMISTRY_RECOVERY_BACKUPS/checkpoint_continuous_paper_flow_layout_only.zip",
+  "project_backup": "CBSE_CHEMISTRY_REBUILD_2026-11-29/backups/checkpoint_continuous_paper_flow_layout_only.zip",
+  "sha256": "93c47acbedb655f8cd2c321200f03439da0339019f097503a32e50a698c2f651",
+  "size_bytes": 1958979,
+  "archive_members": 1048,
+  "format": "incremental_zip",
+  "parent_archive": "checkpoint_final_collection_disclosed_exceptions.zip",
+  "changed_member_count": 20,
+  "archive_reopened_and_all_members_compared": true,
+  "sources": "Originals remain in repository; identity manifest included. Archives omit caches/environments/recursive backups.",
+  "remote": "not yet attempted"
+}
