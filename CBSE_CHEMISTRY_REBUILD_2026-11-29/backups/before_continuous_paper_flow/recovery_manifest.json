@@ -1,0 +1,14 @@
+{
+  "final_question_collection.docx": "4d1390c9ebc1ae241c42f43bce3acf7be8b49a1228cf6d6300cee20f05084350",
+  "final_question_collection.pdf": "47f2b8afdc133f751e4a15d6a71d7e90ab260a74fc17d6e1dcd89c95a3a37122",
+  "progress_manifest.json": "92a50ea36df892d07e77bb494cb5284d15a81568341c7feb9f154d124a15e31c",
+  "source_to_question_mapping.csv": "63e1a6582e9d464e93692040941cc80e28cd38aa2102c6953d99527b338e4009",
+  "question_ledger.csv": "51ee330efbce945d0e208d225e9458bdbf09f7c783b5515dd5bf12379ab92ef0",
+  "question_ledger.json": "e41c90d7de38d14823438c871d1cdfc300c4714f0fc58e114a792020fbc2db80",
+  "README.md": "4cd888b7a08a07790b80ff82f634af9a51cf5210e1c9f2522361eebff0cf5484",
+  "quality_audit_report.md": "15a7565a9fee83aed2a6c54159f3e81c174bbbad63ed24bf2ec460632642e095",
+  "uncertainty_report.md": "360d09cc4c6233e613c09423afa90145837f51bbfb0fc824cf9040fcad66871d",
+  "final_export_structural_audit.json": "93f940a752f8d2a7584003b48a6522f6d2ec01db1af7d38d3e081599b727b94f",
+  "final_native_content_audit.json": "3226c9ee1e7be4e2206c44b8a42ec5f918f167269b7c7c05b7bd1a710f151c10",
+  "final_page_visual_audit.json": "8c3ffa760cea0d543d680c3c6c9a5b487221ceeb275a11b37712ce1ab89b2b1c"
+}

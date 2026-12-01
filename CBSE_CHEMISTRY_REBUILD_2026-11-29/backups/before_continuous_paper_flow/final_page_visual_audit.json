@@ -1,0 +1,267 @@
+{
+  "reviewer": "same single agent, separate export-auditor pass; not independent second person",
+  "pdf_sha256": "47f2b8afdc133f751e4a15d6a71d7e90ab260a74fc17d6e1dcd89c95a3a37122",
+  "pages_reviewed": 32,
+  "v6_to_v7_changed_pages_only": [
+    21,
+    25
+  ],
+  "page_records": [
+    {
+      "page": 1,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "ac5cee17617adbfe043a920720105c79f39b7cc6fd4421aba79284f614d4488f",
+      "pdf_page_raster_sha256": "5fc6c4f05f19a12283f8c8ea26571c005a8fab0c1813ae728c2cf3395dc35d28",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 2,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "2daa4e7c446bc52766c6d672f4ecdbc789e53392b711b87248b555fb9b55983d",
+      "pdf_page_raster_sha256": "dbad0e10699a9faec61e40a182f37fe2efdf0e39922e0e809a2f6469af82aa82",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 3,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "2ffdc8e458b54767b150aa331b42a0428e26443ba623900cb2f88ddaf63e7418",
+      "pdf_page_raster_sha256": "016d0ec42e5cf95cd2c73b50fdea3529bc3924079ca92f1f5b83ba1ae1521180",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 4,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "a0867e7f168d984eb75733aa68db77d4b5e56772bcb63dd0c0426a1be6f974ee",
+      "pdf_page_raster_sha256": "22ff3be1e79199b648c4984bd2da4a523bed4de11e523c955b0ec711d9d63423",
+      "note": "Paper 01 ends in left column; substantial white space retained at paper boundary.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 5,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "9b1b55b9994093f417acb6e2e9d61bc371fefec716805ca0e82f835331a84d8d",
+      "pdf_page_raster_sha256": "b4150fa8dea7e8a5bc5e4dfd1c29265c15e7905a68a44173df6950c83a57290a",
+      "note": "P02-Q007 figure relatively large, readable.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 6,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "e7593ff8e0a9bc60a5fbe3f26754ce80b61083c2d28d3e313b2cd2700dc76adf",
+      "pdf_page_raster_sha256": "4aa9c0f0005400e80986d8851565a13e3fb662ee1f880a7da8f711428868e48e",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 7,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "f7aea0a4b6296eb2d20dd2038a6a596be6dbdbabc741c9236e24c1d43e26f42a",
+      "pdf_page_raster_sha256": "406414d074babccdfa6899d5f785bbdc108684d8620bb81cf841f2ad25461c8f",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 8,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "7e6c3af45b026cda5a4ac455eac32905ac507672ab1f2fb5b6b16e66adb252e9",
+      "pdf_page_raster_sha256": "0d532b4d23c81fe5b26070451a043777dffd923858dcb204c452f8840e45897a",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 9,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "d2c6e4ea9d4ee0a49d9c3c9000405e950c31e3d0116cb8feae3de1e570d0ce86",
+      "pdf_page_raster_sha256": "85c7f2099bc7feba0c5b7c90af26377d7a1f9a17a3dc741d3e302349ec809485",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 10,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "ff8a63a784354720fcc70532071ba70fe7cae213229c6ae474aa460bb59eca94",
+      "pdf_page_raster_sha256": "3d30633808ab70039db2d2a69f900790ca36348b88b353c53596e83f766e1f4c",
+      "note": "Intentional new-page start of P03 Section C to avoid stranded heading.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 11,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "1b2354cf85a5e7a871628da4b2162311cb8ec7e2c990d324f908a2cfedcd6bba",
+      "pdf_page_raster_sha256": "d5ce97ebee008c8f5b6730539e67529efd7b58b9beb78792c7359c66ce32b028",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 12,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "90456438dba6f9240996cb60254e80372b21f4d404b873bfe8143d9deb97a2b6",
+      "pdf_page_raster_sha256": "f053e33b179ae680cee8c199fec9cada58543dafad9aff4f8660e9197feea19a",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 13,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "4c8c12864cfa4bb3421ba7b0c1c06ce209331e16f83c9c084c1f293182273967",
+      "pdf_page_raster_sha256": "0f2783cf0effbefe1e3204594a22fd9e0992ccdb6a284806997d68cc451ad986",
+      "note": "Short Paper 03 tail leaves substantial white space; not a missing question.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 14,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "88fc9b50ecdd8a1adf7792725f47951dd976a9842c83e2cb5e01f138b9bab72d",
+      "pdf_page_raster_sha256": "990d1323158be4a4c155f38ca333fc3810b35e513a075a361f3255a921ced4f1",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 15,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "f954a5136856b8d450008b4993d05fb4b99891c0c357872f0bec0e0cfa65d5a5",
+      "pdf_page_raster_sha256": "345dd267ea981dea855ad280a21974423db94ff748ac60f95828178357665b1e",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 16,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "bc1ab650558fa3ea23275ce4f3b0bfebf46d930bf8b63c26eafe6e52f87958da",
+      "pdf_page_raster_sha256": "f82590baa26153a091750eeb9e5794bf2220061480cc8a4aafe22e9e9775bbd7",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 17,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "90a21c2d87cd16502b32586d517c9af03ef4a0f7003b39fa42f38d0347193f73",
+      "pdf_page_raster_sha256": "8c92bdccf00a30b75ca37e4e0be11894dfb2a18e798b3604aa5051224ce69d68",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 18,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "f88094fba6eb4cfe133a30458d76297352c44bd1eb28e5c85a067d96f1f804e9",
+      "pdf_page_raster_sha256": "e0cf1b7b7b5af6ca3e28b0beb716451e25ac841bbd5a6cd7f2394582ee154ae3",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 19,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "2ef27da7ae2df268080589396c6629f8408b0e9558074a9162b96b0256f7df3c",
+      "pdf_page_raster_sha256": "26ea6d2984ee89ad4d998f95c329e9e87f8764b5d694ab2654a301dae5f996d2",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 20,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "53edabf858e143f3b7b70a5cf32ec18f1a6e72715a7c6794fb020a5253583b09",
+      "pdf_page_raster_sha256": "738ea094597825f972c96e44ed1906226e44042541f2eb6c71adc496ef45bc2e",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 21,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "560b2749e8f1a990cf932b220b2f9c8532cfb5f972839959e7fb2f4f2811a3c4",
+      "pdf_page_raster_sha256": "28ac0b0d0e01c994a2a057f836fe56550f33f9fa69dd27fae40413b1677e82db",
+      "note": "P05-Q033 branch-total mark moved after complete OR branch; source p117 re-opened.",
+      "review_basis": "v7 reopened"
+    },
+    {
+      "page": 22,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "e7adf825b99f3f4e458a61c9c8ce27a1584592dafab266aeae7c3b9604f32fcd",
+      "pdf_page_raster_sha256": "f1bab29287458cefdeac0a19af623feda24a1a666c5771762a1df2993340986b",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 23,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "f2cc68c6b7eaf119a7dfa5e395183c4fbe39ec65397a888e1720252b3b2c8ad9",
+      "pdf_page_raster_sha256": "af97cfd8ac8865e094f450dd6343eac5ea7bddb93d5a8b6599d4b00315dc8e6f",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 24,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "fcaa5de4233f7126907484ab60a8b4c23e307406bba7eb96317eb8f727328b08",
+      "pdf_page_raster_sha256": "f18988434179e3f9a9af44ecc9dd752158b8ffe946fa196a923dcf8f0b369d23",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 25,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "47587854495fee3d58c1ad84a1132c768c260ddd2c5f520414472d2f14d270b5",
+      "pdf_page_raster_sha256": "b7a75cc4a11643013195775eeb0dad2853b1c2dc27739cf8fda8e09846d0d431",
+      "note": "P06-Q032 OR-total mark moved after (v); source p140 re-opened.",
+      "review_basis": "v7 reopened"
+    },
+    {
+      "page": 26,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "7db79303465c3197703faaa67a2d93ba3c9f8cb9de00387a8ced484f150d630f",
+      "pdf_page_raster_sha256": "2111662814cb76e4aca5312595682140815f513f6539198b7a5688c967c827ee",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 27,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "14465c825da6ca2620a1fcd31356b779d23f3f62184ab92506775b72e511ff0c",
+      "pdf_page_raster_sha256": "5e85a25c142cb25db8439bf9dbdf5b76412351d2af6221e1af4c35e7e404ea4d",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 28,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "851de719b9bcc122692dd563e6202871de19a2c4ba6b25162e804f4428e64211",
+      "pdf_page_raster_sha256": "5923ce0ce8000ee7af27f5793939ea5199283767cf66b9d8424dff5707f769c2",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 29,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "b5b5fac3722fac3d40e55f7750f8eae46b4150182cdd53d67dd9d4f5709b6077",
+      "pdf_page_raster_sha256": "045cd2cfadc50b77e220082b2ffe99cec910bc8dee8f50a4938c24275bd26304",
+      "note": "Paper 07 ends in left column; substantial boundary white space.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 30,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "bf13ce4ad552d1258bddce9c31f6554584f6eeca827cd9b8d87fb0158383ca1d",
+      "pdf_page_raster_sha256": "0e837c0a7bdf96061086fed2e6ce1e5b567a4837faffc46c5d34067466990f91",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 31,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "cf86b47f1a9f59887f86eac978a16fd40e75f257def7d7ba920e3bc4204f7532",
+      "pdf_page_raster_sha256": "564dedae86ae8698addc50c146099c913ed8b4a998049987508d5a6f197d415f",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    },
+    {
+      "page": 32,
+      "visual_review": "opened and inspected",
+      "render_png_sha256": "4105312da29d79d106ce6f2576474c6b281f46e2280c407f8eccb54704d74753",
+      "pdf_page_raster_sha256": "02baa890f4eee332bb2be8a03aa85bd8dee81fb37a6da6f7e0aa87d4f725ea0e",
+      "note": "Readable two-column text/science/marks; no observed overlap or clipping.",
+      "review_basis": "v6 opened; v7 pixel identity checked"
+    }
+  ]
+}

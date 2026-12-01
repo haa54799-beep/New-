@@ -2,9 +2,12 @@
 
 **COMPLETE WITH DISCLOSED EXCEPTIONS** — 264 occurrences / 8 papers; 263 verified, P01-Q033 unresolved. This is a fresh rebuild; no missing historical extraction was recovered or inherited.
 
+## Continuous paper flow update
+Five paper transitions now share the preceding paper’s final page; two advance naturally because the heading and opening question will not fit. All seven transitions and all 30 rendered pages were inspected. All 264 occurrences and 34 rendered figure images reconcile with the approved baseline. See [continuous_paper_flow_report.md](continuous_paper_flow_report.md). Previous finals are preserved in `backups/before_continuous_paper_flow/`. Prior `logs/final_*` reports concern the 32-page baseline; the current audit is `logs/continuous_flow_final_audit.json`.
+
 ## Open the collection
 - **[final_question_collection.docx](final_question_collection.docx)** — editable prose, marks, 8 tables and 135 OMML objects; 264 bookmarks. Scientific figures are embedded images with source/editable SVG assets alongside.
-- **[final_question_collection.pdf](final_question_collection.pdf)** — 32 audited pages, converted directly from the same DOCX. DOCX also renders to 32 pages in the recorded native renderer; other applications may repaginate.
+- **[final_question_collection.pdf](final_question_collection.pdf)** — 30 audited pages, converted directly from the same DOCX. DOCX also renders to 30 pages in the recorded native renderer; other applications may repaginate.
 - [quality_audit_report.md](quality_audit_report.md) and [uncertainty_report.md](uncertainty_report.md) — required reading for limitations, especially the retained `But-l-ene` glyph in P01-Q033 and non-identical reference pagination.
 
 Original authorities: repository-root `25_Chemistry (1).pdf` (187 pages, content) and `1GUYd-CYM1vPQN71SUa4X2sPvKN9GpCkd4uGqpoqLl4.jpg` (two-column design). Names, sizes and unchanged SHA-256 values: `source_inventory.csv`. No answers or external question text added.
@@ -17,7 +20,7 @@ Use the project virtual environment with dependencies in `logs/final_export_requ
 
 1. `.venv/bin/python scripts/build_collection.py` from this project directory creates `working/question_collection_candidate.docx` and its ordered IR.
 2. From repository root: `node CBSE_CHEMISTRY_REBUILD_2026-11-29/scripts/render_docx.mjs INPUT.docx NEW_OUTPUT.pdf`. Existing PDF outputs are deliberately not overwritten.
-3. Run `scripts/audit_exports.py ABSOLUTE_PDF_PATH` with the project Python; review every changed output page. Audit output alone does not perform visual review. Run `scripts/audit_native_content.py` to validate final-path text agreement.
+3. Run `scripts/audit_exports.py ABSOLUTE_PDF_PATH` with the project Python; review every changed output page. Audit output alone does not perform visual review. For the continuous-flow final, run `scripts/audit_continuous_flow.py` to compare final paths with the preserved previous final (the earlier native-content auditor predates repeating table headers).
 4. Do not rerun the interim `update_status.py` or initializer on this final state: they intentionally generate interim reports. Do not run `finalize_reports.py` on an unreviewed or changed candidate; its v7-specific assertions are for this reviewed publication.
 
 ## Recovery / persistence

@@ -310,7 +310,7 @@ CODES=['56/1/1','56/2/1','56/4/1','56/5/1','56/6/1','56/7/1','56/S/1','56(B) •
 for qi,(q,ir) in enumerate(zip(QS,IR)):
  rid=q['record_id'];num=int(rid[-3:]);paper=int(rid[1:3])
  if num==1:
-  if qi:section(1,WD_SECTION.NEW_PAGE)
+  if qi:section(1,WD_SECTION.CONTINUOUS)
   para('PAPER '+f'{paper:02}'+'  •  '+CODES[paper-1],bold=True,align=WD_ALIGN_PARAGRAPH.CENTER,size=12,keep=True)
  if rid in SECTIONS:
   h=SECTIONS[rid]
@@ -319,6 +319,7 @@ for qi,(q,ir) in enumerate(zip(QS,IR)):
   if h.get('descriptor'):para(h['descriptor'],italic=True,keep=True)
   if h.get('total'):para(h['total'],italic=True,align=WD_ALIGN_PARAGRAPH.RIGHT,keep=True)
   section(2)
+  if num==1 and qi:doc.paragraphs[-1].paragraph_format.keep_with_next=True
  for s in SHARED[rid]:
   para(s['text'],bold='bold' in s.get('style',''),italic='italic' in s.get('style',''),keep=True)
   for a,t in s.get('codes',s.get('choices',[])):para('('+a+') '+t,indent=8,keep=True)

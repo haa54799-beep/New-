@@ -1,0 +1,2432 @@
+{
+  "scope": "Layout-only; approved design and all content preserved. Not a new source-verification claim.",
+  "prior_pdf_pages": 32,
+  "updated_pdf_pages": 30,
+  "updated_docx_rendered_pages": 30,
+  "final_docx_sha256": "e3831b1a1b179589bcd9fcbf7266d46bea3ab6abc8132cc83b85c73ac6bca4e7",
+  "final_pdf_sha256": "f814351164c89ced9af34d2cca45a24fc5a19fd73857ee09406d19927977cc8a",
+  "docx_reopened_zip_xml_python_docx": true,
+  "pdf_reopened_pymupdf": true,
+  "all_non_document_xml_zip_parts_byte_identical": true,
+  "document_xml_identical_after_reversing_only_14_layout_nodes": true,
+  "all_264_occurrences_in_same_order": true,
+  "all_264_pdf_contents_reconciled_against_prior": true,
+  "exact_normalized_pdf_sequences_equal": 263,
+  "table_header_only_difference": "P04-Q011 repeats the unchanged table header across the p12/13 continuation, as specified in the unchanged original DOCX.",
+  "all_34_image_pixel_digests_identical_in_order": true,
+  "tables": 8,
+  "math_objects": 135,
+  "bookmarks": 264,
+  "missing_fonts": [],
+  "paper_transitions": [
+    {
+      "from_paper": 1,
+      "to_paper": 2,
+      "heading_page": 4,
+      "heading_y_points": 236.01,
+      "first_question_page": 4,
+      "heading_and_first_question_same_page": true,
+      "same_page_as_preceding_paper_end": true,
+      "reason": "Continuous full-width approved heading followed by approved two-column questions.",
+      "both_columns_visually_inspected": true
+    },
+    {
+      "from_paper": 2,
+      "to_paper": 3,
+      "heading_page": 8,
+      "heading_y_points": 37.01,
+      "first_question_page": 8,
+      "heading_and_first_question_same_page": true,
+      "same_page_as_preceding_paper_end": false,
+      "reason": "Insufficient remaining height for heading/descriptor and complete opening MCQ under existing keep rules; natural page advance, no forced paper break.",
+      "both_columns_visually_inspected": true
+    },
+    {
+      "from_paper": 3,
+      "to_paper": 4,
+      "heading_page": 12,
+      "heading_y_points": 104.76,
+      "first_question_page": 12,
+      "heading_and_first_question_same_page": true,
+      "same_page_as_preceding_paper_end": true,
+      "reason": "Continuous full-width approved heading followed by approved two-column questions.",
+      "both_columns_visually_inspected": true
+    },
+    {
+      "from_paper": 4,
+      "to_paper": 5,
+      "heading_page": 16,
+      "heading_y_points": 334.01,
+      "first_question_page": 16,
+      "heading_and_first_question_same_page": true,
+      "same_page_as_preceding_paper_end": true,
+      "reason": "Continuous full-width approved heading followed by approved two-column questions.",
+      "both_columns_visually_inspected": true
+    },
+    {
+      "from_paper": 5,
+      "to_paper": 6,
+      "heading_page": 20,
+      "heading_y_points": 286.21,
+      "first_question_page": 20,
+      "heading_and_first_question_same_page": true,
+      "same_page_as_preceding_paper_end": true,
+      "reason": "Continuous full-width approved heading followed by approved two-column questions.",
+      "both_columns_visually_inspected": true
+    },
+    {
+      "from_paper": 6,
+      "to_paper": 7,
+      "heading_page": 24,
+      "heading_y_points": 37.01,
+      "first_question_page": 24,
+      "heading_and_first_question_same_page": true,
+      "same_page_as_preceding_paper_end": false,
+      "reason": "Insufficient remaining height for heading/descriptor and complete opening MCQ under existing keep rules; natural page advance, no forced paper break.",
+      "both_columns_visually_inspected": true
+    },
+    {
+      "from_paper": 7,
+      "to_paper": 8,
+      "heading_page": 27,
+      "heading_y_points": 295.01,
+      "first_question_page": 27,
+      "heading_and_first_question_same_page": true,
+      "same_page_as_preceding_paper_end": true,
+      "reason": "Continuous full-width approved heading followed by approved two-column questions.",
+      "both_columns_visually_inspected": true
+    }
+  ],
+  "page_visual_review": [
+    {
+      "page": 1,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "5fc6c4f05f19a12283f8c8ea26571c005a8fab0c1813ae728c2cf3395dc35d28",
+      "render_png_sha256": "230bd6e3ab64ae2bbeb3faed60bdf57e8bfced6f562eacd6986db5885aec5d08"
+    },
+    {
+      "page": 2,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "dbad0e10699a9faec61e40a182f37fe2efdf0e39922e0e809a2f6469af82aa82",
+      "render_png_sha256": "cd78f52ee42ddbc2314a8822e3ea9e14ec9405a0e65560887539a9806ee93229"
+    },
+    {
+      "page": 3,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "016d0ec42e5cf95cd2c73b50fdea3529bc3924079ca92f1f5b83ba1ae1521180",
+      "render_png_sha256": "f39b1d8e9dc5c2a9ff763e75666f7fc07bc8400349a91f0543547862412599ea"
+    },
+    {
+      "page": 4,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "67a97b40c7d189a5faecac9ff7e5f6482b667b9a5d8b9c9a0441693daa8c5aa7",
+      "render_png_sha256": "bb4d3933b152256dace70636dfe39cad8cd73dbaca8f7cb59621fbf7f163381b"
+    },
+    {
+      "page": 5,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "5e7c7fdfdc524c51bda75d3d9d55e200135d5e3ee51a426bd8b2b721027a114d",
+      "render_png_sha256": "afa313e8a969f64c91f6c6d4e0db088c098e061664cca813fa9603475761fd69"
+    },
+    {
+      "page": 6,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "6df321ad84f58a95994ac3831efc8f295ea2c88ffb403c8c848fa3900efbe343",
+      "render_png_sha256": "50f1ab5706502bff4885e1cf2ddc852fa746dae7c812a9f4f80485eb0430d15d"
+    },
+    {
+      "page": 7,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "847717fcc0a407d6089203820473834a5bd98e7fd09bbbdbe7858f2b6fb57859",
+      "render_png_sha256": "ead78366689d440172abc83b0b7ef07a1da9de913d54d78152c33e832c249097"
+    },
+    {
+      "page": 8,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "d9a20bf659c2cc13ef1b2086d515e83a032cb3ce2370bb64ba7e181f249df23c",
+      "render_png_sha256": "940aedb6a571084383532d86e8a63e9bf2fab62fdef52b520deaca86ceaeac3b"
+    },
+    {
+      "page": 9,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "465f9de9b9501adefaad1b1b9f1c1aec0addda018cad8d7738eebedbf10de8eb",
+      "render_png_sha256": "d1c665d86762ba47a673c409449827c0106dc14256ddc400d03fcb2a7811b22e"
+    },
+    {
+      "page": 10,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "ea4d735497330f49a42536bedf36d71ab7d377221921977d2a9366fff715e005",
+      "render_png_sha256": "647d57de4dbca59e9bec64ca2f2f6ea3c648a3b3fe42f09381cdfc76177ad12a"
+    },
+    {
+      "page": 11,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "eb3b3a1d39adce0b170befe3f7dc3628ccfd0aa5f9fd7d200163222963872834",
+      "render_png_sha256": "0621fd97ae3786271645d2439033acae804c47fc4ebcb9a994bafbbe64d926fc"
+    },
+    {
+      "page": 12,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "bd4005aff759ad82d2b3fe2630d46ec7011c424a678f366c63ea988a078f9b96",
+      "render_png_sha256": "6d1e32085094f5ee1dcb7166adc55e0b58a68c51e22d603865ef3ef8fed51658"
+    },
+    {
+      "page": 13,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "521272cd6329d2e614537f5530ee14d35b17b1699d45743836a1d9c82c2b6300",
+      "render_png_sha256": "ccfe3beaf21c143155ec4b5b3f1827633e3996497a45bac1f615c8f3c107ddeb"
+    },
+    {
+      "page": 14,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "bdabf6c62ca07f4c9642023bf937410a673042e4fdb582185f15fae4315c811c",
+      "render_png_sha256": "acc7fd8b494709e3651f8a82a0a407e690eff82fb5f32fb3ff55dea40d690df0"
+    },
+    {
+      "page": 15,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "416cd7732bace0a6bed2c663e929ce7f39ce14c8c92d3fbde59dd584ab4254a6",
+      "render_png_sha256": "6367a892c0192325999e6f9c08ea36d3491c41b9a88e6e0396454d954f002e1f"
+    },
+    {
+      "page": 16,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "0afe1b4992d3a143ffb857aa771b490198d8646a95fc35b5eb7b76c795b6750e",
+      "render_png_sha256": "5fa4c51bec489e697b187ffe0bd5ee0c018d0b10b79da3d3de7b54b057b2d916"
+    },
+    {
+      "page": 17,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "b7bc38d92e44fa81393481a23479fe549c96d8e2aa20c80528cf8a43f96c8a7c",
+      "render_png_sha256": "a79fa390f25e5113feab7d9fcf4b95e0a6dee0df8d9846ebdbfe0a498d35686a"
+    },
+    {
+      "page": 18,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "e2f1f1561c72cc719662fd9475515ee1dfceb9b5e597a75e9d48bea9acf11e0b",
+      "render_png_sha256": "57c5156414b8aedb8572b48f8eefab2fbd6bcdf4dfe79da076308ab442fbbf23"
+    },
+    {
+      "page": 19,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "8c8b23de07f2eafa27819a1315703061ce70587f5f290ff8078322bbadd5b75e",
+      "render_png_sha256": "d137dc3c302e213f795bc2315d94c6b49081cd4445813ce66f7ee45e4109d124"
+    },
+    {
+      "page": 20,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "70b76daa2eefc39f786a0ed5286bc74ec6779226733c487dc8b6231b97c49ca0",
+      "render_png_sha256": "02b37b5a3133ee165842a55afb805367fbede17cebcbd1a9047bc69227bc2c39"
+    },
+    {
+      "page": 21,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "064bc79f56a45f3714cb9bd3fb7df1fef465180a9d31644db747c582df0d1e21",
+      "render_png_sha256": "4a2a153f7aee6fc10468b2f3fe3b88595d009c0348d5fa0d1538228c3322d607"
+    },
+    {
+      "page": 22,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "5b249d5f4a9d44a491290263519ee0253fbb6dc04817ed3b8ecac32c57f0f15e",
+      "render_png_sha256": "b51c9c6ed895a0a383c461d26938b76c6462562d622258410adc9e42410a32f6"
+    },
+    {
+      "page": 23,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "85c2d56c10c4be688a6c2ed06c9de6871a5368baea97dcd6185e21af3ca688f6",
+      "render_png_sha256": "1955ff144237873f155a92a806ea34b8bcdcadcaf0866172805b3e12e678d0b6"
+    },
+    {
+      "page": 24,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "4c55980d1957ec906c02355de98f7bbf20aa43f4f752db1f5c018f696b3233fc",
+      "render_png_sha256": "9aa97ca2dd261387ccd5828ea1b45a8da80afcc4a8bc039139e160743c746502"
+    },
+    {
+      "page": 25,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "61ef2f7c28339678ba9d8d737bea87a4d874c99e01b52c996a28bfa829708758",
+      "render_png_sha256": "45909fb5ee21c0334a4111173d52fc7f7fe1dc4e50c23661cb78ce2aec1ba18a"
+    },
+    {
+      "page": 26,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "0f1b4780871c8657e15473c607ba2674c746d5b5a7b0839ce10981c6e3613515",
+      "render_png_sha256": "2466c7c198d9ef5ab893d13c40d83e8b100602b795bfa3e9f92c02b0350e9d5a"
+    },
+    {
+      "page": 27,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "0024699ef8c52c388ce509fb597032fc2480d480bb0dfb1bb5b53eb7c4225371",
+      "render_png_sha256": "1f995112e90bfaa521e8f22bf966ea81191a497bb4ad83601ee38fab8df1839f"
+    },
+    {
+      "page": 28,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "2538208706270acbd6d59afa56cfbeaeabaa12928cea7522cc776565b2a404eb",
+      "render_png_sha256": "3082b55423e35e57c621be8d348b1d2fc61c2cb4a91b3708a72bb8b13fbb5292"
+    },
+    {
+      "page": 29,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "956c7ac7d3009a4331b8556600c0c9b0a9d44e2cfb60343458205f40b023bb69",
+      "render_png_sha256": "2f11eac4980096dc2f08a3945ba26f462036ec6c16fc0232f4d8edcb19fa154a"
+    },
+    {
+      "page": 30,
+      "visually_opened": true,
+      "both_columns_inspected": true,
+      "raster_sha256": "eb7859519ca34e9d8b9241ac011580bd73d1df3a61d46703697530df6aae5f0f",
+      "render_png_sha256": "fec4d26301b457ffee94ede5c53553bea976b62fe12b3a42edb0f287987943dd"
+    }
+  ],
+  "records": [
+    {
+      "record_id": "P01-Q001",
+      "start_page": 1,
+      "end_page_conservative": 1,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q002",
+      "start_page": 1,
+      "end_page_conservative": 1,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q003",
+      "start_page": 1,
+      "end_page_conservative": 1,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q004",
+      "start_page": 1,
+      "end_page_conservative": 1,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q005",
+      "start_page": 1,
+      "end_page_conservative": 1,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q006",
+      "start_page": 1,
+      "end_page_conservative": 1,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q007",
+      "start_page": 1,
+      "end_page_conservative": 1,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q008",
+      "start_page": 1,
+      "end_page_conservative": 1,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q009",
+      "start_page": 1,
+      "end_page_conservative": 1,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q010",
+      "start_page": 1,
+      "end_page_conservative": 1,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q011",
+      "start_page": 1,
+      "end_page_conservative": 1,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q012",
+      "start_page": 1,
+      "end_page_conservative": 1,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q013",
+      "start_page": 1,
+      "end_page_conservative": 1,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q014",
+      "start_page": 1,
+      "end_page_conservative": 2,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q015",
+      "start_page": 2,
+      "end_page_conservative": 2,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q016",
+      "start_page": 2,
+      "end_page_conservative": 2,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q017",
+      "start_page": 2,
+      "end_page_conservative": 2,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q018",
+      "start_page": 2,
+      "end_page_conservative": 2,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q019",
+      "start_page": 2,
+      "end_page_conservative": 2,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q020",
+      "start_page": 2,
+      "end_page_conservative": 2,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q021",
+      "start_page": 2,
+      "end_page_conservative": 2,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q022",
+      "start_page": 2,
+      "end_page_conservative": 2,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q023",
+      "start_page": 2,
+      "end_page_conservative": 2,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q024",
+      "start_page": 2,
+      "end_page_conservative": 2,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q025",
+      "start_page": 2,
+      "end_page_conservative": 2,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q026",
+      "start_page": 2,
+      "end_page_conservative": 2,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q027",
+      "start_page": 2,
+      "end_page_conservative": 3,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q028",
+      "start_page": 3,
+      "end_page_conservative": 3,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q029",
+      "start_page": 3,
+      "end_page_conservative": 3,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q030",
+      "start_page": 3,
+      "end_page_conservative": 3,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q031",
+      "start_page": 3,
+      "end_page_conservative": 3,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q032",
+      "start_page": 3,
+      "end_page_conservative": 4,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P01-Q033",
+      "start_page": 4,
+      "end_page_conservative": 4,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q001",
+      "start_page": 4,
+      "end_page_conservative": 4,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q002",
+      "start_page": 4,
+      "end_page_conservative": 4,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q003",
+      "start_page": 4,
+      "end_page_conservative": 4,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q004",
+      "start_page": 4,
+      "end_page_conservative": 4,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q005",
+      "start_page": 4,
+      "end_page_conservative": 4,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q006",
+      "start_page": 4,
+      "end_page_conservative": 4,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q007",
+      "start_page": 4,
+      "end_page_conservative": 4,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q008",
+      "start_page": 4,
+      "end_page_conservative": 5,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q009",
+      "start_page": 5,
+      "end_page_conservative": 5,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q010",
+      "start_page": 5,
+      "end_page_conservative": 5,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q011",
+      "start_page": 5,
+      "end_page_conservative": 5,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q012",
+      "start_page": 5,
+      "end_page_conservative": 5,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q013",
+      "start_page": 5,
+      "end_page_conservative": 5,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q014",
+      "start_page": 5,
+      "end_page_conservative": 5,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q015",
+      "start_page": 5,
+      "end_page_conservative": 5,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q016",
+      "start_page": 5,
+      "end_page_conservative": 5,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q017",
+      "start_page": 5,
+      "end_page_conservative": 5,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q018",
+      "start_page": 5,
+      "end_page_conservative": 5,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q019",
+      "start_page": 5,
+      "end_page_conservative": 5,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q020",
+      "start_page": 5,
+      "end_page_conservative": 5,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q021",
+      "start_page": 5,
+      "end_page_conservative": 6,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q022",
+      "start_page": 6,
+      "end_page_conservative": 6,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q023",
+      "start_page": 6,
+      "end_page_conservative": 6,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q024",
+      "start_page": 6,
+      "end_page_conservative": 6,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q025",
+      "start_page": 6,
+      "end_page_conservative": 6,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q026",
+      "start_page": 6,
+      "end_page_conservative": 6,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q027",
+      "start_page": 6,
+      "end_page_conservative": 6,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q028",
+      "start_page": 6,
+      "end_page_conservative": 6,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q029",
+      "start_page": 6,
+      "end_page_conservative": 6,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q030",
+      "start_page": 6,
+      "end_page_conservative": 7,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q031",
+      "start_page": 7,
+      "end_page_conservative": 7,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q032",
+      "start_page": 7,
+      "end_page_conservative": 7,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P02-Q033",
+      "start_page": 7,
+      "end_page_conservative": 8,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q001",
+      "start_page": 8,
+      "end_page_conservative": 8,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q002",
+      "start_page": 8,
+      "end_page_conservative": 8,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q003",
+      "start_page": 8,
+      "end_page_conservative": 8,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q004",
+      "start_page": 8,
+      "end_page_conservative": 8,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q005",
+      "start_page": 8,
+      "end_page_conservative": 8,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q006",
+      "start_page": 8,
+      "end_page_conservative": 8,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q007",
+      "start_page": 8,
+      "end_page_conservative": 8,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q008",
+      "start_page": 8,
+      "end_page_conservative": 8,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q009",
+      "start_page": 8,
+      "end_page_conservative": 8,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q010",
+      "start_page": 8,
+      "end_page_conservative": 8,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q011",
+      "start_page": 8,
+      "end_page_conservative": 9,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q012",
+      "start_page": 9,
+      "end_page_conservative": 9,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q013",
+      "start_page": 9,
+      "end_page_conservative": 9,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q014",
+      "start_page": 9,
+      "end_page_conservative": 9,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q015",
+      "start_page": 9,
+      "end_page_conservative": 9,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q016",
+      "start_page": 9,
+      "end_page_conservative": 9,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q017",
+      "start_page": 9,
+      "end_page_conservative": 9,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q018",
+      "start_page": 9,
+      "end_page_conservative": 9,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q019",
+      "start_page": 9,
+      "end_page_conservative": 9,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q020",
+      "start_page": 9,
+      "end_page_conservative": 9,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q021",
+      "start_page": 9,
+      "end_page_conservative": 10,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q022",
+      "start_page": 10,
+      "end_page_conservative": 10,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q023",
+      "start_page": 10,
+      "end_page_conservative": 10,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q024",
+      "start_page": 10,
+      "end_page_conservative": 10,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q025",
+      "start_page": 10,
+      "end_page_conservative": 10,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q026",
+      "start_page": 10,
+      "end_page_conservative": 10,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q027",
+      "start_page": 10,
+      "end_page_conservative": 10,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q028",
+      "start_page": 10,
+      "end_page_conservative": 10,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q029",
+      "start_page": 10,
+      "end_page_conservative": 10,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q030",
+      "start_page": 10,
+      "end_page_conservative": 11,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q031",
+      "start_page": 11,
+      "end_page_conservative": 11,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q032",
+      "start_page": 11,
+      "end_page_conservative": 11,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P03-Q033",
+      "start_page": 11,
+      "end_page_conservative": 12,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q001",
+      "start_page": 12,
+      "end_page_conservative": 12,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q002",
+      "start_page": 12,
+      "end_page_conservative": 12,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q003",
+      "start_page": 12,
+      "end_page_conservative": 12,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q004",
+      "start_page": 12,
+      "end_page_conservative": 12,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q005",
+      "start_page": 12,
+      "end_page_conservative": 12,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q006",
+      "start_page": 12,
+      "end_page_conservative": 12,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q007",
+      "start_page": 12,
+      "end_page_conservative": 12,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q008",
+      "start_page": 12,
+      "end_page_conservative": 12,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q009",
+      "start_page": 12,
+      "end_page_conservative": 12,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q010",
+      "start_page": 12,
+      "end_page_conservative": 12,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q011",
+      "start_page": 12,
+      "end_page_conservative": 13,
+      "normalized_pdf_sequence_equal_to_prior": false,
+      "same_content": true,
+      "note": "Unchanged table now continues p12–13; original repeating table header appears again. No repeated question or data row."
+    },
+    {
+      "record_id": "P04-Q012",
+      "start_page": 13,
+      "end_page_conservative": 13,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q013",
+      "start_page": 13,
+      "end_page_conservative": 13,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q014",
+      "start_page": 13,
+      "end_page_conservative": 13,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q015",
+      "start_page": 13,
+      "end_page_conservative": 13,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q016",
+      "start_page": 13,
+      "end_page_conservative": 13,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q017",
+      "start_page": 13,
+      "end_page_conservative": 13,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q018",
+      "start_page": 13,
+      "end_page_conservative": 13,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q019",
+      "start_page": 13,
+      "end_page_conservative": 13,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q020",
+      "start_page": 13,
+      "end_page_conservative": 13,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q021",
+      "start_page": 13,
+      "end_page_conservative": 14,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q022",
+      "start_page": 14,
+      "end_page_conservative": 14,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q023",
+      "start_page": 14,
+      "end_page_conservative": 14,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q024",
+      "start_page": 14,
+      "end_page_conservative": 14,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q025",
+      "start_page": 14,
+      "end_page_conservative": 14,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q026",
+      "start_page": 14,
+      "end_page_conservative": 14,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q027",
+      "start_page": 14,
+      "end_page_conservative": 14,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q028",
+      "start_page": 14,
+      "end_page_conservative": 15,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q029",
+      "start_page": 15,
+      "end_page_conservative": 15,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q030",
+      "start_page": 15,
+      "end_page_conservative": 15,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q031",
+      "start_page": 15,
+      "end_page_conservative": 15,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q032",
+      "start_page": 15,
+      "end_page_conservative": 16,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P04-Q033",
+      "start_page": 16,
+      "end_page_conservative": 16,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q001",
+      "start_page": 16,
+      "end_page_conservative": 16,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q002",
+      "start_page": 16,
+      "end_page_conservative": 16,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q003",
+      "start_page": 16,
+      "end_page_conservative": 16,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q004",
+      "start_page": 16,
+      "end_page_conservative": 16,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q005",
+      "start_page": 16,
+      "end_page_conservative": 16,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q006",
+      "start_page": 16,
+      "end_page_conservative": 17,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q007",
+      "start_page": 17,
+      "end_page_conservative": 17,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q008",
+      "start_page": 17,
+      "end_page_conservative": 17,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q009",
+      "start_page": 17,
+      "end_page_conservative": 17,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q010",
+      "start_page": 17,
+      "end_page_conservative": 17,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q011",
+      "start_page": 17,
+      "end_page_conservative": 17,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q012",
+      "start_page": 17,
+      "end_page_conservative": 17,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q013",
+      "start_page": 17,
+      "end_page_conservative": 17,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q014",
+      "start_page": 17,
+      "end_page_conservative": 17,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q015",
+      "start_page": 17,
+      "end_page_conservative": 17,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q016",
+      "start_page": 17,
+      "end_page_conservative": 17,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q017",
+      "start_page": 17,
+      "end_page_conservative": 17,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q018",
+      "start_page": 17,
+      "end_page_conservative": 17,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q019",
+      "start_page": 17,
+      "end_page_conservative": 18,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q020",
+      "start_page": 18,
+      "end_page_conservative": 18,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q021",
+      "start_page": 18,
+      "end_page_conservative": 18,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q022",
+      "start_page": 18,
+      "end_page_conservative": 18,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q023",
+      "start_page": 18,
+      "end_page_conservative": 18,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q024",
+      "start_page": 18,
+      "end_page_conservative": 18,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q025",
+      "start_page": 18,
+      "end_page_conservative": 18,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q026",
+      "start_page": 18,
+      "end_page_conservative": 18,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q027",
+      "start_page": 18,
+      "end_page_conservative": 18,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q028",
+      "start_page": 18,
+      "end_page_conservative": 19,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q029",
+      "start_page": 19,
+      "end_page_conservative": 19,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q030",
+      "start_page": 19,
+      "end_page_conservative": 19,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q031",
+      "start_page": 19,
+      "end_page_conservative": 19,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q032",
+      "start_page": 19,
+      "end_page_conservative": 19,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P05-Q033",
+      "start_page": 19,
+      "end_page_conservative": 20,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q001",
+      "start_page": 20,
+      "end_page_conservative": 20,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q002",
+      "start_page": 20,
+      "end_page_conservative": 20,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q003",
+      "start_page": 20,
+      "end_page_conservative": 20,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q004",
+      "start_page": 20,
+      "end_page_conservative": 20,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q005",
+      "start_page": 20,
+      "end_page_conservative": 20,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q006",
+      "start_page": 20,
+      "end_page_conservative": 20,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q007",
+      "start_page": 20,
+      "end_page_conservative": 20,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q008",
+      "start_page": 20,
+      "end_page_conservative": 21,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q009",
+      "start_page": 21,
+      "end_page_conservative": 21,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q010",
+      "start_page": 21,
+      "end_page_conservative": 21,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q011",
+      "start_page": 21,
+      "end_page_conservative": 21,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q012",
+      "start_page": 21,
+      "end_page_conservative": 21,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q013",
+      "start_page": 21,
+      "end_page_conservative": 21,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q014",
+      "start_page": 21,
+      "end_page_conservative": 21,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q015",
+      "start_page": 21,
+      "end_page_conservative": 21,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q016",
+      "start_page": 21,
+      "end_page_conservative": 21,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q017",
+      "start_page": 21,
+      "end_page_conservative": 21,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q018",
+      "start_page": 21,
+      "end_page_conservative": 21,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q019",
+      "start_page": 21,
+      "end_page_conservative": 21,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q020",
+      "start_page": 21,
+      "end_page_conservative": 21,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q021",
+      "start_page": 21,
+      "end_page_conservative": 21,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q022",
+      "start_page": 21,
+      "end_page_conservative": 21,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q023",
+      "start_page": 21,
+      "end_page_conservative": 22,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q024",
+      "start_page": 22,
+      "end_page_conservative": 22,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q025",
+      "start_page": 22,
+      "end_page_conservative": 22,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q026",
+      "start_page": 22,
+      "end_page_conservative": 22,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q027",
+      "start_page": 22,
+      "end_page_conservative": 22,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q028",
+      "start_page": 22,
+      "end_page_conservative": 22,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q029",
+      "start_page": 22,
+      "end_page_conservative": 22,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q030",
+      "start_page": 22,
+      "end_page_conservative": 23,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q031",
+      "start_page": 23,
+      "end_page_conservative": 23,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q032",
+      "start_page": 23,
+      "end_page_conservative": 23,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P06-Q033",
+      "start_page": 23,
+      "end_page_conservative": 24,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q001",
+      "start_page": 24,
+      "end_page_conservative": 24,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q002",
+      "start_page": 24,
+      "end_page_conservative": 24,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q003",
+      "start_page": 24,
+      "end_page_conservative": 24,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q004",
+      "start_page": 24,
+      "end_page_conservative": 24,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q005",
+      "start_page": 24,
+      "end_page_conservative": 24,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q006",
+      "start_page": 24,
+      "end_page_conservative": 24,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q007",
+      "start_page": 24,
+      "end_page_conservative": 24,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q008",
+      "start_page": 24,
+      "end_page_conservative": 24,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q009",
+      "start_page": 24,
+      "end_page_conservative": 24,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q010",
+      "start_page": 24,
+      "end_page_conservative": 24,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q011",
+      "start_page": 24,
+      "end_page_conservative": 24,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q012",
+      "start_page": 24,
+      "end_page_conservative": 24,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q013",
+      "start_page": 24,
+      "end_page_conservative": 25,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q014",
+      "start_page": 25,
+      "end_page_conservative": 25,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q015",
+      "start_page": 25,
+      "end_page_conservative": 25,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q016",
+      "start_page": 25,
+      "end_page_conservative": 25,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q017",
+      "start_page": 25,
+      "end_page_conservative": 25,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q018",
+      "start_page": 25,
+      "end_page_conservative": 25,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q019",
+      "start_page": 25,
+      "end_page_conservative": 25,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q020",
+      "start_page": 25,
+      "end_page_conservative": 25,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q021",
+      "start_page": 25,
+      "end_page_conservative": 25,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q022",
+      "start_page": 25,
+      "end_page_conservative": 25,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q023",
+      "start_page": 25,
+      "end_page_conservative": 25,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q024",
+      "start_page": 25,
+      "end_page_conservative": 25,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q025",
+      "start_page": 25,
+      "end_page_conservative": 25,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q026",
+      "start_page": 25,
+      "end_page_conservative": 25,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q027",
+      "start_page": 25,
+      "end_page_conservative": 26,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q028",
+      "start_page": 26,
+      "end_page_conservative": 26,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q029",
+      "start_page": 26,
+      "end_page_conservative": 26,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q030",
+      "start_page": 26,
+      "end_page_conservative": 26,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q031",
+      "start_page": 26,
+      "end_page_conservative": 27,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q032",
+      "start_page": 27,
+      "end_page_conservative": 27,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P07-Q033",
+      "start_page": 27,
+      "end_page_conservative": 27,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q001",
+      "start_page": 27,
+      "end_page_conservative": 27,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q002",
+      "start_page": 27,
+      "end_page_conservative": 27,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q003",
+      "start_page": 27,
+      "end_page_conservative": 27,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q004",
+      "start_page": 27,
+      "end_page_conservative": 27,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q005",
+      "start_page": 27,
+      "end_page_conservative": 27,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q006",
+      "start_page": 27,
+      "end_page_conservative": 27,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q007",
+      "start_page": 27,
+      "end_page_conservative": 27,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q008",
+      "start_page": 27,
+      "end_page_conservative": 27,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q009",
+      "start_page": 27,
+      "end_page_conservative": 28,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q010",
+      "start_page": 28,
+      "end_page_conservative": 28,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q011",
+      "start_page": 28,
+      "end_page_conservative": 28,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q012",
+      "start_page": 28,
+      "end_page_conservative": 28,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q013",
+      "start_page": 28,
+      "end_page_conservative": 28,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q014",
+      "start_page": 28,
+      "end_page_conservative": 28,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q015",
+      "start_page": 28,
+      "end_page_conservative": 28,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q016",
+      "start_page": 28,
+      "end_page_conservative": 28,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q017",
+      "start_page": 28,
+      "end_page_conservative": 28,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q018",
+      "start_page": 28,
+      "end_page_conservative": 28,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q019",
+      "start_page": 28,
+      "end_page_conservative": 28,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q020",
+      "start_page": 28,
+      "end_page_conservative": 28,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q021",
+      "start_page": 28,
+      "end_page_conservative": 28,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q022",
+      "start_page": 28,
+      "end_page_conservative": 28,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q023",
+      "start_page": 28,
+      "end_page_conservative": 29,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q024",
+      "start_page": 29,
+      "end_page_conservative": 29,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q025",
+      "start_page": 29,
+      "end_page_conservative": 29,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q026",
+      "start_page": 29,
+      "end_page_conservative": 29,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q027",
+      "start_page": 29,
+      "end_page_conservative": 29,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q028",
+      "start_page": 29,
+      "end_page_conservative": 29,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q029",
+      "start_page": 29,
+      "end_page_conservative": 29,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q030",
+      "start_page": 29,
+      "end_page_conservative": 29,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q031",
+      "start_page": 29,
+      "end_page_conservative": 30,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q032",
+      "start_page": 30,
+      "end_page_conservative": 30,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    },
+    {
+      "record_id": "P08-Q033",
+      "start_page": 30,
+      "end_page_conservative": 30,
+      "normalized_pdf_sequence_equal_to_prior": true,
+      "same_content": true,
+      "note": null
+    }
+  ],
+  "preserved_layout_notes": [
+    "Existing section/column keep rules and table splitting behavior retained; P04 Section C label is at p13 foot with its content on p14. This is not a paper-heading separation. No global section redesign attempted.",
+    "Existing large figures and normal long-question column/page continuations retained. Final page is not artificially balanced."
+  ],
+  "source_uncertainty": "P01-Q033 remains unchanged and unresolved.",
+  "final_docx_reopened_and_rerendered_all_30_pages_pixel_identical_to_final_pdf": true
+}

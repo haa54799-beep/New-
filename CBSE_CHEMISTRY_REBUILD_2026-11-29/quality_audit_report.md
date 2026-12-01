@@ -1,3 +1,12 @@
+# Current layout-only update — 30 pages
+
+The continuous-paper-flow correction supersedes the pagination below. Final DOCX/PDF: **30 pages**, all 30 visually inspected; all seven paper transitions checked. Five share the previous paper’s last page; two advance naturally for sufficient heading/opening-question space. Every paper heading remains with Q1. Approved design and all content are unchanged. Reversing only fourteen layout XML nodes yields the approved original document.xml; all other ZIP parts are byte-identical. All 264 prior PDF occurrences and 34 image digests reconcile (one unchanged table header repeats across a new page boundary). Final-path DOCX rerender is pixel-identical to updated PDF on all 30 pages.
+
+See `continuous_paper_flow_report.md` and `logs/continuous_flow_final_audit.json` for current evidence, transition pages and preserved internal-section behavior. Prior final versions and this original report are backed up in `backups/before_continuous_paper_flow/`. P01-Q033 remains unresolved; verification counts/statuses are unchanged.
+
+---
+## Preserved baseline audit below — refers to the previous 32-page version
+
 # Final quality audit — COMPLETE WITH DISCLOSED EXCEPTIONS
 
 ## Reconciled scope

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "source-based rebuild; no prior extraction restored",
   "session_date": "2026-11-29",
-  "phase": "final_export_audited_with_disclosed_exceptions",
+  "phase": "continuous_paper_flow_layout_correction_audited",
   "total_papers_identified": 8,
   "total_question_occurrences_identified": 264,
   "questions_extracted": 264,
@@ -10,12 +10,8 @@
   "questions_fully_verified": 263,
   "questions_needing_review": 0,
   "unresolved_questions": 1,
-  "last_successfully_saved_checkpoint": "checkpoint_final_collection_disclosed_exceptions",
-  "last_successful_backup": {
-    "external_backup": "CBSE_CHEMISTRY_RECOVERY_BACKUPS/checkpoint_final_collection_disclosed_exceptions.zip",
-    "project_backup": "CBSE_CHEMISTRY_REBUILD_2026-11-29/backups/checkpoint_final_collection_disclosed_exceptions.zip",
-    "sha256": "b67f974672a96263658b75d05d6b0f6cc2e9121e26e9938975d22b8ec75e8e27"
-  },
+  "last_successfully_saved_checkpoint": "checkpoint_continuous_paper_flow_layout_only",
+  "last_successful_backup": null,
   "last_successful_git_commit": "148d136f073a3438036f6ff1f8869245edc7af82",
   "final_docx": "CBSE_CHEMISTRY_REBUILD_2026-11-29/final_question_collection.docx",
   "final_pdf": "CBSE_CHEMISTRY_REBUILD_2026-11-29/final_question_collection.pdf",
@@ -53,18 +49,31 @@
     "remote_sha_verified": true,
     "evidence_log": "logs/remote_publication_dc419697ebbf.json"
   },
-  "final_pdf_page_count": 32,
-  "final_docx_rendered_page_count": 32,
-  "final_pages_visually_reviewed": 32,
+  "final_pdf_page_count": 30,
+  "final_docx_rendered_page_count": 30,
+  "final_pages_visually_reviewed": 30,
   "all_acceptance_criteria_passed": false,
   "completion_status": "COMPLETE WITH DISCLOSED EXCEPTIONS",
-  "final_export_audit": "logs/final_export_structural_audit.json",
-  "final_native_content_audit": "logs/final_native_content_audit.json",
+  "final_export_audit": "logs/continuous_flow_final_audit.json",
+  "final_native_content_audit": "logs/continuous_flow_final_audit.json",
   "source_to_question_mapping": "source_to_question_mapping.csv",
   "disclosed_exceptions": [
     "P01-Q033 But-l-ene glyph unresolved; no chemistry-driven correction",
-    "Reference-inspired rather than pixel-identical: ragged-right prose, some long questions split across columns/pages, varying figure scales and paper-ending whitespace",
+    "Reference-inspired approved design retained: ragged-right prose, long-question column/page continuations and varying figure scales. Paper boundaries now continuous; original internal section-flow rules preserved.",
     "Scientific figures are embedded high-resolution images; editable source SVGs/fallbacks accompany them; document prose, tables, marks and 135 math objects editable",
     "Dual ZIP locations share the sandbox filesystem; independently hosted GitHub copy requires verified publication"
-  ]
+  ],
+  "layout_only_correction": {
+    "status": "complete",
+    "previous_pdf_pages": 32,
+    "new_pdf_pages": 30,
+    "paper_transitions_checked": 7,
+    "paper_headings_with_first_question": 7,
+    "same_page_paper_transitions": 5,
+    "natural_next_page_transitions": 2,
+    "previous_final_backups": "backups/before_continuous_paper_flow",
+    "report": "continuous_paper_flow_report.md",
+    "content_unchanged": true,
+    "previous_final_audit": "logs/final_export_structural_audit.json"
+  }
 }

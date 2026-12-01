@@ -1,0 +1,3539 @@
+{
+  "docx": "final_question_collection.docx",
+  "pdf": "final_question_collection.pdf",
+  "docx_zip_all_xml_reopened": true,
+  "docx_reopened_python_docx": true,
+  "docx_native_math_objects": 135,
+  "docx_embedded_images": 34,
+  "docx_editable_tables": 8,
+  "docx_occurrence_bookmarks": 264,
+  "pdf_reopened_pages": 32,
+  "missing_fonts_in_latest_native_render": [],
+  "source_ledger_IR_text_mismatches": [],
+  "pdf_mapping_failures": [],
+  "pdf_transport_markup_count": 0,
+  "all_final_pages_visual_review": "32 of 32 opened; v7 pages 21/25 re-opened after final marks fix, remaining 30 pixel-identical to reviewed v6",
+  "records": [
+    {
+      "record_id": "P01-Q001",
+      "source_pages": [
+        5
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q001.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 1,
+      "pdf_start_token_found": true,
+      "export_end_page": 1
+    },
+    {
+      "record_id": "P01-Q002",
+      "source_pages": [
+        5
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q002.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 1,
+      "pdf_start_token_found": true,
+      "export_end_page": 1
+    },
+    {
+      "record_id": "P01-Q003",
+      "source_pages": [
+        5
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q003.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 1,
+      "pdf_start_token_found": true,
+      "export_end_page": 1
+    },
+    {
+      "record_id": "P01-Q004",
+      "source_pages": [
+        5
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q004.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 1,
+      "pdf_start_token_found": true,
+      "export_end_page": 1
+    },
+    {
+      "record_id": "P01-Q005",
+      "source_pages": [
+        5
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q005.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 1,
+      "pdf_start_token_found": true,
+      "export_end_page": 1
+    },
+    {
+      "record_id": "P01-Q006",
+      "source_pages": [
+        5
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q006.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P01-Q006_structures.svg"
+      ],
+      "export_start_page": 1,
+      "pdf_start_token_found": true,
+      "export_end_page": 1
+    },
+    {
+      "record_id": "P01-Q007",
+      "source_pages": [
+        7
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q007.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 1,
+      "pdf_start_token_found": true,
+      "export_end_page": 1
+    },
+    {
+      "record_id": "P01-Q008",
+      "source_pages": [
+        7
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q008.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 1,
+      "pdf_start_token_found": true,
+      "export_end_page": 1
+    },
+    {
+      "record_id": "P01-Q009",
+      "source_pages": [
+        7
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q009.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 1,
+      "pdf_start_token_found": true,
+      "export_end_page": 1
+    },
+    {
+      "record_id": "P01-Q010",
+      "source_pages": [
+        7
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q010.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 1,
+      "pdf_start_token_found": true,
+      "export_end_page": 1
+    },
+    {
+      "record_id": "P01-Q011",
+      "source_pages": [
+        7
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q011.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 1,
+      "pdf_start_token_found": true,
+      "export_end_page": 1
+    },
+    {
+      "record_id": "P01-Q012",
+      "source_pages": [
+        7
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q012.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 1,
+      "pdf_start_token_found": true,
+      "export_end_page": 1
+    },
+    {
+      "record_id": "P01-Q013",
+      "source_pages": [
+        9
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q013.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 1,
+      "pdf_start_token_found": true,
+      "export_end_page": 1
+    },
+    {
+      "record_id": "P01-Q014",
+      "source_pages": [
+        9
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q014.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 1,
+      "pdf_start_token_found": true,
+      "export_end_page": 2
+    },
+    {
+      "record_id": "P01-Q015",
+      "source_pages": [
+        9
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q015.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 2,
+      "pdf_start_token_found": true,
+      "export_end_page": 2
+    },
+    {
+      "record_id": "P01-Q016",
+      "source_pages": [
+        9
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q016.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 2,
+      "pdf_start_token_found": true,
+      "export_end_page": 2
+    },
+    {
+      "record_id": "P01-Q017",
+      "source_pages": [
+        11
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q017.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 2,
+      "pdf_start_token_found": true,
+      "export_end_page": 2
+    },
+    {
+      "record_id": "P01-Q018",
+      "source_pages": [
+        11
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q018.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 2,
+      "pdf_start_token_found": true,
+      "export_end_page": 2
+    },
+    {
+      "record_id": "P01-Q019",
+      "source_pages": [
+        11
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q019.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 2,
+      "pdf_start_token_found": true,
+      "export_end_page": 2
+    },
+    {
+      "record_id": "P01-Q020",
+      "source_pages": [
+        11
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q020.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P01-Q020_sequences.svg"
+      ],
+      "export_start_page": 2,
+      "pdf_start_token_found": true,
+      "export_end_page": 2
+    },
+    {
+      "record_id": "P01-Q021",
+      "source_pages": [
+        11
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q021.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 2,
+      "pdf_start_token_found": true,
+      "export_end_page": 2
+    },
+    {
+      "record_id": "P01-Q022",
+      "source_pages": [
+        13
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q022.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 2,
+      "pdf_start_token_found": true,
+      "export_end_page": 2
+    },
+    {
+      "record_id": "P01-Q023",
+      "source_pages": [
+        13
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q023.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 2,
+      "pdf_start_token_found": true,
+      "export_end_page": 2
+    },
+    {
+      "record_id": "P01-Q024",
+      "source_pages": [
+        13
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q024.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 2,
+      "pdf_start_token_found": true,
+      "export_end_page": 2
+    },
+    {
+      "record_id": "P01-Q025",
+      "source_pages": [
+        13
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q025.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 2,
+      "pdf_start_token_found": true,
+      "export_end_page": 2
+    },
+    {
+      "record_id": "P01-Q026",
+      "source_pages": [
+        15
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q026.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P01-Q026_reactions.svg"
+      ],
+      "export_start_page": 2,
+      "pdf_start_token_found": true,
+      "export_end_page": 2
+    },
+    {
+      "record_id": "P01-Q027",
+      "source_pages": [
+        15
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q027.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 2,
+      "pdf_start_token_found": true,
+      "export_end_page": 3
+    },
+    {
+      "record_id": "P01-Q028",
+      "source_pages": [
+        15
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q028.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 3,
+      "pdf_start_token_found": true,
+      "export_end_page": 3
+    },
+    {
+      "record_id": "P01-Q029",
+      "source_pages": [
+        17
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q029.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 3,
+      "pdf_start_token_found": true,
+      "export_end_page": 3
+    },
+    {
+      "record_id": "P01-Q030",
+      "source_pages": [
+        19
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q030.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 3,
+      "pdf_start_token_found": true,
+      "export_end_page": 3
+    },
+    {
+      "record_id": "P01-Q031",
+      "source_pages": [
+        19,
+        21
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q031.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 3,
+      "pdf_start_token_found": true,
+      "export_end_page": 3
+    },
+    {
+      "record_id": "P01-Q032",
+      "source_pages": [
+        21,
+        23
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q032.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 3,
+      "pdf_start_token_found": true,
+      "export_end_page": 4
+    },
+    {
+      "record_id": "P01-Q033",
+      "source_pages": [
+        23
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P01-Q033.json",
+      "source_status": "unresolved",
+      "assets": [],
+      "export_start_page": 4,
+      "pdf_start_token_found": true,
+      "export_end_page": 5
+    },
+    {
+      "record_id": "P02-Q001",
+      "source_pages": [
+        29
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q001.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 5,
+      "pdf_start_token_found": true,
+      "export_end_page": 5
+    },
+    {
+      "record_id": "P02-Q002",
+      "source_pages": [
+        29
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q002.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 5,
+      "pdf_start_token_found": true,
+      "export_end_page": 5
+    },
+    {
+      "record_id": "P02-Q003",
+      "source_pages": [
+        29
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q003.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 5,
+      "pdf_start_token_found": true,
+      "export_end_page": 5
+    },
+    {
+      "record_id": "P02-Q004",
+      "source_pages": [
+        29
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q004.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 5,
+      "pdf_start_token_found": true,
+      "export_end_page": 5
+    },
+    {
+      "record_id": "P02-Q005",
+      "source_pages": [
+        29
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q005.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 5,
+      "pdf_start_token_found": true,
+      "export_end_page": 5
+    },
+    {
+      "record_id": "P02-Q006",
+      "source_pages": [
+        29
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q006.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 5,
+      "pdf_start_token_found": true,
+      "export_end_page": 5
+    },
+    {
+      "record_id": "P02-Q007",
+      "source_pages": [
+        31
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q007.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P02-Q007_structure.svg"
+      ],
+      "export_start_page": 5,
+      "pdf_start_token_found": true,
+      "export_end_page": 5
+    },
+    {
+      "record_id": "P02-Q008",
+      "source_pages": [
+        31
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q008.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 5,
+      "pdf_start_token_found": true,
+      "export_end_page": 5
+    },
+    {
+      "record_id": "P02-Q009",
+      "source_pages": [
+        31
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q009.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 5,
+      "pdf_start_token_found": true,
+      "export_end_page": 5
+    },
+    {
+      "record_id": "P02-Q010",
+      "source_pages": [
+        31
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q010.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 5,
+      "pdf_start_token_found": true,
+      "export_end_page": 5
+    },
+    {
+      "record_id": "P02-Q011",
+      "source_pages": [
+        31
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q011.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 5,
+      "pdf_start_token_found": true,
+      "export_end_page": 5
+    },
+    {
+      "record_id": "P02-Q012",
+      "source_pages": [
+        31
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q012.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 5,
+      "pdf_start_token_found": true,
+      "export_end_page": 6
+    },
+    {
+      "record_id": "P02-Q013",
+      "source_pages": [
+        33
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q013.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 6,
+      "pdf_start_token_found": true,
+      "export_end_page": 6
+    },
+    {
+      "record_id": "P02-Q014",
+      "source_pages": [
+        33
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q014.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 6,
+      "pdf_start_token_found": true,
+      "export_end_page": 6
+    },
+    {
+      "record_id": "P02-Q015",
+      "source_pages": [
+        33
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q015.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 6,
+      "pdf_start_token_found": true,
+      "export_end_page": 6
+    },
+    {
+      "record_id": "P02-Q016",
+      "source_pages": [
+        33
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q016.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 6,
+      "pdf_start_token_found": true,
+      "export_end_page": 6
+    },
+    {
+      "record_id": "P02-Q017",
+      "source_pages": [
+        35
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q017.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 6,
+      "pdf_start_token_found": true,
+      "export_end_page": 6
+    },
+    {
+      "record_id": "P02-Q018",
+      "source_pages": [
+        35
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q018.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 6,
+      "pdf_start_token_found": true,
+      "export_end_page": 6
+    },
+    {
+      "record_id": "P02-Q019",
+      "source_pages": [
+        35
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q019.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 6,
+      "pdf_start_token_found": true,
+      "export_end_page": 6
+    },
+    {
+      "record_id": "P02-Q020",
+      "source_pages": [
+        35
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q020.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 6,
+      "pdf_start_token_found": true,
+      "export_end_page": 6
+    },
+    {
+      "record_id": "P02-Q021",
+      "source_pages": [
+        35
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q021.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P02-Q021_halogen_pair.svg"
+      ],
+      "export_start_page": 6,
+      "pdf_start_token_found": true,
+      "export_end_page": 6
+    },
+    {
+      "record_id": "P02-Q022",
+      "source_pages": [
+        37
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q022.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 6,
+      "pdf_start_token_found": true,
+      "export_end_page": 6
+    },
+    {
+      "record_id": "P02-Q023",
+      "source_pages": [
+        37
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q023.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 6,
+      "pdf_start_token_found": true,
+      "export_end_page": 6
+    },
+    {
+      "record_id": "P02-Q024",
+      "source_pages": [
+        37
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q024.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 6,
+      "pdf_start_token_found": true,
+      "export_end_page": 6
+    },
+    {
+      "record_id": "P02-Q025",
+      "source_pages": [
+        37
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q025.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 6,
+      "pdf_start_token_found": true,
+      "export_end_page": 6
+    },
+    {
+      "record_id": "P02-Q026",
+      "source_pages": [
+        37
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q026.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 6,
+      "pdf_start_token_found": true,
+      "export_end_page": 7
+    },
+    {
+      "record_id": "P02-Q027",
+      "source_pages": [
+        39
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q027.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P02-Q027_sequences.svg"
+      ],
+      "export_start_page": 7,
+      "pdf_start_token_found": true,
+      "export_end_page": 7
+    },
+    {
+      "record_id": "P02-Q028",
+      "source_pages": [
+        39
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q028.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 7,
+      "pdf_start_token_found": true,
+      "export_end_page": 7
+    },
+    {
+      "record_id": "P02-Q029",
+      "source_pages": [
+        39,
+        41
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q029.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 7,
+      "pdf_start_token_found": true,
+      "export_end_page": 7
+    },
+    {
+      "record_id": "P02-Q030",
+      "source_pages": [
+        41,
+        43
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q030.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P02-Q030_aromatic_group.svg"
+      ],
+      "export_start_page": 7,
+      "pdf_start_token_found": true,
+      "export_end_page": 7
+    },
+    {
+      "record_id": "P02-Q031",
+      "source_pages": [
+        43,
+        45
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q031.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P02-Q031_syntheses_ab.svg",
+        "assets/P02-Q031_syntheses_cde.svg"
+      ],
+      "export_start_page": 7,
+      "pdf_start_token_found": true,
+      "export_end_page": 8
+    },
+    {
+      "record_id": "P02-Q032",
+      "source_pages": [
+        45,
+        47
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q032.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 8,
+      "pdf_start_token_found": true,
+      "export_end_page": 8
+    },
+    {
+      "record_id": "P02-Q033",
+      "source_pages": [
+        47
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P02-Q033.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 8,
+      "pdf_start_token_found": true,
+      "export_end_page": 9
+    },
+    {
+      "record_id": "P03-Q001",
+      "source_pages": [
+        51
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q001.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 9,
+      "pdf_start_token_found": true,
+      "export_end_page": 9
+    },
+    {
+      "record_id": "P03-Q002",
+      "source_pages": [
+        51
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q002.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 9,
+      "pdf_start_token_found": true,
+      "export_end_page": 9
+    },
+    {
+      "record_id": "P03-Q003",
+      "source_pages": [
+        53
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q003.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 9,
+      "pdf_start_token_found": true,
+      "export_end_page": 9
+    },
+    {
+      "record_id": "P03-Q004",
+      "source_pages": [
+        53
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q004.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P03-Q004_haworth.svg"
+      ],
+      "export_start_page": 9,
+      "pdf_start_token_found": true,
+      "export_end_page": 9
+    },
+    {
+      "record_id": "P03-Q005",
+      "source_pages": [
+        53
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q005.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 9,
+      "pdf_start_token_found": true,
+      "export_end_page": 9
+    },
+    {
+      "record_id": "P03-Q006",
+      "source_pages": [
+        53
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q006.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 9,
+      "pdf_start_token_found": true,
+      "export_end_page": 9
+    },
+    {
+      "record_id": "P03-Q007",
+      "source_pages": [
+        55
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q007.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 9,
+      "pdf_start_token_found": true,
+      "export_end_page": 9
+    },
+    {
+      "record_id": "P03-Q008",
+      "source_pages": [
+        55
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q008.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P03-Q008_sequence_choices.svg"
+      ],
+      "export_start_page": 9,
+      "pdf_start_token_found": true,
+      "export_end_page": 9
+    },
+    {
+      "record_id": "P03-Q009",
+      "source_pages": [
+        55
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q009.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 9,
+      "pdf_start_token_found": true,
+      "export_end_page": 9
+    },
+    {
+      "record_id": "P03-Q010",
+      "source_pages": [
+        55
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q010.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 9,
+      "pdf_start_token_found": true,
+      "export_end_page": 9
+    },
+    {
+      "record_id": "P03-Q011",
+      "source_pages": [
+        57
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q011.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 9,
+      "pdf_start_token_found": true,
+      "export_end_page": 10
+    },
+    {
+      "record_id": "P03-Q012",
+      "source_pages": [
+        57
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q012.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 10,
+      "pdf_start_token_found": true,
+      "export_end_page": 10
+    },
+    {
+      "record_id": "P03-Q013",
+      "source_pages": [
+        57
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q013.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 10,
+      "pdf_start_token_found": true,
+      "export_end_page": 10
+    },
+    {
+      "record_id": "P03-Q014",
+      "source_pages": [
+        57
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q014.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 10,
+      "pdf_start_token_found": true,
+      "export_end_page": 10
+    },
+    {
+      "record_id": "P03-Q015",
+      "source_pages": [
+        57
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q015.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 10,
+      "pdf_start_token_found": true,
+      "export_end_page": 10
+    },
+    {
+      "record_id": "P03-Q016",
+      "source_pages": [
+        57
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q016.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 10,
+      "pdf_start_token_found": true,
+      "export_end_page": 10
+    },
+    {
+      "record_id": "P03-Q017",
+      "source_pages": [
+        59
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q017.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P03-Q017_data_table.json"
+      ],
+      "export_start_page": 10,
+      "pdf_start_token_found": true,
+      "export_end_page": 10
+    },
+    {
+      "record_id": "P03-Q018",
+      "source_pages": [
+        59
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q018.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 10,
+      "pdf_start_token_found": true,
+      "export_end_page": 10
+    },
+    {
+      "record_id": "P03-Q019",
+      "source_pages": [
+        59
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q019.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 10,
+      "pdf_start_token_found": true,
+      "export_end_page": 10
+    },
+    {
+      "record_id": "P03-Q020",
+      "source_pages": [
+        59
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q020.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P03-Q020_reactions.svg"
+      ],
+      "export_start_page": 10,
+      "pdf_start_token_found": true,
+      "export_end_page": 10
+    },
+    {
+      "record_id": "P03-Q021",
+      "source_pages": [
+        59
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q021.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 10,
+      "pdf_start_token_found": true,
+      "export_end_page": 11
+    },
+    {
+      "record_id": "P03-Q022",
+      "source_pages": [
+        61
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q022.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P03-Q022_sequences.svg"
+      ],
+      "export_start_page": 11,
+      "pdf_start_token_found": true,
+      "export_end_page": 11
+    },
+    {
+      "record_id": "P03-Q023",
+      "source_pages": [
+        61
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q023.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 11,
+      "pdf_start_token_found": true,
+      "export_end_page": 11
+    },
+    {
+      "record_id": "P03-Q024",
+      "source_pages": [
+        61
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q024.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 11,
+      "pdf_start_token_found": true,
+      "export_end_page": 11
+    },
+    {
+      "record_id": "P03-Q025",
+      "source_pages": [
+        63
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q025.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 11,
+      "pdf_start_token_found": true,
+      "export_end_page": 11
+    },
+    {
+      "record_id": "P03-Q026",
+      "source_pages": [
+        63
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q026.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 11,
+      "pdf_start_token_found": true,
+      "export_end_page": 11
+    },
+    {
+      "record_id": "P03-Q027",
+      "source_pages": [
+        63
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q027.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 11,
+      "pdf_start_token_found": true,
+      "export_end_page": 11
+    },
+    {
+      "record_id": "P03-Q028",
+      "source_pages": [
+        63
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q028.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 11,
+      "pdf_start_token_found": true,
+      "export_end_page": 11
+    },
+    {
+      "record_id": "P03-Q029",
+      "source_pages": [
+        65
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q029.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 11,
+      "pdf_start_token_found": true,
+      "export_end_page": 11
+    },
+    {
+      "record_id": "P03-Q030",
+      "source_pages": [
+        65
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q030.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 11,
+      "pdf_start_token_found": true,
+      "export_end_page": 12
+    },
+    {
+      "record_id": "P03-Q031",
+      "source_pages": [
+        67
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q031.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P03-Q031_ai.svg",
+        "assets/P03-Q031_bi.svg"
+      ],
+      "export_start_page": 12,
+      "pdf_start_token_found": true,
+      "export_end_page": 12
+    },
+    {
+      "record_id": "P03-Q032",
+      "source_pages": [
+        69
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q032.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 12,
+      "pdf_start_token_found": true,
+      "export_end_page": 12
+    },
+    {
+      "record_id": "P03-Q033",
+      "source_pages": [
+        69,
+        71
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P03-Q033.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 12,
+      "pdf_start_token_found": true,
+      "export_end_page": 14
+    },
+    {
+      "record_id": "P04-Q001",
+      "source_pages": [
+        74
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q001.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 14,
+      "pdf_start_token_found": true,
+      "export_end_page": 14
+    },
+    {
+      "record_id": "P04-Q002",
+      "source_pages": [
+        74
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q002.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 14,
+      "pdf_start_token_found": true,
+      "export_end_page": 14
+    },
+    {
+      "record_id": "P04-Q003",
+      "source_pages": [
+        74
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q003.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 14,
+      "pdf_start_token_found": true,
+      "export_end_page": 14
+    },
+    {
+      "record_id": "P04-Q004",
+      "source_pages": [
+        76
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q004.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 14,
+      "pdf_start_token_found": true,
+      "export_end_page": 14
+    },
+    {
+      "record_id": "P04-Q005",
+      "source_pages": [
+        76
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q005.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P04-Q005_graph.svg"
+      ],
+      "export_start_page": 14,
+      "pdf_start_token_found": true,
+      "export_end_page": 14
+    },
+    {
+      "record_id": "P04-Q006",
+      "source_pages": [
+        76
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q006.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 14,
+      "pdf_start_token_found": true,
+      "export_end_page": 14
+    },
+    {
+      "record_id": "P04-Q007",
+      "source_pages": [
+        76
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q007.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 14,
+      "pdf_start_token_found": true,
+      "export_end_page": 14
+    },
+    {
+      "record_id": "P04-Q008",
+      "source_pages": [
+        78
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q008.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P04-Q008_choices.svg"
+      ],
+      "export_start_page": 14,
+      "pdf_start_token_found": true,
+      "export_end_page": 14
+    },
+    {
+      "record_id": "P04-Q009",
+      "source_pages": [
+        78
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q009.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 14,
+      "pdf_start_token_found": true,
+      "export_end_page": 14
+    },
+    {
+      "record_id": "P04-Q010",
+      "source_pages": [
+        78
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q010.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 14,
+      "pdf_start_token_found": true,
+      "export_end_page": 14
+    },
+    {
+      "record_id": "P04-Q011",
+      "source_pages": [
+        78
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q011.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P04-Q011_table.json"
+      ],
+      "export_start_page": 14,
+      "pdf_start_token_found": true,
+      "export_end_page": 15
+    },
+    {
+      "record_id": "P04-Q012",
+      "source_pages": [
+        80
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q012.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 15,
+      "pdf_start_token_found": true,
+      "export_end_page": 15
+    },
+    {
+      "record_id": "P04-Q013",
+      "source_pages": [
+        80
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q013.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 15,
+      "pdf_start_token_found": true,
+      "export_end_page": 15
+    },
+    {
+      "record_id": "P04-Q014",
+      "source_pages": [
+        80
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q014.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 15,
+      "pdf_start_token_found": true,
+      "export_end_page": 15
+    },
+    {
+      "record_id": "P04-Q015",
+      "source_pages": [
+        80
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q015.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 15,
+      "pdf_start_token_found": true,
+      "export_end_page": 15
+    },
+    {
+      "record_id": "P04-Q016",
+      "source_pages": [
+        80
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q016.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 15,
+      "pdf_start_token_found": true,
+      "export_end_page": 15
+    },
+    {
+      "record_id": "P04-Q017",
+      "source_pages": [
+        82
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q017.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 15,
+      "pdf_start_token_found": true,
+      "export_end_page": 15
+    },
+    {
+      "record_id": "P04-Q018",
+      "source_pages": [
+        82
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q018.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P04-Q018_table.json"
+      ],
+      "export_start_page": 15,
+      "pdf_start_token_found": true,
+      "export_end_page": 15
+    },
+    {
+      "record_id": "P04-Q019",
+      "source_pages": [
+        82
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q019.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 15,
+      "pdf_start_token_found": true,
+      "export_end_page": 15
+    },
+    {
+      "record_id": "P04-Q020",
+      "source_pages": [
+        82
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q020.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 15,
+      "pdf_start_token_found": true,
+      "export_end_page": 15
+    },
+    {
+      "record_id": "P04-Q021",
+      "source_pages": [
+        82
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q021.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 15,
+      "pdf_start_token_found": true,
+      "export_end_page": 15
+    },
+    {
+      "record_id": "P04-Q022",
+      "source_pages": [
+        84
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q022.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 15,
+      "pdf_start_token_found": true,
+      "export_end_page": 16
+    },
+    {
+      "record_id": "P04-Q023",
+      "source_pages": [
+        84
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q023.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P04-Q023_table.json"
+      ],
+      "export_start_page": 16,
+      "pdf_start_token_found": true,
+      "export_end_page": 16
+    },
+    {
+      "record_id": "P04-Q024",
+      "source_pages": [
+        86
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q024.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 16,
+      "pdf_start_token_found": true,
+      "export_end_page": 16
+    },
+    {
+      "record_id": "P04-Q025",
+      "source_pages": [
+        86
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q025.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 16,
+      "pdf_start_token_found": true,
+      "export_end_page": 16
+    },
+    {
+      "record_id": "P04-Q026",
+      "source_pages": [
+        86
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q026.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 16,
+      "pdf_start_token_found": true,
+      "export_end_page": 16
+    },
+    {
+      "record_id": "P04-Q027",
+      "source_pages": [
+        86
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q027.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 16,
+      "pdf_start_token_found": true,
+      "export_end_page": 16
+    },
+    {
+      "record_id": "P04-Q028",
+      "source_pages": [
+        86
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q028.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 16,
+      "pdf_start_token_found": true,
+      "export_end_page": 16
+    },
+    {
+      "record_id": "P04-Q029",
+      "source_pages": [
+        88
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q029.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 16,
+      "pdf_start_token_found": true,
+      "export_end_page": 16
+    },
+    {
+      "record_id": "P04-Q030",
+      "source_pages": [
+        88,
+        90
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q030.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 16,
+      "pdf_start_token_found": true,
+      "export_end_page": 17
+    },
+    {
+      "record_id": "P04-Q031",
+      "source_pages": [
+        90
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q031.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 17,
+      "pdf_start_token_found": true,
+      "export_end_page": 17
+    },
+    {
+      "record_id": "P04-Q032",
+      "source_pages": [
+        92
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q032.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P04-Q032_reactions.svg"
+      ],
+      "export_start_page": 17,
+      "pdf_start_token_found": true,
+      "export_end_page": 17
+    },
+    {
+      "record_id": "P04-Q033",
+      "source_pages": [
+        94
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P04-Q033.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 17,
+      "pdf_start_token_found": true,
+      "export_end_page": 18
+    },
+    {
+      "record_id": "P05-Q001",
+      "source_pages": [
+        97
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q001.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 18,
+      "pdf_start_token_found": true,
+      "export_end_page": 18
+    },
+    {
+      "record_id": "P05-Q002",
+      "source_pages": [
+        97
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q002.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P05-Q002_choices.svg"
+      ],
+      "export_start_page": 18,
+      "pdf_start_token_found": true,
+      "export_end_page": 18
+    },
+    {
+      "record_id": "P05-Q003",
+      "source_pages": [
+        99
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q003.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 18,
+      "pdf_start_token_found": true,
+      "export_end_page": 18
+    },
+    {
+      "record_id": "P05-Q004",
+      "source_pages": [
+        99
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q004.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 18,
+      "pdf_start_token_found": true,
+      "export_end_page": 18
+    },
+    {
+      "record_id": "P05-Q005",
+      "source_pages": [
+        99
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q005.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 18,
+      "pdf_start_token_found": true,
+      "export_end_page": 18
+    },
+    {
+      "record_id": "P05-Q006",
+      "source_pages": [
+        101
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q006.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P05-Q006_C.svg"
+      ],
+      "export_start_page": 18,
+      "pdf_start_token_found": true,
+      "export_end_page": 18
+    },
+    {
+      "record_id": "P05-Q007",
+      "source_pages": [
+        101
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q007.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P05-Q007_A.svg"
+      ],
+      "export_start_page": 18,
+      "pdf_start_token_found": true,
+      "export_end_page": 18
+    },
+    {
+      "record_id": "P05-Q008",
+      "source_pages": [
+        101
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q008.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 18,
+      "pdf_start_token_found": true,
+      "export_end_page": 18
+    },
+    {
+      "record_id": "P05-Q009",
+      "source_pages": [
+        103
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q009.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 18,
+      "pdf_start_token_found": true,
+      "export_end_page": 18
+    },
+    {
+      "record_id": "P05-Q010",
+      "source_pages": [
+        103
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q010.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 18,
+      "pdf_start_token_found": true,
+      "export_end_page": 18
+    },
+    {
+      "record_id": "P05-Q011",
+      "source_pages": [
+        103
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q011.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 18,
+      "pdf_start_token_found": true,
+      "export_end_page": 18
+    },
+    {
+      "record_id": "P05-Q012",
+      "source_pages": [
+        103
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q012.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 18,
+      "pdf_start_token_found": true,
+      "export_end_page": 19
+    },
+    {
+      "record_id": "P05-Q013",
+      "source_pages": [
+        105
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q013.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 19,
+      "pdf_start_token_found": true,
+      "export_end_page": 19
+    },
+    {
+      "record_id": "P05-Q014",
+      "source_pages": [
+        105
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q014.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 19,
+      "pdf_start_token_found": true,
+      "export_end_page": 19
+    },
+    {
+      "record_id": "P05-Q015",
+      "source_pages": [
+        105
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q015.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 19,
+      "pdf_start_token_found": true,
+      "export_end_page": 19
+    },
+    {
+      "record_id": "P05-Q016",
+      "source_pages": [
+        105
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q016.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 19,
+      "pdf_start_token_found": true,
+      "export_end_page": 19
+    },
+    {
+      "record_id": "P05-Q017",
+      "source_pages": [
+        105
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q017.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 19,
+      "pdf_start_token_found": true,
+      "export_end_page": 19
+    },
+    {
+      "record_id": "P05-Q018",
+      "source_pages": [
+        105
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q018.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P05-Q018_graph.svg"
+      ],
+      "export_start_page": 19,
+      "pdf_start_token_found": true,
+      "export_end_page": 19
+    },
+    {
+      "record_id": "P05-Q019",
+      "source_pages": [
+        107
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q019.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 19,
+      "pdf_start_token_found": true,
+      "export_end_page": 19
+    },
+    {
+      "record_id": "P05-Q020",
+      "source_pages": [
+        107
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q020.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P05-Q020_reactions.svg"
+      ],
+      "export_start_page": 19,
+      "pdf_start_token_found": true,
+      "export_end_page": 19
+    },
+    {
+      "record_id": "P05-Q021",
+      "source_pages": [
+        107
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q021.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 19,
+      "pdf_start_token_found": true,
+      "export_end_page": 19
+    },
+    {
+      "record_id": "P05-Q022",
+      "source_pages": [
+        107
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q022.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 19,
+      "pdf_start_token_found": true,
+      "export_end_page": 19
+    },
+    {
+      "record_id": "P05-Q023",
+      "source_pages": [
+        109
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q023.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P05-Q023_table.json"
+      ],
+      "export_start_page": 19,
+      "pdf_start_token_found": true,
+      "export_end_page": 19
+    },
+    {
+      "record_id": "P05-Q024",
+      "source_pages": [
+        109
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q024.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 19,
+      "pdf_start_token_found": true,
+      "export_end_page": 19
+    },
+    {
+      "record_id": "P05-Q025",
+      "source_pages": [
+        109
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q025.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 19,
+      "pdf_start_token_found": true,
+      "export_end_page": 20
+    },
+    {
+      "record_id": "P05-Q026",
+      "source_pages": [
+        109
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q026.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P05-Q026_pair.svg"
+      ],
+      "export_start_page": 20,
+      "pdf_start_token_found": true,
+      "export_end_page": 20
+    },
+    {
+      "record_id": "P05-Q027",
+      "source_pages": [
+        111
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q027.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 20,
+      "pdf_start_token_found": true,
+      "export_end_page": 20
+    },
+    {
+      "record_id": "P05-Q028",
+      "source_pages": [
+        111
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q028.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 20,
+      "pdf_start_token_found": true,
+      "export_end_page": 20
+    },
+    {
+      "record_id": "P05-Q029",
+      "source_pages": [
+        111
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q029.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 20,
+      "pdf_start_token_found": true,
+      "export_end_page": 20
+    },
+    {
+      "record_id": "P05-Q030",
+      "source_pages": [
+        113
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q030.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 20,
+      "pdf_start_token_found": true,
+      "export_end_page": 20
+    },
+    {
+      "record_id": "P05-Q031",
+      "source_pages": [
+        113
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q031.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 20,
+      "pdf_start_token_found": true,
+      "export_end_page": 21
+    },
+    {
+      "record_id": "P05-Q032",
+      "source_pages": [
+        115
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q032.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 21,
+      "pdf_start_token_found": true,
+      "export_end_page": 21
+    },
+    {
+      "record_id": "P05-Q033",
+      "source_pages": [
+        115,
+        117
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P05-Q033.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P05-Q033_ai.svg",
+        "assets/P05-Q033_bi.svg"
+      ],
+      "export_start_page": 21,
+      "pdf_start_token_found": true,
+      "export_end_page": 22
+    },
+    {
+      "record_id": "P06-Q001",
+      "source_pages": [
+        120
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q001.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 22,
+      "pdf_start_token_found": true,
+      "export_end_page": 22
+    },
+    {
+      "record_id": "P06-Q002",
+      "source_pages": [
+        120
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q002.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 22,
+      "pdf_start_token_found": true,
+      "export_end_page": 22
+    },
+    {
+      "record_id": "P06-Q003",
+      "source_pages": [
+        122
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q003.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 22,
+      "pdf_start_token_found": true,
+      "export_end_page": 22
+    },
+    {
+      "record_id": "P06-Q004",
+      "source_pages": [
+        122
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q004.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 22,
+      "pdf_start_token_found": true,
+      "export_end_page": 22
+    },
+    {
+      "record_id": "P06-Q005",
+      "source_pages": [
+        122
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q005.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 22,
+      "pdf_start_token_found": true,
+      "export_end_page": 22
+    },
+    {
+      "record_id": "P06-Q006",
+      "source_pages": [
+        124
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q006.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 22,
+      "pdf_start_token_found": true,
+      "export_end_page": 22
+    },
+    {
+      "record_id": "P06-Q007",
+      "source_pages": [
+        124
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q007.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 22,
+      "pdf_start_token_found": true,
+      "export_end_page": 22
+    },
+    {
+      "record_id": "P06-Q008",
+      "source_pages": [
+        124
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q008.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 22,
+      "pdf_start_token_found": true,
+      "export_end_page": 22
+    },
+    {
+      "record_id": "P06-Q009",
+      "source_pages": [
+        124
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q009.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 22,
+      "pdf_start_token_found": true,
+      "export_end_page": 22
+    },
+    {
+      "record_id": "P06-Q010",
+      "source_pages": [
+        126
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q010.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 22,
+      "pdf_start_token_found": true,
+      "export_end_page": 22
+    },
+    {
+      "record_id": "P06-Q011",
+      "source_pages": [
+        126
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q011.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P06-Q011_D.svg"
+      ],
+      "export_start_page": 22,
+      "pdf_start_token_found": true,
+      "export_end_page": 22
+    },
+    {
+      "record_id": "P06-Q012",
+      "source_pages": [
+        126
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q012.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 22,
+      "pdf_start_token_found": true,
+      "export_end_page": 23
+    },
+    {
+      "record_id": "P06-Q013",
+      "source_pages": [
+        128
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q013.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 23,
+      "pdf_start_token_found": true,
+      "export_end_page": 23
+    },
+    {
+      "record_id": "P06-Q014",
+      "source_pages": [
+        128
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q014.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 23,
+      "pdf_start_token_found": true,
+      "export_end_page": 23
+    },
+    {
+      "record_id": "P06-Q015",
+      "source_pages": [
+        128
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q015.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 23,
+      "pdf_start_token_found": true,
+      "export_end_page": 23
+    },
+    {
+      "record_id": "P06-Q016",
+      "source_pages": [
+        128
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q016.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 23,
+      "pdf_start_token_found": true,
+      "export_end_page": 23
+    },
+    {
+      "record_id": "P06-Q017",
+      "source_pages": [
+        128
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q017.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 23,
+      "pdf_start_token_found": true,
+      "export_end_page": 23
+    },
+    {
+      "record_id": "P06-Q018",
+      "source_pages": [
+        128
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q018.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 23,
+      "pdf_start_token_found": true,
+      "export_end_page": 23
+    },
+    {
+      "record_id": "P06-Q019",
+      "source_pages": [
+        130
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q019.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 23,
+      "pdf_start_token_found": true,
+      "export_end_page": 23
+    },
+    {
+      "record_id": "P06-Q020",
+      "source_pages": [
+        130
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q020.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 23,
+      "pdf_start_token_found": true,
+      "export_end_page": 23
+    },
+    {
+      "record_id": "P06-Q021",
+      "source_pages": [
+        130
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q021.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 23,
+      "pdf_start_token_found": true,
+      "export_end_page": 23
+    },
+    {
+      "record_id": "P06-Q022",
+      "source_pages": [
+        130
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q022.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 23,
+      "pdf_start_token_found": true,
+      "export_end_page": 23
+    },
+    {
+      "record_id": "P06-Q023",
+      "source_pages": [
+        130
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q023.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 23,
+      "pdf_start_token_found": true,
+      "export_end_page": 23
+    },
+    {
+      "record_id": "P06-Q024",
+      "source_pages": [
+        132
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q024.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P06-Q024_table.json"
+      ],
+      "export_start_page": 23,
+      "pdf_start_token_found": true,
+      "export_end_page": 23
+    },
+    {
+      "record_id": "P06-Q025",
+      "source_pages": [
+        132
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q025.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 23,
+      "pdf_start_token_found": true,
+      "export_end_page": 24
+    },
+    {
+      "record_id": "P06-Q026",
+      "source_pages": [
+        132
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q026.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P06-Q026_reactions.svg"
+      ],
+      "export_start_page": 24,
+      "pdf_start_token_found": true,
+      "export_end_page": 24
+    },
+    {
+      "record_id": "P06-Q027",
+      "source_pages": [
+        134
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q027.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 24,
+      "pdf_start_token_found": true,
+      "export_end_page": 24
+    },
+    {
+      "record_id": "P06-Q028",
+      "source_pages": [
+        134
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q028.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 24,
+      "pdf_start_token_found": true,
+      "export_end_page": 24
+    },
+    {
+      "record_id": "P06-Q029",
+      "source_pages": [
+        134
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q029.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 24,
+      "pdf_start_token_found": true,
+      "export_end_page": 24
+    },
+    {
+      "record_id": "P06-Q030",
+      "source_pages": [
+        136
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q030.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 24,
+      "pdf_start_token_found": true,
+      "export_end_page": 24
+    },
+    {
+      "record_id": "P06-Q031",
+      "source_pages": [
+        136,
+        138
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q031.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 24,
+      "pdf_start_token_found": true,
+      "export_end_page": 25
+    },
+    {
+      "record_id": "P06-Q032",
+      "source_pages": [
+        138,
+        140
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q032.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P06-Q032_biv.svg"
+      ],
+      "export_start_page": 25,
+      "pdf_start_token_found": true,
+      "export_end_page": 25
+    },
+    {
+      "record_id": "P06-Q033",
+      "source_pages": [
+        140
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P06-Q033.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 25,
+      "pdf_start_token_found": true,
+      "export_end_page": 26
+    },
+    {
+      "record_id": "P07-Q001",
+      "source_pages": [
+        143
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q001.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 26,
+      "pdf_start_token_found": true,
+      "export_end_page": 26
+    },
+    {
+      "record_id": "P07-Q002",
+      "source_pages": [
+        143
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q002.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 26,
+      "pdf_start_token_found": true,
+      "export_end_page": 26
+    },
+    {
+      "record_id": "P07-Q003",
+      "source_pages": [
+        145
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q003.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 26,
+      "pdf_start_token_found": true,
+      "export_end_page": 26
+    },
+    {
+      "record_id": "P07-Q004",
+      "source_pages": [
+        145
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q004.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 26,
+      "pdf_start_token_found": true,
+      "export_end_page": 26
+    },
+    {
+      "record_id": "P07-Q005",
+      "source_pages": [
+        145
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q005.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 26,
+      "pdf_start_token_found": true,
+      "export_end_page": 26
+    },
+    {
+      "record_id": "P07-Q006",
+      "source_pages": [
+        145
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q006.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 26,
+      "pdf_start_token_found": true,
+      "export_end_page": 26
+    },
+    {
+      "record_id": "P07-Q007",
+      "source_pages": [
+        145
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q007.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 26,
+      "pdf_start_token_found": true,
+      "export_end_page": 26
+    },
+    {
+      "record_id": "P07-Q008",
+      "source_pages": [
+        147
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q008.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 26,
+      "pdf_start_token_found": true,
+      "export_end_page": 26
+    },
+    {
+      "record_id": "P07-Q009",
+      "source_pages": [
+        147
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q009.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 26,
+      "pdf_start_token_found": true,
+      "export_end_page": 26
+    },
+    {
+      "record_id": "P07-Q010",
+      "source_pages": [
+        147
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q010.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 26,
+      "pdf_start_token_found": true,
+      "export_end_page": 26
+    },
+    {
+      "record_id": "P07-Q011",
+      "source_pages": [
+        147
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q011.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 26,
+      "pdf_start_token_found": true,
+      "export_end_page": 26
+    },
+    {
+      "record_id": "P07-Q012",
+      "source_pages": [
+        147
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q012.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 26,
+      "pdf_start_token_found": true,
+      "export_end_page": 26
+    },
+    {
+      "record_id": "P07-Q013",
+      "source_pages": [
+        149
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q013.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 26,
+      "pdf_start_token_found": true,
+      "export_end_page": 27
+    },
+    {
+      "record_id": "P07-Q014",
+      "source_pages": [
+        149
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q014.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 27,
+      "pdf_start_token_found": true,
+      "export_end_page": 27
+    },
+    {
+      "record_id": "P07-Q015",
+      "source_pages": [
+        149
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q015.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 27,
+      "pdf_start_token_found": true,
+      "export_end_page": 27
+    },
+    {
+      "record_id": "P07-Q016",
+      "source_pages": [
+        149
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q016.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 27,
+      "pdf_start_token_found": true,
+      "export_end_page": 27
+    },
+    {
+      "record_id": "P07-Q017",
+      "source_pages": [
+        151
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q017.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 27,
+      "pdf_start_token_found": true,
+      "export_end_page": 27
+    },
+    {
+      "record_id": "P07-Q018",
+      "source_pages": [
+        151
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q018.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 27,
+      "pdf_start_token_found": true,
+      "export_end_page": 27
+    },
+    {
+      "record_id": "P07-Q019",
+      "source_pages": [
+        151
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q019.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 27,
+      "pdf_start_token_found": true,
+      "export_end_page": 27
+    },
+    {
+      "record_id": "P07-Q020",
+      "source_pages": [
+        151
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q020.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 27,
+      "pdf_start_token_found": true,
+      "export_end_page": 27
+    },
+    {
+      "record_id": "P07-Q021",
+      "source_pages": [
+        151
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q021.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 27,
+      "pdf_start_token_found": true,
+      "export_end_page": 27
+    },
+    {
+      "record_id": "P07-Q022",
+      "source_pages": [
+        153
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q022.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 27,
+      "pdf_start_token_found": true,
+      "export_end_page": 27
+    },
+    {
+      "record_id": "P07-Q023",
+      "source_pages": [
+        153
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q023.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 27,
+      "pdf_start_token_found": true,
+      "export_end_page": 27
+    },
+    {
+      "record_id": "P07-Q024",
+      "source_pages": [
+        153
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q024.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 27,
+      "pdf_start_token_found": true,
+      "export_end_page": 27
+    },
+    {
+      "record_id": "P07-Q025",
+      "source_pages": [
+        153
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q025.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P07-Q025_a.svg"
+      ],
+      "export_start_page": 27,
+      "pdf_start_token_found": true,
+      "export_end_page": 27
+    },
+    {
+      "record_id": "P07-Q026",
+      "source_pages": [
+        155
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q026.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 27,
+      "pdf_start_token_found": true,
+      "export_end_page": 27
+    },
+    {
+      "record_id": "P07-Q027",
+      "source_pages": [
+        155
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q027.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P07-Q027_table.json"
+      ],
+      "export_start_page": 27,
+      "pdf_start_token_found": true,
+      "export_end_page": 28
+    },
+    {
+      "record_id": "P07-Q028",
+      "source_pages": [
+        155
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q028.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 28,
+      "pdf_start_token_found": true,
+      "export_end_page": 28
+    },
+    {
+      "record_id": "P07-Q029",
+      "source_pages": [
+        157
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q029.json",
+      "source_status": "verified",
+      "assets": [
+        "assets/P07-Q029_table.json"
+      ],
+      "export_start_page": 28,
+      "pdf_start_token_found": true,
+      "export_end_page": 28
+    },
+    {
+      "record_id": "P07-Q030",
+      "source_pages": [
+        159
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q030.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 28,
+      "pdf_start_token_found": true,
+      "export_end_page": 28
+    },
+    {
+      "record_id": "P07-Q031",
+      "source_pages": [
+        159,
+        161
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q031.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 28,
+      "pdf_start_token_found": true,
+      "export_end_page": 29
+    },
+    {
+      "record_id": "P07-Q032",
+      "source_pages": [
+        161
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q032.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 29,
+      "pdf_start_token_found": true,
+      "export_end_page": 29
+    },
+    {
+      "record_id": "P07-Q033",
+      "source_pages": [
+        161,
+        163
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P07-Q033.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 29,
+      "pdf_start_token_found": true,
+      "export_end_page": 30
+    },
+    {
+      "record_id": "P08-Q001",
+      "source_pages": [
+        166
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q001.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 30,
+      "pdf_start_token_found": true,
+      "export_end_page": 30
+    },
+    {
+      "record_id": "P08-Q002",
+      "source_pages": [
+        168
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q002.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 30,
+      "pdf_start_token_found": true,
+      "export_end_page": 30
+    },
+    {
+      "record_id": "P08-Q003",
+      "source_pages": [
+        168
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q003.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 30,
+      "pdf_start_token_found": true,
+      "export_end_page": 30
+    },
+    {
+      "record_id": "P08-Q004",
+      "source_pages": [
+        168
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q004.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 30,
+      "pdf_start_token_found": true,
+      "export_end_page": 30
+    },
+    {
+      "record_id": "P08-Q005",
+      "source_pages": [
+        168
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q005.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 30,
+      "pdf_start_token_found": true,
+      "export_end_page": 30
+    },
+    {
+      "record_id": "P08-Q006",
+      "source_pages": [
+        168
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q006.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 30,
+      "pdf_start_token_found": true,
+      "export_end_page": 30
+    },
+    {
+      "record_id": "P08-Q007",
+      "source_pages": [
+        170
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q007.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 30,
+      "pdf_start_token_found": true,
+      "export_end_page": 30
+    },
+    {
+      "record_id": "P08-Q008",
+      "source_pages": [
+        170
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q008.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 30,
+      "pdf_start_token_found": true,
+      "export_end_page": 30
+    },
+    {
+      "record_id": "P08-Q009",
+      "source_pages": [
+        170
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q009.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 30,
+      "pdf_start_token_found": true,
+      "export_end_page": 30
+    },
+    {
+      "record_id": "P08-Q010",
+      "source_pages": [
+        170
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q010.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 30,
+      "pdf_start_token_found": true,
+      "export_end_page": 30
+    },
+    {
+      "record_id": "P08-Q011",
+      "source_pages": [
+        170
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q011.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 30,
+      "pdf_start_token_found": true,
+      "export_end_page": 30
+    },
+    {
+      "record_id": "P08-Q012",
+      "source_pages": [
+        172
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q012.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 30,
+      "pdf_start_token_found": true,
+      "export_end_page": 30
+    },
+    {
+      "record_id": "P08-Q013",
+      "source_pages": [
+        172
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q013.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 30,
+      "pdf_start_token_found": true,
+      "export_end_page": 31
+    },
+    {
+      "record_id": "P08-Q014",
+      "source_pages": [
+        172
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q014.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 31,
+      "pdf_start_token_found": true,
+      "export_end_page": 31
+    },
+    {
+      "record_id": "P08-Q015",
+      "source_pages": [
+        174
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q015.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 31,
+      "pdf_start_token_found": true,
+      "export_end_page": 31
+    },
+    {
+      "record_id": "P08-Q016",
+      "source_pages": [
+        174
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q016.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 31,
+      "pdf_start_token_found": true,
+      "export_end_page": 31
+    },
+    {
+      "record_id": "P08-Q017",
+      "source_pages": [
+        174
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q017.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 31,
+      "pdf_start_token_found": true,
+      "export_end_page": 31
+    },
+    {
+      "record_id": "P08-Q018",
+      "source_pages": [
+        174
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q018.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 31,
+      "pdf_start_token_found": true,
+      "export_end_page": 31
+    },
+    {
+      "record_id": "P08-Q019",
+      "source_pages": [
+        174
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q019.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 31,
+      "pdf_start_token_found": true,
+      "export_end_page": 31
+    },
+    {
+      "record_id": "P08-Q020",
+      "source_pages": [
+        176
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q020.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 31,
+      "pdf_start_token_found": true,
+      "export_end_page": 31
+    },
+    {
+      "record_id": "P08-Q021",
+      "source_pages": [
+        176
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q021.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 31,
+      "pdf_start_token_found": true,
+      "export_end_page": 31
+    },
+    {
+      "record_id": "P08-Q022",
+      "source_pages": [
+        176
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q022.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 31,
+      "pdf_start_token_found": true,
+      "export_end_page": 31
+    },
+    {
+      "record_id": "P08-Q023",
+      "source_pages": [
+        176
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q023.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 31,
+      "pdf_start_token_found": true,
+      "export_end_page": 31
+    },
+    {
+      "record_id": "P08-Q024",
+      "source_pages": [
+        176
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q024.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 31,
+      "pdf_start_token_found": true,
+      "export_end_page": 31
+    },
+    {
+      "record_id": "P08-Q025",
+      "source_pages": [
+        178
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q025.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 31,
+      "pdf_start_token_found": true,
+      "export_end_page": 31
+    },
+    {
+      "record_id": "P08-Q026",
+      "source_pages": [
+        178
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q026.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 31,
+      "pdf_start_token_found": true,
+      "export_end_page": 31
+    },
+    {
+      "record_id": "P08-Q027",
+      "source_pages": [
+        178
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q027.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 31,
+      "pdf_start_token_found": true,
+      "export_end_page": 31
+    },
+    {
+      "record_id": "P08-Q028",
+      "source_pages": [
+        178
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q028.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 31,
+      "pdf_start_token_found": true,
+      "export_end_page": 32
+    },
+    {
+      "record_id": "P08-Q029",
+      "source_pages": [
+        180
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q029.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 32,
+      "pdf_start_token_found": true,
+      "export_end_page": 32
+    },
+    {
+      "record_id": "P08-Q030",
+      "source_pages": [
+        182
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q030.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 32,
+      "pdf_start_token_found": true,
+      "export_end_page": 32
+    },
+    {
+      "record_id": "P08-Q031",
+      "source_pages": [
+        182,
+        184
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q031.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 32,
+      "pdf_start_token_found": true,
+      "export_end_page": 32
+    },
+    {
+      "record_id": "P08-Q032",
+      "source_pages": [
+        184
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q032.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 32,
+      "pdf_start_token_found": true,
+      "export_end_page": 32
+    },
+    {
+      "record_id": "P08-Q033",
+      "source_pages": [
+        186
+      ],
+      "source_ledger_IR_text_exact_ignoring_whitespace": true,
+      "source_image_review": "reviews/P08-Q033.json",
+      "source_status": "verified",
+      "assets": [],
+      "export_start_page": 32,
+      "pdf_start_token_found": true,
+      "export_end_page": 32
+    }
+  ],
+  "docx_sha256": "4d1390c9ebc1ae241c42f43bce3acf7be8b49a1228cf6d6300cee20f05084350",
+  "pdf_sha256": "47f2b8afdc133f751e4a15d6a71d7e90ab260a74fc17d6e1dcd89c95a3a37122"
+}
